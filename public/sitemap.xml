@@ -7,18 +7,43 @@
 
   <url>
     <loc>https://campushub.my/</loc>
-    <lastmod>2025-07-03T05:54:27+00:00</lastmod>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
     <priority>1.00</priority>
+  </url>
+  <url>
+    <loc>https://campushub.my/app</loc>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://campushub.my/parcelms</loc>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://campushub.my/nexo</loc>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://campushub.my/one</loc>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://campushub.my/solutions</loc>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://campushub.my/about</loc>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
+    <priority>0.80</priority>
   </url>
   <url>
     <loc>https://campushub.my/tracker/</loc>
-    <lastmod>2025-07-03T05:54:27+00:00</lastmod>
-    <priority>1.00</priority>
-  </url>
-  <url>
-    <loc>https://store.campushub.my/</loc>
-    <lastmod>2025-07-03T05:54:27+00:00</lastmod>
-    <priority>1.00</priority>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
+    <priority>0.80</priority>
   </url>
 
 

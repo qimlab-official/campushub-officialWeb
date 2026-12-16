@@ -8,10 +8,16 @@
     ],
     "cleanUrls": true,
     "trailingSlash": false,
-    "rewrites": [
+    "redirects": [
       {
-        "source": "/account/__/auth/action",
-        "destination": "/account/index.html"
+        "source": "/postalhub",
+        "destination": "/parcelms",
+        "type": 301
+      },
+      {
+        "source": "/postalhub.html",
+        "destination": "/parcelms",
+        "type": 301
       }
     ]
   }

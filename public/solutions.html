@@ -1,1021 +1,387 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth overflow-x-hidden">
+<html lang="en" class="scroll-smooth">
 
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Campus Hub</title>
-  <meta
-    content="Campus Hub - The SaaS ecosystem connecting students for parcel management, printing, 3D printing, point reward programs, and more."
-    name="description">
-  <meta content="Campus Hub, SaaS, Parcel Management, Nexo POS, Printing, 3D Printing, Point Rewards" name="keywords">
-  <meta name="robots" content="index, follow">
-
-  <!-- Social Media Tag -->
-  <meta property="og:title" content="Campus Hub">
-  <meta property="og:description"
-    content="Campus Hub - The SaaS ecosystem connecting students for parcel management, printing, 3D printing, point reward programs, and more.">
-  <meta property="og:image" content="https://campushub.my/assets/img/logo/icon-512.png">
-  <meta property="og:url" content="https://campushub.my">
-  <meta property="og:type" content="website">
-
-  <!-- Favicons -->
-  <link href="/assets/img/logo/icon-512.png" rel="icon">
-  <link href="/assets/img/logo/apple-touch-icon.png" rel="apple-touch-icon">
-
-  <!-- Tailwind CSS -->
+  <title>Solutions — Campus Hub Ecosystem</title>
+  <meta content="Tailored digital campus ecosystem solutions for universities, campus retailers, student societies, and students." name="description">
+  <link href="assets/img/logo/icon-512.png" rel="icon">
   <script src="https://cdn.tailwindcss.com" data-cfasync="false"></script>
-  <script src="/assets/js/footer-component.js"></script>
-
-  <!-- Font Awesome for Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-  <!-- Google Fonts: Inter & Space Grotesk -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap"
-    rel="stylesheet">
-
-  <script>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Caveat:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
     tailwind.config = {
-      darkMode: 'class',
       theme: {
         extend: {
           fontFamily: {
-            sans: ['Inter', 'sans-serif'],
-            display: ['Space Grotesk', 'sans-serif'],
-          },
-          colors: {
-            brand: {
-              50: '#f0fdfa',
-              100: '#ccfbf1',
-              500: '#14b8a6', // Teal
-              600: '#0d9488',
-              900: '#134e4a',
-            },
-            nexo: {
-              500: '#a855f7', // Purple
-            },
-            postal: {
-              500: '#3b82f6', // Blue
-            },
-            bg: '#09090b',
-            surface: '#18181b',
-            border: '#27272a'
-          },
-          animation: {
-            'float': 'float 6s ease-in-out infinite',
-            'marquee': 'marquee 30s linear infinite',
-            'pulse-glow': 'pulse-glow 2s cubic-bezier(0.4, 0, 0.6, 1) infinite',
-          },
-          keyframes: {
-            float: {
-              '0%, 100%': { transform: 'translateY(0)' },
-              '50%': { transform: 'translateY(-15px)' },
-            },
-            marquee: {
-              '0%': { transform: 'translateX(0%)' },
-              '100%': { transform: 'translateX(-50%)' },
-            },
-            'pulse-glow': {
-              '0%, 100%': { opacity: 1 },
-              '50%': { opacity: .5 },
-            }
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+            display: ['Bricolage Grotesque', 'Plus Jakarta Sans', 'sans-serif'],
+            doodle: ['Caveat', 'cursive'],
           }
         }
       }
     }
   </script>
-
-  <link rel="stylesheet" href="/assets/css/main.css">
-
+  <link rel="stylesheet" href="assets/css/main.css">
+  <script src="assets/js/campus-ui.js" data-cfasync="false" defer></script>
 </head>
 
-<body class="bg-[#09090b] text-[#f4f4f5] antialiased relative selection:bg-brand-500 selection:text-white overflow-x-hidden">
-
-  <!-- Ambient Background Lighting -->
-  <div class="fixed inset-0 bg-grid z-[-2] pointer-events-none"></div>
-  <div class="glow-blob bg-brand-500 w-[300px] h-[300px] sm:w-[600px] sm:h-[600px] top-[-20%] left-[-10%]"></div>
-  <div class="glow-blob bg-nexo-500 w-[250px] h-[250px] sm:w-[500px] sm:h-[500px] bottom-[10%] right-[-10%]"></div>
-  <div class="glow-blob bg-postal-500 w-[200px] h-[200px] sm:w-[400px] sm:h-[400px] top-[40%] left-[20%] opacity-10">
-  </div>
-
-  <!-- Navigation -->
-  <nav class="fixed  w-full z-50 transition-all duration-300 py-3 sm:py-4" id="navbar">
-    <div class="max-w-7xl mx-auto px-3  lg:px-8">
-      <div class="glass rounded-2xl px-3 sm:px-4 py-3 flex justify-between items-center shadow-lg">
-        <a href="#" class="flex items-center gap-2 sm:gap-3 group min-w-0 flex-shrink">
-          <div
-            class="w-8 h-8 flex-shrink-0 rounded-lg bg-gradient-to-br from-white to-white flex items-center justify-center text-white font-bold shadow-[0_0_15px_rgba(138,87,204,0.4)]">
-            <img class="w-8 h-8" src="/assets/img/logo/icon-512.png" alt="Campus Hub Logo" />
+<body class="bg-notebook text-[#1E1B2E] antialiased relative selection:bg-[#FEF9C3]">
+  <div class="pastel-blob bg-[#BAE6FD] w-[420px] h-[420px] top-[-10%] left-[-8%]"></div>
+  <div class="pastel-blob bg-[#FBCFE8] w-[380px] h-[380px] bottom-[10%] right-[-8%]"></div>
+  <!-- Header & Floating Pastel Navbar -->
+  <header class="site-header" id="navbar">
+    <nav class="max-w-7xl mx-auto" aria-label="Main Navigation">
+      <div class="nav-pill px-3 sm:px-5 py-2.5 flex justify-between items-center gap-2">
+        <a href="index.html" class="flex items-center gap-2.5 group min-w-0 flex-shrink-0">
+          <div class="w-9 h-9 rounded-full bg-[#F3EEFF] border-2 border-[#1E1B2E] flex items-center justify-center overflow-hidden transition-transform duration-300 group-hover:rotate-12 group-hover:scale-105">
+            <img class="w-7 h-7 object-contain" src="assets/img/logo/icon-512.png" alt="Campus Hub Logo" />
           </div>
-          <span class="font-display font-bold text-lg sm:text-xl text-white tracking-tight truncate">Campus Hub</span>
+          <div class="flex items-center gap-1.5">
+            <span class="font-display font-extrabold text-lg sm:text-xl text-[#1E1B2E] tracking-tight">Campus Hub</span>
+            <span class="hidden sm:inline-block font-doodle text-sm font-bold text-[#6D28D9] -rotate-6 bg-[#FEF9C3] px-2 py-0.5 rounded-full border border-[#1E1B2E]/20">campus OS</span>
+          </div>
         </a>
 
-        <!-- Desktop Nav Links -->
-        <div class="hidden md:flex items-center space-x-1">
+        <div class="hidden md:flex items-center gap-1">
+          <a href="index.html" class="px-4 py-2 rounded-full text-sm font-semibold transition-all text-[#575366] hover:text-[#1E1B2E] hover:bg-[#FAF6EC]">Home</a>
 
-          <!-- Home -->
-          <a href="#" id="nav-home"
-            class="nav-link text-sm font-medium px-4 py-2 rounded-lg text-zinc-300 hover:text-white hover:bg-white/10 transition-all duration-200"
-            data-section="home">Home</a>
-
-          <!-- Ecosystem with Dropdown -->
           <div class="relative" id="ecosystem-dropdown-wrapper">
-            <button id="ecosystem-btn"
-              class="nav-link flex items-center gap-1.5 text-sm font-medium px-4 py-2 rounded-lg text-zinc-300 hover:text-white hover:bg-white/10 transition-all duration-200"
-              aria-haspopup="true" aria-expanded="false" data-section="ecosystem">
+            <button id="ecosystem-btn" type="button"
+              class="flex items-center gap-1.5 px-4 py-2 rounded-full text-sm font-semibold transition-all cursor-pointer text-[#575366] hover:text-[#1E1B2E] hover:bg-[#FAF6EC]"
+              aria-haspopup="true" aria-expanded="false">
               Ecosystem
-              <i class="fa-solid fa-chevron-down text-xs transition-transform duration-200" id="ecosystem-chevron"></i>
+              <i class="fa-solid fa-chevron-down text-[10px] transition-transform duration-200" id="ecosystem-chevron"></i>
             </button>
-
-            <!-- Dropdown Panel -->
-            <div id="ecosystem-dropdown"
-              class="absolute top-full left-0 mt-2 w-48 rounded-xl py-2 opacity-0 invisible translate-y-1 transition-all duration-200 z-50 shadow-2xl"
-              style="background: rgba(18,18,20,0.75); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid rgba(255,255,255,0.1);">
-              <a href="app.html" id="nav-item1"
-                class="dropdown-link flex items-center gap-2 px-4 py-2.5 text-sm text-zinc-300 hover:text-white hover:bg-white/10 transition-all duration-150"
-                data-section="item1">
-                Campus Hub
-              </a>
-              <a href="postalhub.html" id="nav-item2"
-                class="dropdown-link flex items-center gap-2 px-4 py-2.5 text-sm text-zinc-300 hover:text-white hover:bg-white/10 transition-all duration-150"
-                data-section="item2">
-                Postal Hub
-              </a>
-              <a href="nexo.html" id="nav-item3"
-                class="dropdown-link flex items-center gap-2 px-4 py-2.5 text-sm text-zinc-300 hover:text-white hover:bg-white/10 transition-all duration-150"
-                data-section="item3">
-                Nexo Cloud
-              </a>
+            <div id="ecosystem-dropdown" class="nav-dropdown-wrap">
+              <div class="nav-dropdown-panel">
+                <a href="app.html" class="flex items-center gap-3 px-3 py-2.5 rounded-2xl hover:bg-[#F3EEFF] transition-colors group">
+                  <div class="w-9 h-9 rounded-xl bg-white border-2 border-[#1E1B2E] flex items-center justify-center flex-shrink-0 group-hover:scale-105 transition-transform">
+                    <img src="assets/img/logo/icon-512.png" alt="Campus Hub" class="w-6 h-6 object-contain" />
+                  </div>
+                  <div>
+                    <div class="text-sm font-bold text-[#1E1B2E]">Campus Hub App</div>
+                    <div class="text-[11px] text-[#575366]">Core student superapp</div>
+                  </div>
+                </a>
+                <a href="parcelms.html" class="flex items-center gap-3 px-3 py-2.5 rounded-2xl hover:bg-[#FFF1E2] transition-colors group mt-1">
+                  <div class="w-9 h-9 rounded-xl bg-white border-2 border-[#1E1B2E] flex items-center justify-center flex-shrink-0 group-hover:scale-105 transition-transform">
+                    <img src="assets/img/logo/postalhub/Icon-512.png" alt="ParcelMS" class="w-6 h-6 object-contain" />
+                  </div>
+                  <div>
+                    <div class="text-sm font-bold text-[#1E1B2E]">ParcelMS</div>
+                    <div class="text-[11px] text-[#575366]">Campus parcel management</div>
+                  </div>
+                </a>
+                <a href="nexo.html" class="flex items-center gap-3 px-3 py-2.5 rounded-2xl hover:bg-[#E7FBF0] transition-colors group mt-1">
+                  <div class="w-9 h-9 rounded-xl bg-white border-2 border-[#1E1B2E] flex items-center justify-center flex-shrink-0 group-hover:scale-105 transition-transform">
+                    <img src="assets/img/logo/nexo_pos/icon-512.png" alt="NexoPOS" class="w-6 h-6 object-contain" />
+                  </div>
+                  <div>
+                    <div class="text-sm font-bold text-[#1E1B2E]">NexoPOS</div>
+                    <div class="text-[11px] text-[#575366]">Retail & cafe cloud POS</div>
+                  </div>
+                </a>
+                <a href="one.html" class="flex items-center gap-3 px-3 py-2.5 rounded-2xl hover:bg-[#FCEBF4] transition-colors group mt-1">
+                  <div class="w-9 h-9 rounded-xl bg-[#FCEBF4] border-2 border-[#1E1B2E] flex items-center justify-center flex-shrink-0 text-[#DB2777] text-sm group-hover:scale-105 transition-transform">
+                    <i class="fa-solid fa-people-group"></i>
+                  </div>
+                  <div>
+                    <div class="text-sm font-bold text-[#1E1B2E]">One</div>
+                    <div class="text-[11px] text-[#575366]">Student clubs & societies</div>
+                  </div>
+                </a>
+                <a href="https://tracking.campushub.my" target="_blank" rel="noopener" class="flex items-center gap-3 px-3 py-2.5 rounded-2xl hover:bg-[#E6F4FE] transition-colors group mt-1">
+                  <div class="w-9 h-9 rounded-xl bg-[#E6F4FE] border-2 border-[#1E1B2E] flex items-center justify-center flex-shrink-0 text-[#0284C7] text-sm group-hover:scale-105 transition-transform">
+                    <i class="fa-solid fa-magnifying-glass-location"></i>
+                  </div>
+                  <div>
+                    <div class="text-sm font-bold text-[#1E1B2E]">Parcel Tracking <i class="fa-solid fa-arrow-up-right-from-square text-[9px] ml-0.5 opacity-60"></i></div>
+                    <div class="text-[11px] text-[#575366]">tracking.campushub.my</div>
+                  </div>
+                </a>
+              </div>
             </div>
           </div>
-          <!-- Ecosystem with Dropdown -->
+
           <div class="relative" id="solution-dropdown-wrapper">
-            <button id="solution-btn"
-              class="nav-link flex items-center gap-1.5 text-sm font-medium px-4 py-2 rounded-lg text-zinc-300 hover:text-white hover:bg-white/10 transition-all duration-200"
-              aria-haspopup="true" aria-expanded="false" data-section="solution">
+            <button id="solution-btn" type="button"
+              class="flex items-center gap-1.5 px-4 py-2 rounded-full text-sm font-semibold transition-all cursor-pointer nav-link-active"
+              aria-haspopup="true" aria-expanded="false">
               Solutions
-              <i class="fa-solid fa-chevron-down text-xs transition-transform duration-200" id="solution-chevron"></i>
+              <i class="fa-solid fa-chevron-down text-[10px] transition-transform duration-200" id="solution-chevron"></i>
             </button>
-
-            <!-- Dropdown Panel -->
-            <div id="solution-dropdown"
-              class="absolute top-full left-0 mt-2 w-48 rounded-xl py-2 opacity-0 invisible translate-y-1 transition-all duration-200 z-50 shadow-2xl"
-              style="background: rgba(18,18,20,0.75); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid rgba(255,255,255,0.1);">
-              <a href="app.html" id="nav-item1"
-                class="dropdown-link flex items-center gap-2 px-4 py-2.5 text-sm text-zinc-300 hover:text-white hover:bg-white/10 transition-all duration-150"
-                data-section="item1">
-                For Universities
-              </a>
-              <a href="postalhub.html" id="nav-item2"
-                class="dropdown-link flex items-center gap-2 px-4 py-2.5 text-sm text-zinc-300 hover:text-white hover:bg-white/10 transition-all duration-150"
-                data-section="item2">
-                For Retailers
-              </a>
-              <a href="nexo.html" id="nav-item3"
-                class="dropdown-link flex items-center gap-2 px-4 py-2.5 text-sm text-zinc-300 hover:text-white hover:bg-white/10 transition-all duration-150"
-                data-section="item3">
-                For Student Union
-              </a>
+            <div id="solution-dropdown" class="nav-dropdown-wrap">
+              <div class="nav-dropdown-panel">
+                <a href="solutions.html#universities" class="flex items-center gap-3 px-3 py-2.5 rounded-2xl hover:bg-[#E6F4FE] transition-colors">
+                  <span class="w-8 h-8 rounded-xl bg-[#E6F4FE] border border-[#1E1B2E]/20 flex items-center justify-center text-[#0284C7] text-xs"><i class="fa-solid fa-building-columns"></i></span>
+                  <div>
+                    <div class="text-sm font-bold text-[#1E1B2E]">For Universities</div>
+                    <div class="text-[11px] text-[#575366]">Unified digital campus</div>
+                  </div>
+                </a>
+                <a href="solutions.html#retailers" class="flex items-center gap-3 px-3 py-2.5 rounded-2xl hover:bg-[#E7FBF0] transition-colors mt-1">
+                  <span class="w-8 h-8 rounded-xl bg-[#E7FBF0] border border-[#1E1B2E]/20 flex items-center justify-center text-[#059669] text-xs"><i class="fa-solid fa-store"></i></span>
+                  <div>
+                    <div class="text-sm font-bold text-[#1E1B2E]">For Retailers</div>
+                    <div class="text-[11px] text-[#575366]">Cafes, marts & vendors</div>
+                  </div>
+                </a>
+                <a href="solutions.html#societies" class="flex items-center gap-3 px-3 py-2.5 rounded-2xl hover:bg-[#FCEBF4] transition-colors mt-1">
+                  <span class="w-8 h-8 rounded-xl bg-[#FCEBF4] border border-[#1E1B2E]/20 flex items-center justify-center text-[#DB2777] text-xs"><i class="fa-solid fa-users"></i></span>
+                  <div>
+                    <div class="text-sm font-bold text-[#1E1B2E]">For Student Unions</div>
+                    <div class="text-[11px] text-[#575366]">Clubs, societies & events</div>
+                  </div>
+                </a>
+              </div>
             </div>
           </div>
 
-          <!-- Solution -->
-          <a href="#contact" id="nav-solution"
-            class="nav-link text-sm font-medium px-4 py-2 rounded-lg text-zinc-300 hover:text-white hover:bg-white/10 transition-all duration-200"
-            data-section="solution">About</a>
-
+          <a href="about.html" class="px-4 py-2 rounded-full text-sm font-semibold transition-all text-[#575366] hover:text-[#1E1B2E] hover:bg-[#FAF6EC]">About</a>
         </div>
 
-        <div class="hidden md:block flex-shrink-0">
-          <a href="#contact"
-            class="px-5 py-2.5 rounded-xl bg-white text-black text-sm font-semibold hover:bg-zinc-200 transition-all hover:shadow-[0_0_20px_rgba(255,255,255,0.2)]">
+        <div class="hidden md:flex items-center gap-2.5 flex-shrink-0">
+          <a href="get-app.html" class="px-4 py-2 rounded-full text-sm font-bold text-[#1E1B2E] hover:bg-[#FEF9C3] border border-transparent hover:border-[#1E1B2E]/20 transition-all">
+            <i class="fa-solid fa-mobile-screen-button mr-1.5 text-[#6D28D9]"></i>Get App
+          </a>
+          <a href="index.html#contact" class="btn-ink px-5 py-2 text-sm">
             Get Started
+            <i class="fa-solid fa-arrow-right text-xs"></i>
           </a>
         </div>
 
-        <button id="mobile-menu-btn"
-          class="md:hidden flex-shrink-0 ml-2 w-10 h-10 flex items-center justify-center rounded-xl text-zinc-400 hover:text-white hover:bg-white/10 transition-colors focus:outline-none"
+        <button id="mobile-menu-btn" type="button"
+          class="md:hidden w-10 h-10 rounded-full border-2 border-[#1E1B2E] bg-[#FEF9C3] flex items-center justify-center text-[#1E1B2E] hover:bg-[#FDE047] transition-colors cursor-pointer"
           aria-label="Toggle Menu" aria-expanded="false">
-          <i class="fa-solid fa-bars text-lg" id="menu-icon"></i>
+          <i class="fa-solid fa-bars text-base" id="menu-icon"></i>
         </button>
       </div>
 
-      <!-- Mobile Menu Dropdown -->
       <div id="mobile-menu"
-        class="hidden md:hidden mt-2 glass rounded-2xl p-3 flex-col space-y-1 shadow-xl border border-white/5 opacity-0 transition-all duration-300">
-
-        <!-- Mobile: Home -->
-        <a href="#" id="mob-home"
-          class="mob-nav-link text-sm font-medium text-zinc-300 hover:text-white transition-colors flex items-center gap-3 px-3 py-3 rounded-xl hover:bg-white/5"
-          data-section="home">
-          Home
+        class="hidden md:hidden mt-3 bg-white border-2 border-[#1E1B2E] rounded-3xl p-4 flex-col space-y-1 shadow-[5px_6px_0_rgba(30,27,46,0.12)] opacity-0 transition-all duration-200">
+        <a href="index.html" class="flex items-center justify-between px-4 py-3 rounded-2xl text-sm font-bold text-[#1E1B2E] hover:bg-[#F3EEFF]">
+          <span>Home</span>
+          <i class="fa-solid fa-house text-xs text-[#6D28D9]"></i>
         </a>
-
-        <!-- Mobile: Ecosystem (accordion) -->
         <div>
-          <button id="mob-ecosystem-btn"
-            class="mob-nav-link w-full text-sm font-medium text-zinc-300 hover:text-white transition-colors flex items-center gap-3 px-3 py-3 rounded-xl hover:bg-white/5"
-            data-section="ecosystem" aria-expanded="false">
-            <span class="flex-1 text-left">Ecosystem</span>
-            <i class="fa-solid fa-chevron-down text-xs text-zinc-500 transition-transform duration-200"
-              id="mob-ecosystem-chevron"></i>
+          <button id="mob-ecosystem-btn" type="button"
+            class="w-full flex items-center justify-between px-4 py-3 rounded-2xl text-sm font-bold text-[#1E1B2E] hover:bg-[#FAF6EC]"
+            aria-expanded="false">
+            <span>Ecosystem</span>
+            <i class="fa-solid fa-chevron-down text-xs transition-transform duration-200" id="mob-ecosystem-chevron"></i>
           </button>
-
-          <!-- Mobile Submenu -->
-          <div id="mob-ecosystem-submenu" class="hidden flex-col pl-10 space-y-0.5 mt-1">
-            <a href="app.html" id="mob-item1"
-              class="mob-dropdown-link text-sm text-zinc-400 hover:text-white flex items-center gap-2 px-3 py-2.5 rounded-xl hover:bg-white/5 transition-colors"
-              data-section="item1">
-              Campus Hub
+          <div id="mob-ecosystem-submenu" class="hidden flex-col pl-4 pr-2 pb-1 space-y-1">
+            <a href="app.html" class="flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-sm font-semibold text-[#575366] hover:text-[#1E1B2E] hover:bg-[#F3EEFF]">
+              <img src="assets/img/logo/icon-512.png" alt="" class="w-5 h-5" /> Campus Hub App
             </a>
-            <a href="postalhub.html" id="mob-item2"
-              class="mob-dropdown-link text-sm text-zinc-400 hover:text-white flex items-center gap-2 px-3 py-2.5 rounded-xl hover:bg-white/5 transition-colors"
-              data-section="item2">
-              Postal Hub
+            <a href="parcelms.html" class="flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-sm font-semibold text-[#575366] hover:text-[#1E1B2E] hover:bg-[#FFF1E2]">
+              <img src="assets/img/logo/postalhub/Icon-512.png" alt="" class="w-5 h-5" /> ParcelMS
             </a>
-            <a href="nexo.html" id="mob-item3"
-              class="mob-dropdown-link text-sm text-zinc-400 hover:text-white flex items-center gap-2 px-3 py-2.5 rounded-xl hover:bg-white/5 transition-colors"
-              data-section="item3">
-              Nexo Cloud
+            <a href="nexo.html" class="flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-sm font-semibold text-[#575366] hover:text-[#1E1B2E] hover:bg-[#E7FBF0]">
+              <img src="assets/img/logo/nexo_pos/icon-512.png" alt="" class="w-5 h-5" /> NexoPOS
+            </a>
+            <a href="one.html" class="flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-sm font-semibold text-[#575366] hover:text-[#1E1B2E] hover:bg-[#FCEBF4]">
+              <i class="fa-solid fa-people-group text-[#DB2777] w-5 text-center"></i> One
+            </a>
+            <a href="https://tracking.campushub.my" target="_blank" rel="noopener" class="flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-sm font-semibold text-[#575366] hover:text-[#1E1B2E] hover:bg-[#E6F4FE]">
+              <i class="fa-solid fa-magnifying-glass-location text-[#0284C7] w-5 text-center"></i> Parcel Tracking
             </a>
           </div>
         </div>
-
-        <!-- Mobile: Solution (accordion) -->
         <div>
-          <button id="mob-solution-btn"
-            class="mob-nav-link w-full text-sm font-medium text-zinc-300 hover:text-white transition-colors flex items-center gap-3 px-3 py-3 rounded-xl hover:bg-white/5"
-            data-section="solution" aria-expanded="false">
-            <span class="flex-1 text-left">Solutions</span>
-            <i class="fa-solid fa-chevron-down text-xs text-zinc-500 transition-transform duration-200"
-              id="mob-solution-chevron"></i>
+          <button id="mob-solution-btn" type="button"
+            class="w-full flex items-center justify-between px-4 py-3 rounded-2xl text-sm font-bold text-[#1E1B2E] hover:bg-[#FAF6EC]"
+            aria-expanded="false">
+            <span>Solutions</span>
+            <i class="fa-solid fa-chevron-down text-xs transition-transform duration-200" id="mob-solution-chevron"></i>
           </button>
-
-          <!-- Mobile Submenu -->
-          <div id="mob-solution-submenu" class="hidden flex-col pl-10 space-y-0.5 mt-1">
-            <a href="app.html" id="mob-item1"
-              class="mob-dropdown-link text-sm text-zinc-400 hover:text-white flex items-center gap-2 px-3 py-2.5 rounded-xl hover:bg-white/5 transition-colors"
-              data-section="item1">
-              For Universities
-            </a>
-            <a href="postalhub.html" id="mob-item2"
-              class="mob-dropdown-link text-sm text-zinc-400 hover:text-white flex items-center gap-2 px-3 py-2.5 rounded-xl hover:bg-white/5 transition-colors"
-              data-section="item2">
-              For Retailers
-            </a>
-            <a href="nexo.html" id="mob-item3"
-              class="mob-dropdown-link text-sm text-zinc-400 hover:text-white flex items-center gap-2 px-3 py-2.5 rounded-xl hover:bg-white/5 transition-colors"
-              data-section="item3">
-              For Student Union
-            </a>
+          <div id="mob-solution-submenu" class="hidden flex-col pl-4 pr-2 pb-1 space-y-1">
+            <a href="solutions.html#universities" class="px-3 py-2.5 rounded-xl text-sm font-semibold text-[#575366] hover:text-[#1E1B2E] hover:bg-[#E6F4FE]">For Universities</a>
+            <a href="solutions.html#retailers" class="px-3 py-2.5 rounded-xl text-sm font-semibold text-[#575366] hover:text-[#1E1B2E] hover:bg-[#E7FBF0]">For Retailers</a>
+            <a href="solutions.html#societies" class="px-3 py-2.5 rounded-xl text-sm font-semibold text-[#575366] hover:text-[#1E1B2E] hover:bg-[#FCEBF4]">For Student Unions</a>
           </div>
         </div>
-
-        <!-- Mobile: Solution -->
-        <a href="#contact" id="mob-solution"
-          class="mob-nav-link text-sm font-medium text-zinc-300 hover:text-white transition-colors flex items-center gap-3 px-3 py-3 rounded-xl hover:bg-white/5"
-          data-section="solution">
-          About
+        <a href="about.html" class="flex items-center justify-between px-4 py-3 rounded-2xl text-sm font-bold text-[#1E1B2E] hover:bg-[#FAF6EC]">
+          <span>About</span>
+          <i class="fa-solid fa-heart text-xs text-[#DB2777]"></i>
         </a>
-
-        <div class="pt-2 mt-1 border-t border-white/10">
-          <a href="#contact"
-            class="py-3 rounded-xl bg-white text-black text-sm font-semibold hover:bg-zinc-200 transition-all text-center flex items-center justify-center gap-2 shadow-md">
-            Get Started
-          </a>
+        <div class="pt-3 mt-2 border-t-2 border-dashed border-[#1E1B2E]/10 grid grid-cols-2 gap-2">
+          <a href="get-app.html" class="btn-pastel py-2.5 text-sm">Get App</a>
+          <a href="index.html#contact" class="btn-ink py-2.5 text-sm">Get Started</a>
         </div>
       </div>
-    </div>
-  </nav>
+    </nav>
+  </header>
 
-  <!-- Hero Section -->
-  <section
-    class="relative pt-32 pb-16 sm:pt-40 sm:pb-20 lg:pt-48 lg:pb-32 overflow-hidden flex flex-col items-center justify-center min-h-[90vh]">
-    <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10 text-center w-full">
-
-
-
-      <h1
-        class="reveal font-display text-4xl sm:text-5xl md:text-7xl lg:text-8xl font-bold tracking-tighter mb-6 leading-[1.1]">
-        One Superapp.<br>
-        <span class="text-gradient-brand">Endless Possibilities.</span>
+  <section class="pt-32 pb-12 sm:pt-40 sm:pb-16 text-center">
+    <div class="max-w-4xl mx-auto px-5 sm:px-6 lg:px-8 reveal">
+      <span class="font-doodle text-2xl font-bold text-[#0284C7] block mb-2">built for the whole campus community ✦</span>
+      <h1 class="font-display text-4xl sm:text-6xl font-extrabold text-[#1E1B2E] leading-tight mb-5">
+        Tailored Solutions for <span class="marker-highlight">Every Stakeholder.</span>
       </h1>
-
-      <p
-        class="reveal text-base sm:text-lg md:text-xl text-zinc-400 max-w-2xl mx-auto mb-10 leading-relaxed font-light px-2">
-        Connect your entire institution. Deliver seamless services, elevate local campus commerce, and redefine the
-        student experience with a single interconnected ecosystem.
+      <p class="text-[#575366] text-base sm:text-lg font-medium max-w-2xl mx-auto">
+        Campus Hub isn't just a student app — it's a living digital ecosystem connecting universities, retailers, student societies, and students under one roof.
       </p>
-
-      <div class="reveal flex flex-col sm:flex-row justify-center gap-4">
-        <a href="#ecosystem"
-          class="bg-white text-black px-8 py-4 rounded-xl font-semibold text-base transition-all hover:scale-105 hover:shadow-[0_0_30px_rgba(255,255,255,0.3)] flex items-center justify-center gap-2">
-          Explore the Ecosystem
-        </a>
-        <a href="#contact"
-          class="glass text-white px-8 py-4 rounded-xl font-semibold text-base transition-all hover:bg-white/10 flex items-center justify-center gap-2">
-          Contact Us
-        </a>
-      </div>
-    </div>
-
-    <!-- Floating UI Elements -->
-    <div class="absolute inset-0 z-0 pointer-events-none overflow-hidden max-w-7xl mx-auto">
-      <!-- App Card -->
-      <div
-        class="hidden lg:flex absolute top-[20%] left-[5%] glass-card p-4 rounded-2xl w-64 items-center gap-4 animate-float border-white/10 shadow-2xl"
-        style="animation-delay: 0s;">
-        <div class="w-12 h-12 rounded-full bg-brand-500/20 flex items-center justify-center text-brand-400 text-xl"><i
-            class="fa-solid fa-print"></i></div>
-        <div>
-          <div class="text-sm font-bold text-white">Cloud Print</div>
-          <div class="text-xs text-zinc-400">Sent to Library Printer</div>
-        </div>
-      </div>
-      <!-- POS Card -->
-      <div
-        class="hidden lg:flex absolute top-[60%] right-[5%] glass-card p-4 rounded-2xl w-64 items-center gap-4 animate-float border-white/10 shadow-2xl"
-        style="animation-delay: -2s;">
-        <div class="w-12 h-12 rounded-full bg-nexo-500/20 flex items-center justify-center text-nexo-500 text-xl"><i
-            class="fa-solid fa-mug-hot"></i></div>
-        <div>
-          <div class="text-sm font-bold text-white">Campus Cafe</div>
-          <div class="text-xs text-zinc-400">+50 Reward Points</div>
-        </div>
-      </div>
-      <!-- Postal Card -->
-      <div
-        class="hidden lg:flex absolute bottom-[10%] left-[15%] glass-card p-4 rounded-2xl w-64 items-center gap-4 animate-float border-white/10 shadow-2xl"
-        style="animation-delay: -4s;">
-        <div class="w-12 h-12 rounded-full bg-postal-500/20 flex items-center justify-center text-postal-500 text-xl"><i
-            class="fa-solid fa-box"></i></div>
-        <div>
-          <div class="text-sm font-bold text-white">Parcel Arrived</div>
-          <div class="text-xs text-zinc-400">Ready at Postal Hub</div>
-        </div>
-      </div>
     </div>
   </section>
 
-  <!-- Features Marquee -->
-  <div class="w-full bg-brand-900/20 border-y border-white/5 py-4 overflow-hidden relative backdrop-blur-sm">
-    <div class="absolute left-0 top-0 w-24 h-full bg-gradient-to-r from-bg to-transparent z-10"></div>
-    <div class="absolute right-0 top-0 w-24 h-full bg-gradient-to-l from-bg to-transparent z-10"></div>
+  <section class="pb-20">
+    <div class="max-w-6xl mx-auto px-5 sm:px-6 lg:px-8 space-y-8">
 
-    <div class="flex w-max animate-marquee">
-      <div
-        class="flex min-w-[100vw] shrink-0 gap-8 px-4 justify-around items-center text-sm font-medium text-brand-100/60 uppercase tracking-widest whitespace-nowrap">
-        <span class="flex items-center gap-2"><i class="fa-solid fa-cube text-brand-500"></i> Parcel Tracking</span>
-        <span class="flex items-center gap-2"><i class="fa-solid fa-print text-brand-500"></i> Cloud Printing</span>
-        <span class="flex items-center gap-2"><i class="fa-solid fa-star text-brand-500"></i> Reward System</span>
-        <span class="flex items-center gap-2"><i class="fa-solid fa-store text-brand-500"></i> Campus
-          Marketplaces</span>
-        <span class="flex items-center gap-2"><i class="fa-solid fa-cash-register text-brand-500"></i> Cloud POS</span>
-      </div>
-      <div
-        class="flex min-w-[100vw] shrink-0 gap-8 px-4 justify-around items-center text-sm font-medium text-brand-100/60 uppercase tracking-widest whitespace-nowrap">
-        <span class="flex items-center gap-2"><i class="fa-solid fa-cube text-brand-500"></i> Parcel Tracking</span>
-        <span class="flex items-center gap-2"><i class="fa-solid fa-print text-brand-500"></i> Cloud Printing</span>
-        <span class="flex items-center gap-2"><i class="fa-solid fa-star text-brand-500"></i> Reward System</span>
-        <span class="flex items-center gap-2"><i class="fa-solid fa-store text-brand-500"></i> Campus
-          Marketplaces</span>
-        <span class="flex items-center gap-2"><i class="fa-solid fa-cash-register text-brand-500"></i> Cloud POS</span>
-      </div>
-    </div>
-  </div>
-
-  <!-- Ecosystem Bento Grid Section -->
-  <section id="ecosystem" class="py-16 sm:py-24 lg:py-32 relative">
-    <div class="max-w-7xl mx-auto px-6 lg:px-8">
-      <div class="reveal text-center max-w-3xl mx-auto mb-20">
-        <h2 class="font-display text-3xl md:text-5xl font-bold mb-6">The <span class="text-white">Interconnected</span>
-          Ecosystem</h2>
-        <p class="text-zinc-400 text-lg">Powerful standalone platforms that communicate flawlessly. Eliminate silos and
-          unify the entire campus experience.</p>
-      </div>
-
-      <!-- Bento Grid -->
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 auto-rows-[minmax(250px,auto)]">
-
-        <!-- Main App (Spans 2 columns on desktop) -->
-        <div class="reveal md:col-span-2 glass-card rounded-3xl p-8 relative overflow-hidden group">
-          <div
-            class="absolute top-0 right-0 w-64 h-64 bg-brand-500/10 rounded-full blur-3xl -mr-20 -mt-20 group-hover:bg-brand-500/20 transition-all duration-500">
-          </div>
-
-          <div class="flex flex-col h-full justify-between relative z-10">
-            <div class="flex justify-between items-start mb-8">
-              <div
-                class="w-12 h-12 rounded-xl bg-white border border-white/10 flex items-center justify-center text-brand-400 text-2xl shadow-lg">
-                <img class="w-10 h-10" src="/assets/img/logo/icon-512.png" alt="Campus Hub Logo" />
-              </div>
-              <span
-                class="px-3 py-1 bg-brand-500/20 text-brand-300 border border-brand-500/30 rounded-full text-xs font-semibold">Core
-                Superapp</span>
-            </div>
-
-            <div>
-              <h3 class="font-display text-3xl font-bold text-white mb-4">Campus Hub app</h3>
-              <p class="text-zinc-400 text-base max-w-md leading-relaxed mb-6">
-                The centralized entry point for all stakeholders. Manage daily campus life, from tracking parcels and
-                booking cloud-printing to navigating local marketplaces and earning ecosystem-wide rewards.
-              </p>
-              <div class="flex gap-3 flex-wrap">
-                <span class="px-3 py-1.5 bg-zinc-800/50 rounded-lg text-xs text-zinc-300 border border-white/5">Parcel
-                  Tracker</span>
-                <span
-                  class="px-3 py-1.5 bg-zinc-800/50 rounded-lg text-xs text-zinc-300 border border-white/5">Cloud-Printing</span>
-                <span
-                  class="px-3 py-1.5 bg-zinc-800/50 rounded-lg text-xs text-zinc-300 border border-white/5">Marketplaces</span>
-                <span
-                  class="px-3 py-1.5 bg-zinc-800/50 rounded-lg text-xs text-zinc-300 border border-white/5">Rewards</span>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Nexo POS -->
-        <div class="reveal md:col-span-1 glass-card rounded-3xl p-8 relative overflow-hidden group"
-          style="transition-delay: 100ms;">
-          <div
-            class="absolute top-0 right-0 w-48 h-48 bg-nexo-500/10 rounded-full blur-3xl -mr-10 -mt-10 group-hover:bg-nexo-500/20 transition-all duration-500">
-          </div>
-
-          <div class="flex flex-col h-full justify-between relative z-10">
-            <div
-              class="w-12 h-12 rounded-2xl bg-white border border-white/10 flex items-center justify-center text-nexo-400 text-xl shadow-lg mb-8">
-              <img class="w-10 h-10" src="/assets/img/logo/nexo_pos/icon-512.png" alt="Campus Hub Logo" />
-            </div>
-
-            <div>
-              <h3 class="font-display text-2xl font-bold text-white mb-3">Nexo POS</h3>
-              <p class="text-zinc-400 text-sm leading-relaxed">
-                Cloud POS system designed specifically for campus mini-markets, cafes, and retail. Elevate the local
-                economy with direct integration into the Campus Hub reward point system.
-              </p>
-            </div>
-          </div>
-        </div>
-
-        <!-- Postal Management -->
-        <div class="reveal md:col-span-1 glass-card rounded-3xl p-8 relative overflow-hidden group"
-          style="transition-delay: 200ms;">
-          <div
-            class="absolute top-0 right-0 w-48 h-48 bg-postal-500/10 rounded-full blur-3xl -mr-10 -mt-10 group-hover:bg-postal-500/20 transition-all duration-500">
-          </div>
-
-          <div class="flex flex-col h-full justify-between relative z-10">
-            <div
-              class="w-12 h-12 rounded-2xl bg-white border border-white/10 flex items-center justify-center text-postal-400 text-xl shadow-lg mb-8">
-              <img class="w-10 h-10" src="/assets/img/logo/postalhub/Icon-512.png" alt="Campus Hub Logo" />
-            </div>
-
-            <div>
-              <h3 class="font-display text-2xl font-bold text-white mb-3">Postal Hub</h3>
-              <p class="text-zinc-400 text-sm leading-relaxed">
-                Solves the last-mile problem. Replaces door-to-door delivery with a central parcel hub. Students earn
-                rewards for prompt pickups, integrated directly into their main app.
-              </p>
-            </div>
-          </div>
-        </div>
-
-        <!-- Coming Soon (Spans 2 columns) -->
-        <div
-          class="reveal md:col-span-2 glass-card rounded-3xl p-8 relative overflow-hidden flex items-center justify-center border-dashed border-white/10 bg-zinc-900/30"
-          style="transition-delay: 300ms;">
-          <div class="text-center relative z-10">
-            <div
-              class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-zinc-800/50 mb-4 border border-white/5 animate-pulse-glow">
-              <i class="fa-solid fa-code-branch text-zinc-500 text-xl"></i>
-            </div>
-            <h3 class="font-display text-xl font-bold text-zinc-300 mb-2">Expanding the Ecosystem</h3>
-            <p class="text-zinc-500 text-sm max-w-sm mx-auto">New integrated services and applications are currently in
-              development.</p>
-            <div
-              class="mt-4 inline-block px-3 py-1 bg-white/5 text-zinc-400 rounded text-xs font-mono tracking-wider uppercase">
-              Coming Soon
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- Cross-Campus Section -->
-  <section id="cross-campus"
-    class="py-16 sm:py-24 lg:py-32 border-y border-white/5 bg-zinc-900/20 relative overflow-hidden">
-    <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
-
-        <!-- Text Content -->
-        <div class="reveal order-2 lg:order-1">
-          <div
-            class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-nexo-500/10 text-nexo-400 text-xs font-bold uppercase tracking-widest mb-6 border border-nexo-500/20">
-            <i class="fa-solid fa-network-wired"></i> Global Architecture
-          </div>
-          <h2 class="font-display text-4xl md:text-5xl font-bold mb-6">Truly <span
-              class="text-white">Cross-Campus</span> Compatible</h2>
-          <p class="text-zinc-400 text-lg mb-8 leading-relaxed">
-            A student's life isn't confined to one location. Our architecture allows seamless roaming between any campus
-            in the Campus Hub network.
+      <!-- Universities -->
+      <div id="universities" class="scroll-mt-28 reveal doodle-card doodle-card-sky p-7 sm:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-8">
+          <span class="sticker bg-white px-3.5 py-1 text-xs font-extrabold text-[#0284C7] mb-4"><i class="fa-solid fa-building-columns"></i> For Universities</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-extrabold mb-3">A Connected, Frictionless Institution</h2>
+          <p class="text-[#575366] text-base font-medium leading-relaxed mb-5">
+            Replace siloed campus services with a modular digital operating system. Streamline last-mile parcel logistics with ParcelMS, empower societies with One, modernize campus printing, and join a cross-campus network without heavy IT overhead.
           </p>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3 py-1 rounded-full bg-white border border-[#1E1B2E]/20 text-xs font-bold">ParcelMS Logistics</span>
+            <span class="px-3 py-1 rounded-full bg-white border border-[#1E1B2E]/20 text-xs font-bold">Single Student Identity</span>
+            <span class="px-3 py-1 rounded-full bg-white border border-[#1E1B2E]/20 text-xs font-bold">Campus Service Insights</span>
+          </div>
+        </div>
+        <div class="lg:col-span-4 flex lg:justify-end">
+          <a href="index.html#contact" class="btn-ink px-6 py-3.5 text-sm">Schedule Campus Demo <i class="fa-solid fa-arrow-right text-xs"></i></a>
+        </div>
+      </div>
 
-          <ul class="space-y-6">
-            <li
-              class="flex items-start gap-4 p-4 rounded-2xl glass hover:bg-white/[0.02] transition-colors border border-white/5">
-              <div
-                class="flex-shrink-0 w-10 h-10 rounded-full bg-nexo-500/20 flex items-center justify-center text-nexo-400 mt-1">
-                <i class="fa-solid fa-money-bill-transfer"></i>
-              </div>
-              <div>
-                <h4 class="text-white font-bold mb-1">Universal Wallet & Rewards</h4>
-                <p class="text-zinc-400 text-sm leading-relaxed">Earn points at your home campus, spend them at a Nexo
-                  POS mini-mart in a partnered university across town.</p>
-              </div>
-            </li>
-            <li
-              class="flex items-start gap-4 p-4 rounded-2xl glass hover:bg-white/[0.02] transition-colors border border-white/5">
-              <div
-                class="flex-shrink-0 w-10 h-10 rounded-full bg-brand-500/20 flex items-center justify-center text-brand-400 mt-1">
-                <i class="fa-solid fa-id-badge"></i>
-              </div>
-              <div>
-                <h4 class="text-white font-bold mb-1">Single Identity</h4>
-                <p class="text-zinc-400 text-sm leading-relaxed">One app login rules them all. Access market places and
-                  cafes instantly wherever the ecosystem exists.</p>
-              </div>
-            </li>
+      <!-- Retailers -->
+      <div id="retailers" class="scroll-mt-28 reveal doodle-card doodle-card-mint p-7 sm:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-8">
+          <span class="sticker bg-white px-3.5 py-1 text-xs font-extrabold text-[#059669] mb-4"><i class="fa-solid fa-store"></i> For Retailers & Cafes</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-extrabold mb-3">Grow Your Campus Business with NexoPOS</h2>
+          <p class="text-[#575366] text-base font-medium leading-relaxed mb-5">
+            Run your cafe, mini-mart, bookshop, or kiosk on NexoPOS (nexo.campushub.my) — a clean cloud POS that plugs straight into student wallets and rewards CR0.01 credit points for every RM1.00 transaction automatically.
+          </p>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3 py-1 rounded-full bg-white border border-[#1E1B2E]/20 text-xs font-bold">NexoPOS</span>
+            <span class="px-3 py-1 rounded-full bg-white border border-[#1E1B2E]/20 text-xs font-bold">CR0.01 / RM1.00 Credits</span>
+            <span class="px-3 py-1 rounded-full bg-white border border-[#1E1B2E]/20 text-xs font-bold">In-App Storefront</span>
+          </div>
+        </div>
+        <div class="lg:col-span-4 flex lg:justify-end">
+          <a href="nexo.html" class="btn-ink px-6 py-3.5 text-sm">Explore NexoPOS <i class="fa-solid fa-arrow-right text-xs"></i></a>
+        </div>
+      </div>
+
+      <!-- Student Societies & Unions -->
+      <div id="societies" class="scroll-mt-28 reveal doodle-card doodle-card-blush p-7 sm:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-8">
+          <span class="sticker bg-white px-3.5 py-1 text-xs font-extrabold text-[#DB2777] mb-4"><i class="fa-solid fa-people-group"></i> For Student Unions & Societies</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-extrabold mb-3">Supercharge Clubs & Events with One</h2>
+          <p class="text-[#575366] text-base font-medium leading-relaxed mb-5">
+            Powered by <strong>One</strong> (one.campushub.my) — reach verified students across campus, run club merch booths with NexoPOS, award CR0.01 credit points per RM1.00 spent, and turn student-led campaigns into memorable campus experiences.
+          </p>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3 py-1 rounded-full bg-white border border-[#1E1B2E]/20 text-xs font-bold">One App (one.campushub.my)</span>
+            <span class="px-3 py-1 rounded-full bg-white border border-[#1E1B2E]/20 text-xs font-bold">Pop-up Booth NexoPOS</span>
+            <span class="px-3 py-1 rounded-full bg-white border border-[#1E1B2E]/20 text-xs font-bold">Verified Student Reach</span>
+          </div>
+        </div>
+        <div class="lg:col-span-4 flex lg:justify-end">
+          <a href="one.html" class="btn-ink px-6 py-3.5 text-sm">Explore One <i class="fa-solid fa-arrow-right text-xs"></i></a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+  <!-- Pastel Sketchbook Footer -->
+  <footer class="site-footer">
+    <svg class="absolute top-3 right-10 w-24 h-24 opacity-70 pointer-events-none hidden sm:block" viewBox="0 0 100 100" fill="none">
+      <path d="M50 8 L57 38 L88 45 L57 52 L50 82 L43 52 L12 45 L43 38 Z" stroke="#1E1B2E" stroke-width="2" fill="#FEF9C3"/>
+    </svg>
+
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-10 mb-12">
+        <div class="col-span-2 md:col-span-1">
+          <a href="index.html" class="inline-flex items-center gap-2.5 mb-5 group">
+            <div class="w-10 h-10 rounded-2xl bg-white border-2 border-[#1E1B2E] flex items-center justify-center shadow-[3px_3px_0_#DDD6FE] group-hover:rotate-6 transition-transform">
+              <img class="w-7 h-7 object-contain" src="assets/img/logo/icon-512.png" alt="Campus Hub Logo" />
+            </div>
+            <span class="font-display font-extrabold text-xl text-[#1E1B2E] tracking-tight">Campus Hub</span>
+          </a>
+          <p class="text-[#575366] text-sm mb-6 leading-relaxed">
+            The unified operating system for modern campuses. Connecting students, retailers, societies, and spaces into one joyful digital ecosystem.
+          </p>
+          <div class="flex items-center gap-3">
+            <a href="https://twitter.com" target="_blank" rel="noopener"
+              class="w-10 h-10 rounded-full bg-white border-2 border-[#1E1B2E] flex items-center justify-center text-[#1E1B2E] hover:bg-[#E6F4FE] hover:-translate-y-1 transition-all shadow-[2px_2px_0_rgba(30,27,46,0.14)]"
+              aria-label="Twitter">
+              <i class="fa-brands fa-twitter text-sm"></i>
+            </a>
+            <a href="https://facebook.com" target="_blank" rel="noopener"
+              class="w-10 h-10 rounded-full bg-white border-2 border-[#1E1B2E] flex items-center justify-center text-[#1E1B2E] hover:bg-[#F3EEFF] hover:-translate-y-1 transition-all shadow-[2px_2px_0_rgba(30,27,46,0.14)]"
+              aria-label="Facebook">
+              <i class="fa-brands fa-facebook text-sm"></i>
+            </a>
+            <a href="https://instagram.com" target="_blank" rel="noopener"
+              class="w-10 h-10 rounded-full bg-white border-2 border-[#1E1B2E] flex items-center justify-center text-[#1E1B2E] hover:bg-[#FCEBF4] hover:-translate-y-1 transition-all shadow-[2px_2px_0_rgba(30,27,46,0.14)]"
+              aria-label="Instagram">
+              <i class="fa-brands fa-instagram text-sm"></i>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="font-display font-extrabold text-[#1E1B2E] mb-4 flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-[#C4B5FD] border border-[#1E1B2E]"></span>
+            Ecosystem
+          </h4>
+          <ul class="space-y-3 text-sm font-medium text-[#575366]">
+            <li><a href="app.html" class="hover:text-[#6D28D9] transition-colors">Campus Hub App</a></li>
+            <li><a href="parcelms.html" class="hover:text-[#EA580C] transition-colors">ParcelMS</a></li>
+            <li><a href="nexo.html" class="hover:text-[#059669] transition-colors">NexoPOS</a></li>
+            <li><a href="one.html" class="hover:text-[#DB2777] transition-colors">One</a></li>
+            <li><a href="https://tracking.campushub.my" target="_blank" rel="noopener" class="hover:text-[#0284C7] transition-colors">Parcel Tracking <i class="fa-solid fa-arrow-up-right-from-square text-[10px] ml-1 opacity-60"></i></a></li>
+            <li><a href="https://docs.campushub.my" class="hover:text-[#1E1B2E] transition-colors">Developer API <i class="fa-solid fa-arrow-up-right-from-square text-[10px] ml-1 opacity-60"></i></a></li>
           </ul>
-
-          <!-- Important Disclaimer -->
-          <div class="mt-8 p-5 rounded-2xl bg-postal-500/10 border border-postal-500/20 flex gap-4 items-start">
-            <i class="fa-solid fa-circle-info text-postal-400 mt-1"></i>
-            <p class="text-postal-100 text-sm leading-relaxed">
-              <strong class="text-postal-300 block mb-1">Postal Hub Restriction</strong>
-              While wallets and IDs roam freely, the <strong>Postal Management System</strong> remains strictly
-              localized. Parcels are processed only at the specific campus Hub matching the delivery address.
-            </p>
-          </div>
         </div>
 
-        <!-- Network Visual Representation -->
-        <div
-          class="reveal order-1 lg:order-2 relative h-[340px] sm:h-[420px] lg:h-[500px] flex items-center justify-center w-full overflow-hidden">
-          <div
-            class="absolute inset-0 bg-gradient-to-tr from-brand-500/10 to-nexo-500/10 rounded-full blur-3xl opacity-50">
-          </div>
-
-          <!-- SVG Connection Lines -->
-          <svg class="absolute inset-0 w-full h-full z-0" style="pointer-events: none;">
-            <line x1="50%" y1="50%" x2="20%" y2="20%" stroke="rgba(255,255,255,0.15)" stroke-width="2"
-              stroke-dasharray="5,5" />
-            <line x1="50%" y1="50%" x2="80%" y2="30%" stroke="rgba(255,255,255,0.15)" stroke-width="2"
-              stroke-dasharray="5,5" />
-            <line x1="50%" y1="50%" x2="75%" y2="80%" stroke="rgba(255,255,255,0.15)" stroke-width="2"
-              stroke-dasharray="5,5" />
-            <line x1="50%" y1="50%" x2="25%" y2="75%" stroke="rgba(255,255,255,0.15)" stroke-width="2"
-              stroke-dasharray="5,5" />
-
-          </svg>
-
-          <!-- Center Node: The User -->
-          <div
-            class="absolute z-20 w-24 h-24 bg-white rounded-full shadow-[0_0_40px_rgba(255,255,255,0.2)] flex items-center justify-center text-4xl text-black animate-float">
-            <i class="fa fa-building"></i>
-          </div>
-
-          <!-- Orbit Rings -->
-          <div
-            class="absolute w-[200px] h-[200px] sm:w-[300px] sm:h-[300px] rounded-full border border-white/5 animate-[spin_40s_linear_infinite]">
-          </div>
-          <div
-            class="absolute w-[300px] h-[300px] sm:w-[420px] sm:h-[420px] rounded-full border border-white/5 border-dashed animate-[spin_60s_linear_infinite_reverse]">
-          </div>
-
-          <!-- Campus Nodes -->
-          <!-- Home Campus -->
-          <div
-            class="absolute z-10 w-auto px-3 h-10 bg-surface border border-brand-500/50 rounded-full flex items-center justify-center gap-2 shadow-lg top-[12%] left-[5%] animate-float"
-            style="animation-delay: 1s;">
-            <div class="w-2.5 h-2.5 rounded-full bg-brand-500 flex-shrink-0"></div>
-            <span class="text-xs sm:text-sm font-bold text-white whitespace-nowrap">Home Campus</span>
-          </div>
-          <!-- Partner Campus A -->
-          <div
-            class="absolute z-10 w-auto px-3 h-10 bg-surface border border-nexo-500/50 rounded-full flex items-center justify-center gap-2 shadow-lg top-[22%] right-[3%] animate-float"
-            style="animation-delay: 2s;">
-            <i class="fa-solid fa-store text-nexo-400 text-xs flex-shrink-0"></i>
-            <span class="text-xs sm:text-sm font-bold text-white whitespace-nowrap">Partner Cafe</span>
-          </div>
-          <!-- Partner Stores -->
-          <div
-            class="absolute z-10 w-auto px-3 h-10 bg-surface border border-white/20 rounded-full flex items-center justify-center gap-2 shadow-lg bottom-[12%] right-[3%] animate-float"
-            style="animation-delay: 0.5s;">
-            <i class="fa fa-shopping-basket text-zinc-400 text-xs flex-shrink-0"></i>
-            <span class="text-xs sm:text-sm font-bold text-white whitespace-nowrap">Partner Stores</span>
-          </div>
-          <div
-            class="absolute z-10 w-auto px-3 h-10 bg-surface border border-white/20 rounded-full flex items-center justify-center gap-2 shadow-lg bottom-[38%] right-[3%] animate-float"
-            style="animation-delay: 1.5s;">
-            <i class="fa fa-tags text-zinc-400 text-xs flex-shrink-0"></i>
-            <span class="text-xs sm:text-sm font-bold text-white whitespace-nowrap">Marketplace</span>
-          </div>
-          <!-- Postal Hub (Isolated) -->
-          <div
-            class="absolute z-10 w-auto px-3 h-10 bg-surface border border-postal-500/50 rounded-full flex items-center justify-center gap-2 shadow-lg bottom-[18%] left-[5%] animate-float opacity-50"
-            style="animation-delay: 1.5s;">
-            <i class="fa-solid fa-lock text-postal-400 text-xs flex-shrink-0"></i>
-            <span class="text-xs sm:text-sm font-bold text-postal-300 whitespace-nowrap">Local Postal Hub</span>
-          </div>
+        <div>
+          <h4 class="font-display font-extrabold text-[#1E1B2E] mb-4 flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-[#A7F3D0] border border-[#1E1B2E]"></span>
+            Solutions
+          </h4>
+          <ul class="space-y-3 text-sm font-medium text-[#575366]">
+            <li><a href="solutions.html#universities" class="hover:text-[#0284C7] transition-colors">For Universities</a></li>
+            <li><a href="solutions.html#retailers" class="hover:text-[#059669] transition-colors">For Retailers</a></li>
+            <li><a href="solutions.html#societies" class="hover:text-[#DB2777] transition-colors">For Student Unions</a></li>
+            <li><a href="get-app.html" class="hover:text-[#6D28D9] transition-colors">Download Student App</a></li>
+          </ul>
         </div>
 
-      </div>
-    </div>
-  </section>
-
-  <!-- Call to Action -->
-  <section id="contact" class="py-16 sm:py-24 lg:py-32 relative overflow-hidden">
-    <div class="absolute inset-0 bg-brand-900/10"></div>
-    <div
-      class="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-brand-500/50 to-transparent">
-    </div>
-
-    <div class="max-w-3xl mx-auto px-6 lg:px-8 relative z-10 text-center reveal">
-      <h2 class="font-display text-4xl md:text-5xl font-bold mb-6 text-white">Ready to Upgrade Your Campus?</h2>
-      <p class="text-zinc-400 text-lg mb-10">
-        Join the ecosystem that is transforming how campuses operate, connect, and thrive. Schedule a specialized demo
-        for your institution today.
-      </p>
-
-      <div id="demo-form-container"
-        class="glass p-2 rounded-2xl flex flex-col sm:flex-row shadow-2xl border border-white/10 max-w-xl mx-auto transition-all duration-500">
-        <input type="email" id="email-input" placeholder="Enter your work email"
-          class=" font-bold rounded-xl border-none outline-none text-black px-4 sm:px-6 py-4 flex-grow placeholder-zinc-500 min-w-0"
-          required>
-        <button type="button" id="submit-demo"
-          class="bg-white text-black font-bold rounded-xl px-6 py-3 mt-2 sm:mt-0 hover:bg-zinc-200 transition-colors flex items-center justify-center flex-shrink-0">
-          Contact Us
-        </button>
+        <div>
+          <h4 class="font-display font-extrabold text-[#1E1B2E] mb-4 flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-[#FED7AA] border border-[#1E1B2E]"></span>
+            More
+          </h4>
+          <ul class="space-y-3 text-sm font-medium text-[#575366]">
+            <li><a href="about.html" class="hover:text-[#1E1B2E] transition-colors">About</a></li>
+            <li><a href="index.html#contact" class="hover:text-[#1E1B2E] transition-colors">Contact</a></li>
+            <li><a href="https://policies.campushub.my" class="hover:text-[#1E1B2E] transition-colors">Policies</a></li>
+          </ul>
+        </div>
       </div>
 
-      <!-- Custom Notification Message (Replaces alert) -->
-      <div id="success-message"
-        class="hidden mt-6 p-4 rounded-xl bg-brand-500/20 border border-brand-500/30 text-brand-300 text-sm font-medium transition-all duration-300">
-        <i class="fa-solid fa-check-circle mr-2"></i> Sent!🎉 Our team will contact you shortly.
+      <div class="border-t-2 border-dashed border-[#1E1B2E]/15 pt-7 flex flex-col sm:flex-row justify-between items-center gap-4">
+        <div class="flex flex-col text-center sm:text-left">
+          <p class="text-[#575366] text-sm font-medium">© <span data-current-year>2026</span> Campus Hub Project. All rights reserved.</p>
+          <a href="https://studio.qimlab.com.my" class="text-[#868296] text-xs mt-1 hover:text-[#6D28D9] transition-colors font-semibold">by QL Studio</a>
+        </div>
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border-2 border-[#1E1B2E]/20 text-xs font-bold text-[#575366]">
+          <span class="w-2 h-2 rounded-full bg-[#10B981] animate-pulse"></span>
+          Made for campus life
+          <span class="font-doodle text-base text-[#6D28D9] ml-0.5">✦</span>
+        </div>
       </div>
-
-      <p class="text-xs text-zinc-600 mt-6">We'll set up a tailored presentation.</p>
     </div>
-  </section>
-
-  <!-- Footer -->
-  <global-footer class="text-sm text-gray-500"></global-footer>
-
-  <style>
-    /* Active nav link style */
-    .nav-link.is-active {
-      color: #14b8a6 !important;
-      background-color: rgba(20, 184, 166, 0.12);
-    }
-
-    .mob-nav-link.is-active {
-      color: #14b8a6 !important;
-      background-color: rgba(20, 184, 166, 0.08);
-    }
-
-    .mob-nav-link.is-active i.fa-house,
-    .mob-nav-link.is-active i.fa-cubes,
-    .mob-nav-link.is-active i.fa-lightbulb {
-      color: #14b8a6 !important;
-    }
-
-    .dropdown-link.is-active {
-      color: #ffffff !important;
-      background-color: rgba(255, 255, 255, 0.08);
-    }
-
-    .mob-dropdown-link.is-active {
-      color: #ffffff !important;
-      background-color: rgba(255, 255, 255, 0.08);
-    }
-
-    #ecosystem-dropdown.open {
-      opacity: 1;
-      visibility: visible;
-      transform: translateY(0);
-    }
-
-    #solution-dropdown.open {
-      opacity: 1;
-      visibility: visible;
-      transform: translateY(0);
-    }
-
-    #mob-ecosystem-submenu.open {
-      display: flex;
-    }
-
-    #mob-solution-submenu.open {
-      display: flex;
-    }
-  </style>
-
-  <script>
-    // ─── Mobile Menu Toggle ──────────────────────────────────────────────────
-    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-    const mobileMenu = document.getElementById('mobile-menu');
-    const menuIcon = document.getElementById('menu-icon');
-
-    function openMenu() {
-      mobileMenu.classList.remove('hidden');
-      mobileMenu.classList.add('flex');
-      mobileMenuBtn.setAttribute('aria-expanded', 'true');
-      setTimeout(() => {
-        mobileMenu.classList.remove('opacity-0');
-        menuIcon.classList.remove('fa-bars');
-        menuIcon.classList.add('fa-xmark');
-      }, 10);
-    }
-
-    function closeMenu() {
-      mobileMenu.classList.add('opacity-0');
-      mobileMenuBtn.setAttribute('aria-expanded', 'false');
-      menuIcon.classList.remove('fa-xmark');
-      menuIcon.classList.add('fa-bars');
-      setTimeout(() => {
-        mobileMenu.classList.add('hidden');
-        mobileMenu.classList.remove('flex');
-      }, 300);
-    }
-
-    mobileMenuBtn.addEventListener('click', () => {
-      if (mobileMenu.classList.contains('hidden')) {
-        openMenu();
-      } else {
-        closeMenu();
-      }
-    });
-
-    // Close mobile menu when a regular anchor link is clicked
-    const mobileLinks = mobileMenu.querySelectorAll('a');
-    mobileLinks.forEach(link => {
-      link.addEventListener('click', () => closeMenu());
-    });
-
-    // ─── Desktop Ecosystem Dropdown ──────────────────────────────────────────
-    const ecosystemBtn = document.getElementById('ecosystem-btn');
-    const ecosystemDropdown = document.getElementById('ecosystem-dropdown');
-    const ecosystemChevron = document.getElementById('ecosystem-chevron');
-    const ecosystemWrapper = document.getElementById('ecosystem-dropdown-wrapper');
-
-    function openDropdown() {
-      ecosystemDropdown.classList.add('open');
-      ecosystemChevron.style.transform = 'rotate(180deg)';
-      ecosystemBtn.setAttribute('aria-expanded', 'true');
-    }
-
-    function closeDropdown() {
-      ecosystemDropdown.classList.remove('open');
-      ecosystemChevron.style.transform = '';
-      ecosystemBtn.setAttribute('aria-expanded', 'false');
-    }
-
-    ecosystemBtn.addEventListener('click', (e) => {
-      e.stopPropagation();
-      if (ecosystemDropdown.classList.contains('open')) {
-        closeDropdown();
-      } else {
-        openDropdown();
-      }
-    });
-
-    // Hover intent for desktop
-    ecosystemWrapper.addEventListener('mouseenter', openDropdown);
-    ecosystemWrapper.addEventListener('mouseleave', closeDropdown);
-
-    // Close dropdown when clicking outside
-    document.addEventListener('click', (e) => {
-      if (!ecosystemWrapper.contains(e.target)) {
-        closeDropdown();
-      }
-    });
-
-    // ─── Mobile Ecosystem Accordion ──────────────────────────────────────────
-    const mobEcosystemBtn = document.getElementById('mob-ecosystem-btn');
-    const mobEcosystemSubmenu = document.getElementById('mob-ecosystem-submenu');
-    const mobEcosystemChevron = document.getElementById('mob-ecosystem-chevron');
-
-    mobEcosystemBtn.addEventListener('click', () => {
-      const isOpen = mobEcosystemSubmenu.classList.contains('open');
-      if (isOpen) {
-        mobEcosystemSubmenu.classList.remove('open', 'flex');
-        mobEcosystemSubmenu.classList.add('hidden');
-        mobEcosystemChevron.style.transform = '';
-        mobEcosystemBtn.setAttribute('aria-expanded', 'false');
-      } else {
-        mobEcosystemSubmenu.classList.remove('hidden');
-        mobEcosystemSubmenu.classList.add('open', 'flex');
-        mobEcosystemChevron.style.transform = 'rotate(180deg)';
-        mobEcosystemBtn.setAttribute('aria-expanded', 'true');
-      }
-    });
-
-    // ─── Desktop Solution Dropdown ────────────────────────────────────────────
-    const solutionBtn = document.getElementById('solution-btn');
-    const solutionDropdown = document.getElementById('solution-dropdown');
-    const solutionChevron = document.getElementById('solution-chevron');
-    const solutionWrapper = document.getElementById('solution-dropdown-wrapper');
-
-    function openSolutionDropdown() {
-      solutionDropdown.classList.add('open');
-      solutionChevron.style.transform = 'rotate(180deg)';
-      solutionBtn.setAttribute('aria-expanded', 'true');
-    }
-
-    function closeSolutionDropdown() {
-      solutionDropdown.classList.remove('open');
-      solutionChevron.style.transform = '';
-      solutionBtn.setAttribute('aria-expanded', 'false');
-    }
-
-    solutionBtn.addEventListener('click', (e) => {
-      e.stopPropagation();
-      if (solutionDropdown.classList.contains('open')) {
-        closeSolutionDropdown();
-      } else {
-        openSolutionDropdown();
-      }
-    });
-
-    solutionWrapper.addEventListener('mouseenter', openSolutionDropdown);
-    solutionWrapper.addEventListener('mouseleave', closeSolutionDropdown);
-
-    document.addEventListener('click', (e) => {
-      if (!solutionWrapper.contains(e.target)) {
-        closeSolutionDropdown();
-      }
-    });
-
-    // ─── Mobile Solution Accordion ────────────────────────────────────────────
-    const mobSolutionBtn = document.getElementById('mob-solution-btn');
-    const mobSolutionSubmenu = document.getElementById('mob-solution-submenu');
-    const mobSolutionChevron = document.getElementById('mob-solution-chevron');
-
-    if (mobSolutionBtn) {
-      mobSolutionBtn.addEventListener('click', () => {
-        const isOpen = mobSolutionSubmenu.classList.contains('open');
-        if (isOpen) {
-          mobSolutionSubmenu.classList.remove('open', 'flex');
-          mobSolutionSubmenu.classList.add('hidden');
-          mobSolutionChevron.style.transform = '';
-          mobSolutionBtn.setAttribute('aria-expanded', 'false');
-        } else {
-          mobSolutionSubmenu.classList.remove('hidden');
-          mobSolutionSubmenu.classList.add('open', 'flex');
-          mobSolutionChevron.style.transform = 'rotate(180deg)';
-          mobSolutionBtn.setAttribute('aria-expanded', 'true');
-        }
-      });
-    }
-
-    // ─── Active Nav Highlight (scroll-spy) ───────────────────────────────────
-    // Map section IDs to their corresponding nav link IDs
-    const sectionNavMap = {
-      'home': { desktop: 'nav-home', mobile: 'mob-home' },
-      'ecosystem': { desktop: 'ecosystem-btn', mobile: 'mob-ecosystem-btn' },
-      'solution': { desktop: 'nav-solution', mobile: 'mob-solution' },
-      // Dropdown items (highlight parent too)
-      'item1': { desktop: 'nav-item1', mobile: 'mob-item1', parent: 'ecosystem' },
-      'item2': { desktop: 'nav-item2', mobile: 'mob-item2', parent: 'ecosystem' },
-      'item3': { desktop: 'nav-item3', mobile: 'mob-item3', parent: 'ecosystem' },
-    };
-
-    function setActiveNavItem(sectionKey) {
-      // Clear all active states first
-      document.querySelectorAll('.nav-link, .mob-nav-link, .dropdown-link, .mob-dropdown-link').forEach(el => {
-        el.classList.remove('is-active');
-      });
-
-      if (!sectionKey || !sectionNavMap[sectionKey]) return;
-
-      const map = sectionNavMap[sectionKey];
-
-      // Activate desktop link
-      const desktopEl = document.getElementById(map.desktop);
-      if (desktopEl) desktopEl.classList.add('is-active');
-
-      // Activate mobile link
-      const mobileEl = document.getElementById(map.mobile);
-      if (mobileEl) mobileEl.classList.add('is-active');
-
-      // If dropdown item, also highlight parent
-      if (map.parent) {
-        const parentMap = sectionNavMap[map.parent];
-        if (parentMap) {
-          const parentDesktop = document.getElementById(parentMap.desktop);
-          if (parentDesktop) parentDesktop.classList.add('is-active');
-          const parentMobile = document.getElementById(parentMap.mobile);
-          if (parentMobile) parentMobile.classList.add('is-active');
-        }
-      }
-    }
-
-    // Default: Home is active on load
-    setActiveNavItem('home');
-
-    // Scroll spy: watch real page sections
-    // We treat the top of the page as 'home', and listen to scroll position
-    // For Item 1/2/3 — they don't map to real sections yet, so we
-    // only switch when user clicks them manually.
-    const sectionsToWatch = [
-      { id: 'ecosystem', key: 'ecosystem' },
-      { id: 'contact', key: 'solution' },
-    ];
-
-    const scrollSpyObserver = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          const found = sectionsToWatch.find(s => s.id === entry.target.id);
-          if (found) setActiveNavItem(found.key);
-        }
-      });
-    }, { threshold: 0.3, rootMargin: '-10% 0px -60% 0px' });
-
-    sectionsToWatch.forEach(({ id }) => {
-      const el = document.getElementById(id);
-      if (el) scrollSpyObserver.observe(el);
-    });
-
-    // Detect scroll back to top → activate Home
-    window.addEventListener('scroll', () => {
-      if (window.scrollY < 100) setActiveNavItem('home');
-    }, { passive: true });
-
-    // Manual click handlers for dropdown items (no real section yet)
-    ['nav-item1', 'nav-item2', 'nav-item3', 'mob-item1', 'mob-item2', 'mob-item3'].forEach(id => {
-      const el = document.getElementById(id);
-      if (el) {
-        el.addEventListener('click', () => {
-          const key = el.dataset.section;
-          setActiveNavItem(key);
-        });
-      }
-    });
-
-    // Navbar Scroll Effect removed to keep only the rounded frosted glass
-
-    // Intersection Observer for scroll animations
-    const revealElements = document.querySelectorAll('.reveal');
-
-    const revealOptions = {
-      threshold: 0.15,
-      rootMargin: "0px 0px -50px 0px"
-    };
-
-    const revealOnScroll = new IntersectionObserver(function (entries, observer) {
-      entries.forEach(entry => {
-        if (!entry.isIntersecting) {
-          return;
-        }
-        entry.target.classList.add('active');
-        observer.unobserve(entry.target);
-      });
-    }, revealOptions);
-
-    revealElements.forEach(el => {
-      revealOnScroll.observe(el);
-    });
-
-    // Form submission handler (Replaces native alert)
-    const submitBtn = document.getElementById('submit-demo');
-    const emailInput = document.getElementById('email-input');
-    const successMessage = document.getElementById('success-message');
-    const formContainer = document.getElementById('demo-form-container');
-
-    submitBtn.addEventListener('click', (e) => {
-      e.preventDefault();
-      if (emailInput.value.trim() === '') {
-        // Flash border red if empty
-        formContainer.classList.add('border-red-500/50');
-        setTimeout(() => formContainer.classList.remove('border-red-500/50'), 1000);
-        return;
-      }
-
-      // Show success UI
-      submitBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i>';
-      submitBtn.disabled = true;
-
-      setTimeout(() => {
-        formContainer.style.display = 'none';
-        successMessage.classList.remove('hidden');
-      }, 800);
-    });
-  </script>
+  </footer>
 </body>
 
 </html>

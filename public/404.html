@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth overflow-x-hidden">
+<html lang="en" class="scroll-smooth">
 
 <head>
   <meta charset="utf-8">
@@ -8,253 +8,84 @@
   <meta content="The page you're looking for doesn't exist. Return to Campus Hub at campushub.my." name="description">
   <meta content="Campus Hub, 404, page not found, error" name="keywords">
   <meta name="robots" content="noindex, nofollow">
-
-  <!-- Canonical -->
   <link rel="canonical" href="https://campushub.my">
+  <link href="assets/img/logo/icon-512.png" rel="icon">
+  <link href="assets/img/logo/apple-touch-icon.png" rel="apple-touch-icon">
 
-  <!-- Social Media Tags -->
-  <meta property="og:title" content="Campus Hub – 404 Page Not Found">
-  <meta property="og:description" content="The page you're looking for doesn't exist. Visit campushub.my.">
-  <meta property="og:image" content="https://campushub.my/assets/img/logo/icon-512.png">
-  <meta property="og:url" content="https://campushub.my">
-  <meta property="og:type" content="website">
-
-  <!-- Favicons -->
-  <link href="/assets/img/logo/icon-512.png" rel="icon">
-  <link href="/assets/img/logo/apple-touch-icon.png" rel="apple-touch-icon">
-
-  <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com" data-cfasync="false"></script>
-
-  <!-- Font Awesome for Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-  <!-- Google Fonts: Inter & Space Grotesk -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Caveat:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
     rel="stylesheet">
-
-  <script>
+    <script>
     tailwind.config = {
-      darkMode: 'class',
       theme: {
         extend: {
           fontFamily: {
-            sans: ['Inter', 'sans-serif'],
-            display: ['Space Grotesk', 'sans-serif'],
-          },
-          colors: {
-            brand: {
-              50: '#f0fdfa',
-              100: '#ccfbf1',
-              400: '#2dd4bf',
-              500: '#14b8a6',
-              600: '#0d9488',
-              900: '#134e4a',
-            },
-            nexo: {
-              500: '#a855f7',
-            },
-            postal: {
-              500: '#3b82f6',
-            },
-            bg: '#09090b',
-            surface: '#18181b',
-            border: '#27272a'
-          },
-          animation: {
-            'float': 'float 6s ease-in-out infinite',
-            'pulse-glow': 'pulse-glow 2s cubic-bezier(0.4, 0, 0.6, 1) infinite',
-            'shake': 'shake 0.5s cubic-bezier(.36,.07,.19,.97) both',
-            'glitch': 'glitch 3s infinite',
-          },
-          keyframes: {
-            float: {
-              '0%, 100%': { transform: 'translateY(0)' },
-              '50%': { transform: 'translateY(-15px)' },
-            },
-            'pulse-glow': {
-              '0%, 100%': { opacity: 1 },
-              '50%': { opacity: .4 },
-            },
-            shake: {
-              '10%, 90%': { transform: 'translate3d(-1px, 0, 0)' },
-              '20%, 80%': { transform: 'translate3d(2px, 0, 0)' },
-              '30%, 50%, 70%': { transform: 'translate3d(-4px, 0, 0)' },
-              '40%, 60%': { transform: 'translate3d(4px, 0, 0)' },
-            },
-            glitch: {
-              '0%, 100%': { clipPath: 'inset(0 0 100% 0)', transform: 'translateX(0)' },
-              '5%': { clipPath: 'inset(10% 0 85% 0)', transform: 'translateX(-4px)' },
-              '10%': { clipPath: 'inset(40% 0 50% 0)', transform: 'translateX(4px)' },
-              '15%': { clipPath: 'inset(80% 0 10% 0)', transform: 'translateX(-2px)' },
-              '20%': { clipPath: 'inset(0 0 100% 0)', transform: 'translateX(0)' },
-            }
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+            display: ['Bricolage Grotesque', 'Plus Jakarta Sans', 'sans-serif'],
+            doodle: ['Caveat', 'cursive'],
           }
         }
       }
     }
   </script>
-
-  <style>
-    /* Glitch text effect */
-    .glitch-container {
-      position: relative;
-    }
-
-    .glitch-container::before,
-    .glitch-container::after {
-      content: attr(data-text);
-      position: absolute;
-      inset: 0;
-      font-size: inherit;
-      font-family: inherit;
-      font-weight: inherit;
-      letter-spacing: inherit;
-      line-height: inherit;
-      pointer-events: none;
-    }
-
-    .glitch-container::before {
-      color: #2dd4bf;
-      animation: glitch-before 3s infinite;
-      clip-path: inset(0 0 100% 0);
-    }
-
-    .glitch-container::after {
-      color: #a855f7;
-      animation: glitch-after 3s infinite 0.1s;
-      clip-path: inset(0 0 100% 0);
-    }
-
-    @keyframes glitch-before {
-
-      0%,
-      100% {
-        clip-path: inset(0 0 100% 0);
-        transform: translateX(0);
-      }
-
-      5% {
-        clip-path: inset(10% 0 80% 0);
-        transform: translateX(-4px);
-      }
-
-      10% {
-        clip-path: inset(55% 0 30% 0);
-        transform: translateX(3px);
-      }
-
-      15% {
-        clip-path: inset(80% 0 5% 0);
-        transform: translateX(-2px);
-      }
-
-      20% {
-        clip-path: inset(0 0 100% 0);
-        transform: translateX(0);
-      }
-    }
-
-    @keyframes glitch-after {
-
-      0%,
-      100% {
-        clip-path: inset(0 0 100% 0);
-        transform: translateX(0);
-      }
-
-      5% {
-        clip-path: inset(30% 0 60% 0);
-        transform: translateX(4px);
-      }
-
-      10% {
-        clip-path: inset(65% 0 20% 0);
-        transform: translateX(-3px);
-      }
-
-      15% {
-        clip-path: inset(5% 0 90% 0);
-        transform: translateX(2px);
-      }
-
-      20% {
-        clip-path: inset(0 0 100% 0);
-        transform: translateX(0);
-      }
-    }
-  </style>
-
-  <link rel="stylesheet" href="/assets/css/main.css">
-
+  <link rel="stylesheet" href="assets/css/main.css">
 </head>
 
-<body class="antialiased relative selection:bg-brand-500 selection:text-white overflow-x-hidden bg-bg text-white">
+<body class="bg-notebook text-[#1E1B2E] antialiased relative selection:bg-[#FEF9C3] min-h-screen flex flex-col justify-between">
 
-  <!-- Ambient Background Lighting -->
-  <div class="fixed inset-0 bg-grid z-[-2] pointer-events-none"></div>
-  <div class="glow-blob bg-nexo-500 w-[300px] h-[300px] sm:w-[600px] sm:h-[600px] top-[-20%] right-[-10%]"></div>
-  <div class="glow-blob bg-postal-500 w-[250px] h-[250px] sm:w-[500px] sm:h-[500px] bottom-[10%] left-[-10%]"></div>
-  <div class="glow-blob bg-brand-500 w-[200px] h-[200px] sm:w-[400px] sm:h-[400px] top-[50%] left-[40%] opacity-10">
-  </div>
+  <div class="pastel-blob bg-[#E9D5FF] w-[420px] h-[420px] top-[-15%] right-[-10%]"></div>
+  <div class="pastel-blob bg-[#FED7AA] w-[360px] h-[360px] bottom-[5%] left-[-10%]"></div>
 
-  <!-- 404 Error – Main Section -->
-  <section class="relative flex flex-col items-center justify-center min-h-screen px-6 text-center">
+  <section class="relative flex flex-col items-center justify-center flex-grow px-6 py-20 text-center">
     <div class="max-w-xl mx-auto relative z-10">
 
-
-
-      <!-- Error Badge -->
-      <div
-        class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass border border-nexo-500/30 text-nexo-500 text-xs font-semibold uppercase tracking-widest mb-6">
+      <!-- Error Sticker -->
+      <div class="sticker bg-[#FFF1E2] px-4 py-1.5 text-xs font-extrabold uppercase tracking-widest text-[#EA580C] mb-6">
         <i class="fa-solid fa-triangle-exclamation text-[10px]"></i>
         Error 404
       </div>
 
-      <!-- Big 404 Glitch Number -->
-      <div class="relative mb-4">
-        <p class="glitch-container font-display text-[7rem] sm:text-[9rem] md:text-[11rem] font-bold tracking-tighter leading-none text-white select-none"
-          data-text="404">
+      <!-- Playful 404 Doodle Number -->
+      <div class="relative mb-3 inline-block">
+        <p class="font-display text-[6.5rem] sm:text-[9rem] md:text-[10.5rem] font-extrabold tracking-tighter leading-none text-[#1E1B2E] select-none"
+           style="text-shadow: 6px 6px 0 #DDD6FE;">
           404
         </p>
+        <span class="font-doodle text-2xl sm:text-3xl font-bold text-[#DB2777] absolute -top-2 -right-8 rotate-12">lost on campus?</span>
       </div>
 
-      <!-- Heading -->
-      <h1 class="font-display text-2xl sm:text-3xl md:text-4xl font-bold tracking-tighter mb-4 leading-tight">
-        Page <span class="text-gradient-brand">Not Found</span>
+      <h1 class="font-display text-2xl sm:text-4xl font-extrabold tracking-tight mb-4 leading-tight">
+        Page <span class="marker-highlight marker-peach">Not Found</span>
       </h1>
 
-      <!-- Body text -->
-      <p class="text-zinc-400 text-lg mb-4 leading-relaxed">
+      <p class="text-[#575366] text-base sm:text-lg mb-3 leading-relaxed font-medium">
         Oops! The page you're looking for doesn't exist<br>
         or has been moved to a different location.
       </p>
-      <p class="text-zinc-500 text-sm mb-10">
+      <p class="text-[#868296] text-sm mb-8 font-medium">
         The URL might be misspelled, or the page may have been removed.
       </p>
 
-      <!-- Info Card -->
-      <div
-        class="glass border border-white/10 rounded-2xl px-6 py-4 mb-8 inline-flex items-center gap-3 shadow-xl mx-auto">
-        <i class="fa-solid fa-compass text-nexo-500 text-lg"></i>
-        <span class="font-mono text-zinc-300 font-semibold text-sm tracking-tight">
-          <span id="current-path" class="text-white">/unknown</span>
+      <!-- Path Pill Card -->
+      <div class="doodle-card px-5 py-3 mb-8 inline-flex items-center gap-3 mx-auto">
+        <i class="fa-solid fa-compass text-[#6D28D9] text-lg"></i>
+        <span class="font-mono text-[#1E1B2E] font-bold text-sm tracking-tight">
+          <span id="current-path">/unknown</span>
         </span>
       </div>
 
       <!-- CTA Buttons -->
       <div class="flex flex-col sm:flex-row justify-center gap-4">
-        <a href="https://campushub.my" id="home-btn"
-          class="bg-white text-black px-8 py-4 rounded-xl font-semibold text-base transition-all hover:scale-105 hover:shadow-[0_0_30px_rgba(255,255,255,0.3)] flex items-center justify-center gap-2">
+        <a href="index.html" id="home-btn" class="btn-ink px-8 py-4 text-base">
           <i class="fa-solid fa-house"></i>
           Go to Homepage
         </a>
-        <button onclick="history.back()" id="back-btn"
-          class="glass text-white px-8 py-4 rounded-xl font-semibold text-base transition-all hover:bg-white/10 flex items-center justify-center gap-2 border border-white/10 cursor-pointer">
-          <i class="fa-solid fa-arrow-left text-brand-400"></i>
+        <button onclick="history.back()" id="back-btn" class="btn-pastel px-8 py-4 text-base">
+          <i class="fa-solid fa-arrow-left text-[#6D28D9]"></i>
           Go Back
         </button>
       </div>
@@ -262,19 +93,17 @@
     </div>
   </section>
 
-  <!-- Footer -->
-  <footer class="bg-bg border-t border-white/5 py-8">
+  <!-- Minimal Pastel Footer -->
+  <footer class="bg-[#FAF6EC] border-t-2 border-[#1E1B2E] py-7">
     <div class="max-w-7xl mx-auto px-6 lg:px-8">
       <div class="flex flex-col md:flex-row justify-between items-center gap-4">
         <div class="flex flex-col text-center md:text-left">
-          <p class="text-zinc-600 text-sm">© <span id="year">0000</span> Campus Hub Project. All rights reserved.</p>
-          <a href="https://studio.qimlab.com.my"
-            class="text-zinc-600 text-xs mt-1 hover:text-zinc-400 transition-colors">by QL Studio</a>
+          <p class="text-[#575366] text-sm font-medium">© <span id="year">2026</span> Campus Hub Project. All rights reserved.</p>
+          <a href="https://studio.qimlab.com.my" class="text-[#868296] text-xs mt-1 hover:text-[#6D28D9] transition-colors font-semibold">by QL Studio</a>
         </div>
 
-        <div
-          class="flex items-center gap-2 text-sm text-zinc-500 bg-white/5 px-3 py-1.5 rounded-full border border-white/5">
-          <div class="w-2 h-2 rounded-full bg-nexo-500 animate-pulse"></div>
+        <div class="flex items-center gap-2 text-xs font-bold text-[#575366] bg-white px-3.5 py-1.5 rounded-full border-2 border-[#1E1B2E]/20">
+          <div class="w-2 h-2 rounded-full bg-[#EA580C] animate-pulse"></div>
           Error 404 – Page Not Found
         </div>
       </div>
@@ -282,20 +111,12 @@
   </footer>
 
   <script>
-    // Display the current path that caused the 404
     const pathEl = document.getElementById('current-path');
-    if (pathEl) {
-      const path = window.location.pathname || '/unknown';
-      pathEl.textContent = path;
-    }
+    if (pathEl) pathEl.textContent = window.location.pathname || '/unknown';
 
-    // Set dynamic copyright year
     const yearEl = document.getElementById('year');
-    if (yearEl) {
-      yearEl.textContent = new Date().getFullYear();
-    }
+    if (yearEl) yearEl.textContent = new Date().getFullYear();
   </script>
-
 </body>
 
 </html>
