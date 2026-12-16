@@ -6,7 +6,7 @@
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
   <title>Get Campus Hub App</title>
   <meta
-    content="Download the Campus Hub superapp for iOS and Android. Direct download links and automatic store redirect."
+    content="Download the Campus Hub superapp for Android. iOS app is currently in final touchup and coming soon."
     name="description">
   <meta content="Campus Hub, Download App, iOS, Android, App Store, Play Store" name="keywords">
   <meta name="robots" content="index, follow">
@@ -14,7 +14,7 @@
   <!-- Social Media Tags -->
   <meta property="og:title" content="Get Campus Hub App">
   <meta property="og:description"
-    content="Download the Campus Hub superapp for iOS and Android. Direct download links and automatic store redirect.">
+    content="Download the Campus Hub superapp for Android. iOS app is currently in final touchup and coming soon.">
   <meta property="og:image" content="https://campushub.my/assets/img/logo/icon-512.png">
   <meta property="og:url" content="https://campushub.my/get-campushub-app.html">
   <meta property="og:type" content="website">
@@ -125,20 +125,9 @@
 
         <!-- Manual Store Buttons -->
         <div class="w-full flex flex-col gap-3">
-          <a href="#" id="ios-download-btn"
-            class="flex items-center justify-start gap-4 px-5 py-3.5 rounded-2xl border-2 border-[#1E1B2E] bg-white hover:bg-[#FEF9C3] transition-all hover:-translate-y-0.5 shadow-[3px_3px_0_rgba(30,27,46,0.14)] group">
-            <div class="w-10 h-10 rounded-xl bg-[#1E1B2E] text-white flex items-center justify-center text-xl">
-              <i class="fa-brands fa-apple"></i>
-            </div>
-            <div class="text-left leading-tight">
-              <span class="text-[10px] text-[#575366] block uppercase tracking-wider font-bold">Download on the</span>
-              <span class="text-sm font-extrabold text-[#1E1B2E]">Apple App Store</span>
-            </div>
-          </a>
-
           <a href="#" id="android-download-btn"
             class="flex items-center justify-start gap-4 px-5 py-3.5 rounded-2xl border-2 border-[#1E1B2E] bg-white hover:bg-[#E7FBF0] transition-all hover:-translate-y-0.5 shadow-[3px_3px_0_rgba(30,27,46,0.14)] group">
-            <div class="w-10 h-10 rounded-xl bg-[#E7FBF0] border border-[#1E1B2E]/20 text-[#059669] flex items-center justify-center text-xl">
+            <div class="w-10 h-10 rounded-xl bg-[#E7FBF0] border border-[#1E1B2E]/20 text-[#059669] flex items-center justify-center text-xl flex-shrink-0">
               <i class="fa-brands fa-google-play"></i>
             </div>
             <div class="text-left leading-tight">
@@ -146,10 +135,26 @@
               <span class="text-sm font-extrabold text-[#1E1B2E]">Google Play Store</span>
             </div>
           </a>
+
+          <div id="ios-download-btn" aria-disabled="true"
+            class="flex items-center justify-between gap-3 px-5 py-3.5 rounded-2xl border-2 border-dashed border-[#1E1B2E]/40 bg-[#FAF6EC]/90 cursor-not-allowed select-none">
+            <div class="flex items-center gap-4">
+              <div class="w-10 h-10 rounded-xl bg-[#1E1B2E]/75 text-white flex items-center justify-center text-xl flex-shrink-0">
+                <i class="fa-brands fa-apple"></i>
+              </div>
+              <div class="text-left leading-tight">
+                <span class="text-[10px] text-[#575366] block uppercase tracking-wider font-bold">Apple App Store</span>
+                <span class="text-sm font-extrabold text-[#1E1B2E]/80">In Final Touchup</span>
+              </div>
+            </div>
+            <span class="px-2.5 py-1 rounded-full bg-[#FEF9C3] border border-[#1E1B2E]/30 text-[10px] font-extrabold uppercase tracking-wider text-[#B45309] whitespace-nowrap">
+              Coming Soon
+            </span>
+          </div>
         </div>
 
         <p class="text-[11px] font-semibold text-[#575366] mt-6 leading-relaxed">
-          Campus Hub superapp requires iOS 14.0+ or Android 8.0+.
+          Available now on Android 8.0+. iOS version (iOS 14.0+) is currently in final touchup and coming soon.
         </p>
       </div>
 
@@ -163,16 +168,15 @@
     </div>
   </footer>
 
-  <!-- Auto-Detection & Redirection Script (Original Logic Preserved) -->
+  <!-- Auto-Detection & Redirection Script -->
   <script>
     document.getElementById('current-year').textContent = new Date().getFullYear();
 
     const PLAY_STORE_URL = 'https://play.google.com/store/apps/details?id=com.postalhub.tracker';
-    const APP_STORE_URL = 'https://apps.apple.com/app/campus-hub/id6443657375';
+    // const APP_STORE_URL = 'https://apps.apple.com/app/campus-hub/id6443657375'; // iOS currently in final touchup
 
     const iosBtn = document.getElementById('ios-download-btn');
     const androidBtn = document.getElementById('android-download-btn');
-    iosBtn.href = APP_STORE_URL;
     androidBtn.href = PLAY_STORE_URL;
 
     function getMobileOS() {
@@ -192,11 +196,10 @@
       const qrContainer = document.getElementById('qr-container');
 
       if (os === 'iOS') {
-        statusTitle.textContent = 'Redirecting to App Store...';
-        statusDesc.textContent = 'We have detected you are on an iOS device. Opening Apple App Store in a moment.';
-        statusIcon.className = 'fa-brands fa-apple text-xl text-[#1E1B2E] animate-bounce';
-        iosBtn.classList.add('ring-4', 'ring-[#DDD6FE]');
-        setTimeout(() => { window.location.href = APP_STORE_URL; }, 50);
+        statusTitle.textContent = 'iOS App Coming Soon';
+        statusDesc.textContent = 'We detected you are on an iOS device. Our iOS app is currently in final touchup and will launch on the App Store soon!';
+        statusIcon.className = 'fa-brands fa-apple text-xl text-[#1E1B2E]';
+        iosBtn.classList.add('ring-4', 'ring-[#FDE047]');
       } else if (os === 'Android') {
         statusTitle.textContent = 'Redirecting to Google Play...';
         statusDesc.textContent = 'We have detected you are on an Android device. Opening Google Play Store in a moment.';
@@ -205,7 +208,7 @@
         setTimeout(() => { window.location.href = PLAY_STORE_URL; }, 50);
       } else {
         statusTitle.textContent = 'Scan to Download App';
-        statusDesc.textContent = 'Scan the QR code below on your mobile device to download automatically, or select your platform manually.';
+        statusDesc.textContent = 'Scan the QR code below on your Android device to download automatically. Our iOS app is currently in final touchup and coming soon.';
         statusIcon.className = 'fa-solid fa-qrcode text-lg text-[#6D28D9]';
         const currentUrl = window.location.href;
         const qrCodeImg = document.getElementById('qr-code-img');

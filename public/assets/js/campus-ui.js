@@ -206,31 +206,69 @@
     });
   }
 
-  // ─── 7. Shared Demo / Contact Form Handler ───────────────────────────────
+  // ─── 7. Shared Demo / Contact Form Handler (Web3Forms) ──────────────────
   function initContactForms() {
     const submitBtn = document.getElementById('submit-demo');
     const emailInput = document.getElementById('email-input');
     const successMessage = document.getElementById('success-message');
+    const errorMessage = document.getElementById('error-message');
+    const errorMessageText = document.getElementById('error-message-text');
     const formContainer = document.getElementById('demo-form-container');
+    const roleInput = document.getElementById('contact-role-input');
     if (!submitBtn || !emailInput || !formContainer) return;
 
-    let selectedRole = 'University';
+    const defaultBtnHtml = submitBtn.innerHTML;
+    const rolePlaceholders = {
+      University: 'Enter your institutional email',
+      'Campus Retailer': 'Enter your business email',
+      'Student Society': 'Enter your society or student email',
+      Student: 'Enter your student email'
+    };
+
+    let selectedRole = roleInput?.value || 'University';
     const rolePills = document.querySelectorAll('.contact-role-pill');
     rolePills.forEach((pill) => {
       pill.addEventListener('click', () => {
         rolePills.forEach((p) => p.classList.remove('is-selected', 'bg-[#FEF9C3]'));
         pill.classList.add('is-selected', 'bg-[#FEF9C3]');
         selectedRole = pill.dataset.role || 'University';
+        if (roleInput) roleInput.value = selectedRole;
+        if (rolePlaceholders[selectedRole]) {
+          emailInput.placeholder = rolePlaceholders[selectedRole];
+        }
       });
     });
 
-    const handleSubmit = (e) => {
+    const showError = (msg) => {
+      formContainer.classList.add('ring-4', 'ring-[#FCA5A5]');
+      setTimeout(() => formContainer.classList.remove('ring-4', 'ring-[#FCA5A5]'), 900);
+      if (errorMessage && errorMessageText) {
+        errorMessageText.textContent = msg;
+        errorMessage.classList.remove('hidden');
+      }
+    };
+
+    const hideError = () => {
+      if (errorMessage) errorMessage.classList.add('hidden');
+    };
+
+    const isValidEmail = (email) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+
+    const handleSubmit = async (e) => {
       e.preventDefault();
+      hideError();
+
       const val = emailInput.value.trim();
-      if (!val || !val.includes('@')) {
-        formContainer.classList.add('ring-4', 'ring-[#FCA5A5]');
+      if (!val || !isValidEmail(val)) {
+        showError('Please enter a valid email address.');
         emailInput.focus();
-        setTimeout(() => formContainer.classList.remove('ring-4', 'ring-[#FCA5A5]'), 900);
+        return;
+      }
+
+      const accessKey = (formContainer.dataset.web3formsKey || '').trim();
+      if (!accessKey || accessKey === 'YOUR_WEB3FORMS_ACCESS_KEY') {
+        showError('Form is not configured yet. Add your Web3Forms access key in index.html.');
+        console.warn('[Campus Hub] Missing Web3Forms access key on #demo-form-container (data-web3forms-key).');
         return;
       }
 
@@ -238,7 +276,32 @@
       submitBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Sending...';
       submitBtn.disabled = true;
 
-      setTimeout(() => {
+      const botcheckInput = formContainer.querySelector('input[name="botcheck"]');
+
+      try {
+        const res = await fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            Accept: 'application/json'
+          },
+          body: JSON.stringify({
+            access_key: accessKey,
+            subject: `Campus Hub Demo Request (${selectedRole})`,
+            from_name: 'Campus Hub Website',
+            email: val,
+            replyto: val,
+            role: selectedRole,
+            source_page: window.location.href,
+            botcheck: botcheckInput ? botcheckInput.checked : false
+          })
+        });
+
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok || !data.success) {
+          throw new Error(data.message || 'Unable to send your request right now.');
+        }
+
         window.spawnDoodleBurst(rect.left + rect.width / 2, rect.top + rect.height / 2);
         formContainer.style.display = 'none';
         if (successMessage) {
@@ -246,13 +309,22 @@
           if (roleSpan) roleSpan.textContent = selectedRole;
           successMessage.classList.remove('hidden');
         }
-      }, 650);
+      } catch (err) {
+        console.error('[Campus Hub] Contact form submission failed:', err);
+        submitBtn.innerHTML = defaultBtnHtml;
+        submitBtn.disabled = false;
+        showError(err?.message || 'Could not send right now. Please try again in a moment.');
+      }
     };
 
-    submitBtn.addEventListener('click', handleSubmit);
-    emailInput.addEventListener('keydown', (e) => {
-      if (e.key === 'Enter') handleSubmit(e);
-    });
+    if (formContainer.tagName === 'FORM') {
+      formContainer.addEventListener('submit', handleSubmit);
+    } else {
+      submitBtn.addEventListener('click', handleSubmit);
+      emailInput.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') handleSubmit(e);
+      });
+    }
   }
 
   document.addEventListener('DOMContentLoaded', () => {

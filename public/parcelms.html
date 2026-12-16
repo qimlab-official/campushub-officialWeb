@@ -5,13 +5,17 @@
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
   <title>ParcelMS — Campus Parcel Management System</title>
-  <meta content="ParcelMS (parcelms.campushub.my) solves last-mile campus delivery with a centralized parcel management system, live web tracking at tracking.campushub.my, and CR0.01 credits per RM1.00 spent." name="description">
+  <meta
+    content="ParcelMS (parcelms.campushub.my) solves last-mile campus delivery with a centralized parcel management system, live web tracking at tracking.campushub.my, and CR0.01 credits per RM1.00 spent."
+    name="description">
   <link href="assets/img/logo/postalhub/Icon-512.png" rel="icon">
   <script src="https://cdn.tailwindcss.com" data-cfasync="false"></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Caveat:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Caveat:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
   <script>
     tailwind.config = {
       theme: {
@@ -37,29 +41,36 @@
     <nav class="max-w-7xl mx-auto" aria-label="Main Navigation">
       <div class="nav-pill px-3 sm:px-5 py-2.5 flex justify-between items-center gap-2">
         <a href="index.html" class="flex items-center gap-2.5 group min-w-0 flex-shrink-0">
-          <div class="w-9 h-9 rounded-full bg-[#F3EEFF] border-2 border-[#1E1B2E] flex items-center justify-center overflow-hidden transition-transform duration-300 group-hover:rotate-12 group-hover:scale-105">
+          <div
+            class="w-9 h-9 rounded-full bg-[#F3EEFF] border-2 border-[#1E1B2E] flex items-center justify-center overflow-hidden transition-transform duration-300 group-hover:rotate-12 group-hover:scale-105">
             <img class="w-7 h-7 object-contain" src="assets/img/logo/icon-512.png" alt="Campus Hub Logo" />
           </div>
           <div class="flex items-center gap-1.5">
             <span class="font-display font-extrabold text-lg sm:text-xl text-[#1E1B2E] tracking-tight">Campus Hub</span>
-            <span class="hidden sm:inline-block font-doodle text-sm font-bold text-[#6D28D9] -rotate-6 bg-[#FEF9C3] px-2 py-0.5 rounded-full border border-[#1E1B2E]/20">campus OS</span>
+            <span
+              class="hidden sm:inline-block font-doodle text-sm font-bold text-[#6D28D9] -rotate-6 bg-[#FEF9C3] px-2 py-0.5 rounded-full border border-[#1E1B2E]/20">campus
+              OS</span>
           </div>
         </a>
 
         <div class="hidden md:flex items-center gap-1">
-          <a href="index.html" class="px-4 py-2 rounded-full text-sm font-semibold transition-all text-[#575366] hover:text-[#1E1B2E] hover:bg-[#FAF6EC]">Home</a>
+          <a href="index.html"
+            class="px-4 py-2 rounded-full text-sm font-semibold transition-all text-[#575366] hover:text-[#1E1B2E] hover:bg-[#FAF6EC]">Home</a>
 
           <div class="relative" id="ecosystem-dropdown-wrapper">
             <button id="ecosystem-btn" type="button"
               class="flex items-center gap-1.5 px-4 py-2 rounded-full text-sm font-semibold transition-all cursor-pointer nav-link-active"
               aria-haspopup="true" aria-expanded="false">
               Ecosystem
-              <i class="fa-solid fa-chevron-down text-[10px] transition-transform duration-200" id="ecosystem-chevron"></i>
+              <i class="fa-solid fa-chevron-down text-[10px] transition-transform duration-200"
+                id="ecosystem-chevron"></i>
             </button>
             <div id="ecosystem-dropdown" class="nav-dropdown-wrap">
               <div class="nav-dropdown-panel">
-                <a href="app.html" class="flex items-center gap-3 px-3 py-2.5 rounded-2xl hover:bg-[#F3EEFF] transition-colors group">
-                  <div class="w-9 h-9 rounded-xl bg-white border-2 border-[#1E1B2E] flex items-center justify-center flex-shrink-0 group-hover:scale-105 transition-transform">
+                <a href="app.html"
+                  class="flex items-center gap-3 px-3 py-2.5 rounded-2xl hover:bg-[#F3EEFF] transition-colors group">
+                  <div
+                    class="w-9 h-9 rounded-xl bg-white border-2 border-[#1E1B2E] flex items-center justify-center flex-shrink-0 group-hover:scale-105 transition-transform">
                     <img src="assets/img/logo/icon-512.png" alt="Campus Hub" class="w-6 h-6 object-contain" />
                   </div>
                   <div>
@@ -67,8 +78,10 @@
                     <div class="text-[11px] text-[#575366]">Core student superapp</div>
                   </div>
                 </a>
-                <a href="parcelms.html" class="flex items-center gap-3 px-3 py-2.5 rounded-2xl hover:bg-[#FFF1E2] transition-colors group mt-1">
-                  <div class="w-9 h-9 rounded-xl bg-white border-2 border-[#1E1B2E] flex items-center justify-center flex-shrink-0 group-hover:scale-105 transition-transform">
+                <a href="parcelms.html"
+                  class="flex items-center gap-3 px-3 py-2.5 rounded-2xl hover:bg-[#FFF1E2] transition-colors group mt-1">
+                  <div
+                    class="w-9 h-9 rounded-xl bg-white border-2 border-[#1E1B2E] flex items-center justify-center flex-shrink-0 group-hover:scale-105 transition-transform">
                     <img src="assets/img/logo/postalhub/Icon-512.png" alt="ParcelMS" class="w-6 h-6 object-contain" />
                   </div>
                   <div>
@@ -76,8 +89,10 @@
                     <div class="text-[11px] text-[#575366]">Campus parcel management</div>
                   </div>
                 </a>
-                <a href="nexo.html" class="flex items-center gap-3 px-3 py-2.5 rounded-2xl hover:bg-[#E7FBF0] transition-colors group mt-1">
-                  <div class="w-9 h-9 rounded-xl bg-white border-2 border-[#1E1B2E] flex items-center justify-center flex-shrink-0 group-hover:scale-105 transition-transform">
+                <a href="nexo.html"
+                  class="flex items-center gap-3 px-3 py-2.5 rounded-2xl hover:bg-[#E7FBF0] transition-colors group mt-1">
+                  <div
+                    class="w-9 h-9 rounded-xl bg-white border-2 border-[#1E1B2E] flex items-center justify-center flex-shrink-0 group-hover:scale-105 transition-transform">
                     <img src="assets/img/logo/nexo_pos/icon-512.png" alt="NexoPOS" class="w-6 h-6 object-contain" />
                   </div>
                   <div>
@@ -85,8 +100,10 @@
                     <div class="text-[11px] text-[#575366]">Retail & cafe cloud POS</div>
                   </div>
                 </a>
-                <a href="one.html" class="flex items-center gap-3 px-3 py-2.5 rounded-2xl hover:bg-[#FCEBF4] transition-colors group mt-1">
-                  <div class="w-9 h-9 rounded-xl bg-[#FCEBF4] border-2 border-[#1E1B2E] flex items-center justify-center flex-shrink-0 text-[#DB2777] text-sm group-hover:scale-105 transition-transform">
+                <a href="one.html"
+                  class="flex items-center gap-3 px-3 py-2.5 rounded-2xl hover:bg-[#FCEBF4] transition-colors group mt-1">
+                  <div
+                    class="w-9 h-9 rounded-xl bg-[#FCEBF4] border-2 border-[#1E1B2E] flex items-center justify-center flex-shrink-0 text-[#DB2777] text-sm group-hover:scale-105 transition-transform">
                     <i class="fa-solid fa-people-group"></i>
                   </div>
                   <div>
@@ -94,12 +111,15 @@
                     <div class="text-[11px] text-[#575366]">Student clubs & societies</div>
                   </div>
                 </a>
-                <a href="https://tracking.campushub.my" target="_blank" rel="noopener" class="flex items-center gap-3 px-3 py-2.5 rounded-2xl hover:bg-[#E6F4FE] transition-colors group mt-1">
-                  <div class="w-9 h-9 rounded-xl bg-[#E6F4FE] border-2 border-[#1E1B2E] flex items-center justify-center flex-shrink-0 text-[#0284C7] text-sm group-hover:scale-105 transition-transform">
+                <a href="https://tracking.campushub.my" target="_blank" rel="noopener"
+                  class="flex items-center gap-3 px-3 py-2.5 rounded-2xl hover:bg-[#E6F4FE] transition-colors group mt-1">
+                  <div
+                    class="w-9 h-9 rounded-xl bg-[#E6F4FE] border-2 border-[#1E1B2E] flex items-center justify-center flex-shrink-0 text-[#0284C7] text-sm group-hover:scale-105 transition-transform">
                     <i class="fa-solid fa-magnifying-glass-location"></i>
                   </div>
                   <div>
-                    <div class="text-sm font-bold text-[#1E1B2E]">Parcel Tracking <i class="fa-solid fa-arrow-up-right-from-square text-[9px] ml-0.5 opacity-60"></i></div>
+                    <div class="text-sm font-bold text-[#1E1B2E]">Parcel Tracking <i
+                        class="fa-solid fa-arrow-up-right-from-square text-[9px] ml-0.5 opacity-60"></i></div>
                     <div class="text-[11px] text-[#575366]">tracking.campushub.my</div>
                   </div>
                 </a>
@@ -112,26 +132,36 @@
               class="flex items-center gap-1.5 px-4 py-2 rounded-full text-sm font-semibold transition-all cursor-pointer text-[#575366] hover:text-[#1E1B2E] hover:bg-[#FAF6EC]"
               aria-haspopup="true" aria-expanded="false">
               Solutions
-              <i class="fa-solid fa-chevron-down text-[10px] transition-transform duration-200" id="solution-chevron"></i>
+              <i class="fa-solid fa-chevron-down text-[10px] transition-transform duration-200"
+                id="solution-chevron"></i>
             </button>
             <div id="solution-dropdown" class="nav-dropdown-wrap">
               <div class="nav-dropdown-panel">
-                <a href="solutions.html#universities" class="flex items-center gap-3 px-3 py-2.5 rounded-2xl hover:bg-[#E6F4FE] transition-colors">
-                  <span class="w-8 h-8 rounded-xl bg-[#E6F4FE] border border-[#1E1B2E]/20 flex items-center justify-center text-[#0284C7] text-xs"><i class="fa-solid fa-building-columns"></i></span>
+                <a href="solutions.html#universities"
+                  class="flex items-center gap-3 px-3 py-2.5 rounded-2xl hover:bg-[#E6F4FE] transition-colors">
+                  <span
+                    class="w-8 h-8 rounded-xl bg-[#E6F4FE] border border-[#1E1B2E]/20 flex items-center justify-center text-[#0284C7] text-xs"><i
+                      class="fa-solid fa-building-columns"></i></span>
                   <div>
                     <div class="text-sm font-bold text-[#1E1B2E]">For Universities</div>
                     <div class="text-[11px] text-[#575366]">Unified digital campus</div>
                   </div>
                 </a>
-                <a href="solutions.html#retailers" class="flex items-center gap-3 px-3 py-2.5 rounded-2xl hover:bg-[#E7FBF0] transition-colors mt-1">
-                  <span class="w-8 h-8 rounded-xl bg-[#E7FBF0] border border-[#1E1B2E]/20 flex items-center justify-center text-[#059669] text-xs"><i class="fa-solid fa-store"></i></span>
+                <a href="solutions.html#retailers"
+                  class="flex items-center gap-3 px-3 py-2.5 rounded-2xl hover:bg-[#E7FBF0] transition-colors mt-1">
+                  <span
+                    class="w-8 h-8 rounded-xl bg-[#E7FBF0] border border-[#1E1B2E]/20 flex items-center justify-center text-[#059669] text-xs"><i
+                      class="fa-solid fa-store"></i></span>
                   <div>
                     <div class="text-sm font-bold text-[#1E1B2E]">For Retailers</div>
                     <div class="text-[11px] text-[#575366]">Cafes, marts & vendors</div>
                   </div>
                 </a>
-                <a href="solutions.html#societies" class="flex items-center gap-3 px-3 py-2.5 rounded-2xl hover:bg-[#FCEBF4] transition-colors mt-1">
-                  <span class="w-8 h-8 rounded-xl bg-[#FCEBF4] border border-[#1E1B2E]/20 flex items-center justify-center text-[#DB2777] text-xs"><i class="fa-solid fa-users"></i></span>
+                <a href="solutions.html#societies"
+                  class="flex items-center gap-3 px-3 py-2.5 rounded-2xl hover:bg-[#FCEBF4] transition-colors mt-1">
+                  <span
+                    class="w-8 h-8 rounded-xl bg-[#FCEBF4] border border-[#1E1B2E]/20 flex items-center justify-center text-[#DB2777] text-xs"><i
+                      class="fa-solid fa-users"></i></span>
                   <div>
                     <div class="text-sm font-bold text-[#1E1B2E]">For Student Unions</div>
                     <div class="text-[11px] text-[#575366]">Clubs, societies & events</div>
@@ -141,11 +171,13 @@
             </div>
           </div>
 
-          <a href="about.html" class="px-4 py-2 rounded-full text-sm font-semibold transition-all text-[#575366] hover:text-[#1E1B2E] hover:bg-[#FAF6EC]">About</a>
+          <a href="about.html"
+            class="px-4 py-2 rounded-full text-sm font-semibold transition-all text-[#575366] hover:text-[#1E1B2E] hover:bg-[#FAF6EC]">About</a>
         </div>
 
         <div class="hidden md:flex items-center gap-2.5 flex-shrink-0">
-          <a href="get-app.html" class="px-4 py-2 rounded-full text-sm font-bold text-[#1E1B2E] hover:bg-[#FEF9C3] border border-transparent hover:border-[#1E1B2E]/20 transition-all">
+          <a href="get-app.html"
+            class="px-4 py-2 rounded-full text-sm font-bold text-[#1E1B2E] hover:bg-[#FEF9C3] border border-transparent hover:border-[#1E1B2E]/20 transition-all">
             <i class="fa-solid fa-mobile-screen-button mr-1.5 text-[#6D28D9]"></i>Get App
           </a>
           <a href="index.html#contact" class="btn-ink px-5 py-2 text-sm">
@@ -163,7 +195,8 @@
 
       <div id="mobile-menu"
         class="hidden md:hidden mt-3 bg-white border-2 border-[#1E1B2E] rounded-3xl p-4 flex-col space-y-1 shadow-[5px_6px_0_rgba(30,27,46,0.12)] opacity-0 transition-all duration-200">
-        <a href="index.html" class="flex items-center justify-between px-4 py-3 rounded-2xl text-sm font-bold text-[#1E1B2E] hover:bg-[#F3EEFF]">
+        <a href="index.html"
+          class="flex items-center justify-between px-4 py-3 rounded-2xl text-sm font-bold text-[#1E1B2E] hover:bg-[#F3EEFF]">
           <span>Home</span>
           <i class="fa-solid fa-house text-xs text-[#6D28D9]"></i>
         </a>
@@ -172,22 +205,28 @@
             class="w-full flex items-center justify-between px-4 py-3 rounded-2xl text-sm font-bold text-[#1E1B2E] hover:bg-[#FAF6EC]"
             aria-expanded="false">
             <span>Ecosystem</span>
-            <i class="fa-solid fa-chevron-down text-xs transition-transform duration-200" id="mob-ecosystem-chevron"></i>
+            <i class="fa-solid fa-chevron-down text-xs transition-transform duration-200"
+              id="mob-ecosystem-chevron"></i>
           </button>
           <div id="mob-ecosystem-submenu" class="hidden flex-col pl-4 pr-2 pb-1 space-y-1">
-            <a href="app.html" class="flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-sm font-semibold text-[#575366] hover:text-[#1E1B2E] hover:bg-[#F3EEFF]">
+            <a href="app.html"
+              class="flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-sm font-semibold text-[#575366] hover:text-[#1E1B2E] hover:bg-[#F3EEFF]">
               <img src="assets/img/logo/icon-512.png" alt="" class="w-5 h-5" /> Campus Hub App
             </a>
-            <a href="parcelms.html" class="flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-sm font-semibold text-[#575366] hover:text-[#1E1B2E] hover:bg-[#FFF1E2]">
+            <a href="parcelms.html"
+              class="flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-sm font-semibold text-[#575366] hover:text-[#1E1B2E] hover:bg-[#FFF1E2]">
               <img src="assets/img/logo/postalhub/Icon-512.png" alt="" class="w-5 h-5" /> ParcelMS
             </a>
-            <a href="nexo.html" class="flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-sm font-semibold text-[#575366] hover:text-[#1E1B2E] hover:bg-[#E7FBF0]">
+            <a href="nexo.html"
+              class="flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-sm font-semibold text-[#575366] hover:text-[#1E1B2E] hover:bg-[#E7FBF0]">
               <img src="assets/img/logo/nexo_pos/icon-512.png" alt="" class="w-5 h-5" /> NexoPOS
             </a>
-            <a href="one.html" class="flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-sm font-semibold text-[#575366] hover:text-[#1E1B2E] hover:bg-[#FCEBF4]">
+            <a href="one.html"
+              class="flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-sm font-semibold text-[#575366] hover:text-[#1E1B2E] hover:bg-[#FCEBF4]">
               <i class="fa-solid fa-people-group text-[#DB2777] w-5 text-center"></i> One
             </a>
-            <a href="https://tracking.campushub.my" target="_blank" rel="noopener" class="flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-sm font-semibold text-[#575366] hover:text-[#1E1B2E] hover:bg-[#E6F4FE]">
+            <a href="https://tracking.campushub.my" target="_blank" rel="noopener"
+              class="flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-sm font-semibold text-[#575366] hover:text-[#1E1B2E] hover:bg-[#E6F4FE]">
               <i class="fa-solid fa-magnifying-glass-location text-[#0284C7] w-5 text-center"></i> Parcel Tracking
             </a>
           </div>
@@ -200,12 +239,19 @@
             <i class="fa-solid fa-chevron-down text-xs transition-transform duration-200" id="mob-solution-chevron"></i>
           </button>
           <div id="mob-solution-submenu" class="hidden flex-col pl-4 pr-2 pb-1 space-y-1">
-            <a href="solutions.html#universities" class="px-3 py-2.5 rounded-xl text-sm font-semibold text-[#575366] hover:text-[#1E1B2E] hover:bg-[#E6F4FE]">For Universities</a>
-            <a href="solutions.html#retailers" class="px-3 py-2.5 rounded-xl text-sm font-semibold text-[#575366] hover:text-[#1E1B2E] hover:bg-[#E7FBF0]">For Retailers</a>
-            <a href="solutions.html#societies" class="px-3 py-2.5 rounded-xl text-sm font-semibold text-[#575366] hover:text-[#1E1B2E] hover:bg-[#FCEBF4]">For Student Unions</a>
+            <a href="solutions.html#universities"
+              class="px-3 py-2.5 rounded-xl text-sm font-semibold text-[#575366] hover:text-[#1E1B2E] hover:bg-[#E6F4FE]">For
+              Universities</a>
+            <a href="solutions.html#retailers"
+              class="px-3 py-2.5 rounded-xl text-sm font-semibold text-[#575366] hover:text-[#1E1B2E] hover:bg-[#E7FBF0]">For
+              Retailers</a>
+            <a href="solutions.html#societies"
+              class="px-3 py-2.5 rounded-xl text-sm font-semibold text-[#575366] hover:text-[#1E1B2E] hover:bg-[#FCEBF4]">For
+              Student Unions</a>
           </div>
         </div>
-        <a href="about.html" class="flex items-center justify-between px-4 py-3 rounded-2xl text-sm font-bold text-[#1E1B2E] hover:bg-[#FAF6EC]">
+        <a href="about.html"
+          class="flex items-center justify-between px-4 py-3 rounded-2xl text-sm font-bold text-[#1E1B2E] hover:bg-[#FAF6EC]">
           <span>About</span>
           <i class="fa-solid fa-heart text-xs text-[#DB2777]"></i>
         </a>
@@ -228,13 +274,17 @@
             Last-Mile Campus Parcels, <span class="marker-highlight marker-peach">Sorted Joyfully.</span>
           </h1>
           <p class="text-[#575366] text-base sm:text-lg leading-relaxed font-medium mb-8 max-w-xl">
-            ParcelMS solves the last-mile problem by replacing door-to-door delivery chaos with a connected parcel management system. Integrated directly with the Campus Hub superapp, web tracking, and our CR0.01 per RM1.00 credit rewards.
+            ParcelMS solves the last-mile problem by replacing door-to-door delivery chaos with a connected parcel
+            management system. Integrated directly with the Campus Hub superapp, web tracking, and our CR0.01 per RM1.00
+            credit rewards.
           </p>
           <div class="flex flex-wrap gap-3.5">
-            <a href="https://parcelms.campushub.my" target="_blank" rel="noopener" class="btn-ink px-7 py-3.5 text-sm sm:text-base">
+            <a href="https://parcelms.campushub.my" target="_blank" rel="noopener"
+              class="btn-ink px-7 py-3.5 text-sm sm:text-base">
               Open ParcelMS <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
             </a>
-            <a href="https://tracking.campushub.my" target="_blank" rel="noopener" class="btn-pastel px-7 py-3.5 text-sm sm:text-base">
+            <a href="https://tracking.campushub.my" target="_blank" rel="noopener"
+              class="btn-pastel px-7 py-3.5 text-sm sm:text-base">
               <i class="fa-solid fa-magnifying-glass-location text-[#0284C7]"></i> Track a Parcel
             </a>
           </div>
@@ -244,22 +294,29 @@
         <div class="lg:col-span-5 reveal">
           <div class="doodle-card doodle-card-peach p-6">
             <div class="flex items-center justify-between mb-4">
-              <span class="text-xs font-extrabold uppercase tracking-wider text-[#EA580C]">Interactive Parcel Flow</span>
+              <span class="text-xs font-extrabold uppercase tracking-wider text-[#EA580C]">Interactive Parcel
+                Flow</span>
               <span class="font-doodle text-lg font-bold text-[#EA580C]">click to advance!</span>
             </div>
 
             <div class="space-y-3 mb-5" id="parcel-steps">
               <div class="p-3.5 rounded-2xl border-2 border-[#1E1B2E] bg-white flex items-center gap-3" data-step="0">
-                <span class="w-8 h-8 rounded-xl bg-[#FFF1E2] border border-[#1E1B2E] flex items-center justify-center text-xs font-extrabold text-[#EA580C]">1</span>
+                <span
+                  class="w-8 h-8 rounded-xl bg-[#FFF1E2] border border-[#1E1B2E] flex items-center justify-center text-xs font-extrabold text-[#EA580C]">1</span>
                 <div class="text-xs sm:text-sm font-bold">Courier checks in parcel on ParcelMS</div>
               </div>
-              <div class="p-3.5 rounded-2xl border-2 border-[#1E1B2E]/25 bg-white/60 flex items-center gap-3 opacity-60" data-step="1">
-                <span class="w-8 h-8 rounded-xl bg-[#FAF6EC] border border-[#1E1B2E]/30 flex items-center justify-center text-xs font-extrabold">2</span>
+              <div class="p-3.5 rounded-2xl border-2 border-[#1E1B2E]/25 bg-white/60 flex items-center gap-3 opacity-60"
+                data-step="1">
+                <span
+                  class="w-8 h-8 rounded-xl bg-[#FAF6EC] border border-[#1E1B2E]/30 flex items-center justify-center text-xs font-extrabold">2</span>
                 <div class="text-xs sm:text-sm font-bold">Instant alert in Campus Hub App & tracking.campushub.my</div>
               </div>
-              <div class="p-3.5 rounded-2xl border-2 border-[#1E1B2E]/25 bg-white/60 flex items-center gap-3 opacity-60" data-step="2">
-                <span class="w-8 h-8 rounded-xl bg-[#FAF6EC] border border-[#1E1B2E]/30 flex items-center justify-center text-xs font-extrabold">3</span>
-                <div class="text-xs sm:text-sm font-bold">Student picks up & earns CR0.01 credits per RM1.00 spent!</div>
+              <div class="p-3.5 rounded-2xl border-2 border-[#1E1B2E]/25 bg-white/60 flex items-center gap-3 opacity-60"
+                data-step="2">
+                <span
+                  class="w-8 h-8 rounded-xl bg-[#FAF6EC] border border-[#1E1B2E]/30 flex items-center justify-center text-xs font-extrabold">3</span>
+                <div class="text-xs sm:text-sm font-bold">Student picks up & earns CR0.01 credits per RM1.00 spent!
+                </div>
               </div>
             </div>
 
@@ -271,19 +328,24 @@
       </div>
 
       <!-- Mini Web Parcel Tracking Callout -->
-      <div class="reveal mt-16 p-6 sm:p-8 rounded-3xl bg-[#E6F4FE] border-2 border-[#1E1B2E] shadow-[5px_5px_0_#BAE6FD] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5">
+      <div
+        class="reveal mt-16 p-6 sm:p-8 rounded-3xl bg-[#E6F4FE] border-2 border-[#1E1B2E] shadow-[5px_5px_0_#BAE6FD] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5">
         <div class="flex items-start sm:items-center gap-5">
-          <div class="w-12 h-12 rounded-2xl bg-white border-2 border-[#1E1B2E] flex items-center justify-center text-[#0284C7] text-xl flex-shrink-0">
+          <div
+            class="w-12 h-12 rounded-2xl bg-white border-2 border-[#1E1B2E] flex items-center justify-center text-[#0284C7] text-xl flex-shrink-0">
             <i class="fa-solid fa-magnifying-glass-location"></i>
           </div>
           <div>
-            <h3 class="font-display text-xl font-extrabold text-[#1E1B2E] mb-1">Check Your Parcel Online — No App Needed</h3>
+            <h3 class="font-display text-xl font-extrabold text-[#1E1B2E] mb-1">Check Your Parcel Online — No App Needed
+            </h3>
             <p class="text-sm sm:text-base text-[#575366] font-medium">
-              Need a quick status check? Visit our mini web tracking platform at <strong>tracking.campushub.my</strong> to look up any ParcelMS parcel instantly from any browser.
+              Need a quick status check? Visit our mini web tracking platform at <strong>tracking.campushub.my</strong>
+              to look up any ParcelMS parcel instantly from any browser.
             </p>
           </div>
         </div>
-        <a href="https://tracking.campushub.my" target="_blank" rel="noopener" class="btn-ink px-6 py-3 text-sm flex-shrink-0">
+        <a href="https://tracking.campushub.my" target="_blank" rel="noopener"
+          class="btn-ink px-6 py-3 text-sm flex-shrink-0">
           tracking.campushub.my <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
         </a>
       </div>
@@ -291,21 +353,25 @@
   </section>
   <!-- Pastel Sketchbook Footer -->
   <footer class="site-footer">
-    <svg class="absolute top-3 right-10 w-24 h-24 opacity-70 pointer-events-none hidden sm:block" viewBox="0 0 100 100" fill="none">
-      <path d="M50 8 L57 38 L88 45 L57 52 L50 82 L43 52 L12 45 L43 38 Z" stroke="#1E1B2E" stroke-width="2" fill="#FEF9C3"/>
+    <svg class="absolute top-3 right-10 w-24 h-24 opacity-70 pointer-events-none hidden sm:block" viewBox="0 0 100 100"
+      fill="none">
+      <path d="M50 8 L57 38 L88 45 L57 52 L50 82 L43 52 L12 45 L43 38 Z" stroke="#1E1B2E" stroke-width="2"
+        fill="#FEF9C3" />
     </svg>
 
     <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
       <div class="grid grid-cols-2 md:grid-cols-4 gap-10 mb-12">
         <div class="col-span-2 md:col-span-1">
           <a href="index.html" class="inline-flex items-center gap-2.5 mb-5 group">
-            <div class="w-10 h-10 rounded-2xl bg-white border-2 border-[#1E1B2E] flex items-center justify-center shadow-[3px_3px_0_#DDD6FE] group-hover:rotate-6 transition-transform">
+            <div
+              class="w-10 h-10 rounded-2xl bg-white border-2 border-[#1E1B2E] flex items-center justify-center shadow-[3px_3px_0_#DDD6FE] group-hover:rotate-6 transition-transform">
               <img class="w-7 h-7 object-contain" src="assets/img/logo/icon-512.png" alt="Campus Hub Logo" />
             </div>
             <span class="font-display font-extrabold text-xl text-[#1E1B2E] tracking-tight">Campus Hub</span>
           </a>
           <p class="text-[#575366] text-sm mb-6 leading-relaxed">
-            The unified operating system for modern campuses. Connecting students, retailers, societies, and spaces into one joyful digital ecosystem.
+            The unified operating system for modern campuses. Connecting students, retailers, societies, and spaces into
+            one joyful digital ecosystem.
           </p>
           <div class="flex items-center gap-3">
             <a href="https://twitter.com" target="_blank" rel="noopener"
@@ -336,8 +402,11 @@
             <li><a href="parcelms.html" class="hover:text-[#EA580C] transition-colors">ParcelMS</a></li>
             <li><a href="nexo.html" class="hover:text-[#059669] transition-colors">NexoPOS</a></li>
             <li><a href="one.html" class="hover:text-[#DB2777] transition-colors">One</a></li>
-            <li><a href="https://tracking.campushub.my" target="_blank" rel="noopener" class="hover:text-[#0284C7] transition-colors">Parcel Tracking <i class="fa-solid fa-arrow-up-right-from-square text-[10px] ml-1 opacity-60"></i></a></li>
-            <li><a href="https://docs.campushub.my" class="hover:text-[#1E1B2E] transition-colors">Developer API <i class="fa-solid fa-arrow-up-right-from-square text-[10px] ml-1 opacity-60"></i></a></li>
+            <li><a href="https://tracking.campushub.my" target="_blank" rel="noopener"
+                class="hover:text-[#0284C7] transition-colors">Parcel Tracking <i
+                  class="fa-solid fa-arrow-up-right-from-square text-[10px] ml-1 opacity-60"></i></a></li>
+            <li><a href="https://docs.campushub.my" class="hover:text-[#1E1B2E] transition-colors">Developer API <i
+                  class="fa-solid fa-arrow-up-right-from-square text-[10px] ml-1 opacity-60"></i></a></li>
           </ul>
         </div>
 
@@ -347,9 +416,11 @@
             Solutions
           </h4>
           <ul class="space-y-3 text-sm font-medium text-[#575366]">
-            <li><a href="solutions.html#universities" class="hover:text-[#0284C7] transition-colors">For Universities</a></li>
+            <li><a href="solutions.html#universities" class="hover:text-[#0284C7] transition-colors">For
+                Universities</a></li>
             <li><a href="solutions.html#retailers" class="hover:text-[#059669] transition-colors">For Retailers</a></li>
-            <li><a href="solutions.html#societies" class="hover:text-[#DB2777] transition-colors">For Student Unions</a></li>
+            <li><a href="solutions.html#societies" class="hover:text-[#DB2777] transition-colors">For Student Unions</a>
+            </li>
             <li><a href="get-app.html" class="hover:text-[#6D28D9] transition-colors">Download Student App</a></li>
           </ul>
         </div>
@@ -367,16 +438,15 @@
         </div>
       </div>
 
-      <div class="border-t-2 border-dashed border-[#1E1B2E]/15 pt-7 flex flex-col sm:flex-row justify-between items-center gap-4">
+      <div
+        class="border-t-2 border-dashed border-[#1E1B2E]/15 pt-7 flex flex-col sm:flex-row justify-between items-center gap-4">
         <div class="flex flex-col text-center sm:text-left">
-          <p class="text-[#575366] text-sm font-medium">© <span data-current-year>2026</span> Campus Hub Project. All rights reserved.</p>
-          <a href="https://studio.qimlab.com.my" class="text-[#868296] text-xs mt-1 hover:text-[#6D28D9] transition-colors font-semibold">by QL Studio</a>
+          <p class="text-[#575366] text-sm font-medium">© <span data-current-year>2026</span> Campus Hub Project. All
+            rights reserved.</p>
+          <a href="https://studio.qimlab.com.my"
+            class="text-[#868296] text-xs mt-1 hover:text-[#6D28D9] transition-colors font-semibold">by QL Studio</a>
         </div>
-        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border-2 border-[#1E1B2E]/20 text-xs font-bold text-[#575366]">
-          <span class="w-2 h-2 rounded-full bg-[#10B981] animate-pulse"></span>
-          Made for campus life
-          <span class="font-doodle text-base text-[#6D28D9] ml-0.5">✦</span>
-        </div>
+
       </div>
     </div>
   </footer>

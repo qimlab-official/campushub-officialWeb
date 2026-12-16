@@ -86,11 +86,7 @@ class GlobalFooter extends HTMLElement {
               <p class="text-[#575366] text-sm font-medium">© <span>${year}</span> Campus Hub Project. All rights reserved.</p>
               <a href="https://studio.qimlab.com.my" class="text-[#868296] text-xs mt-1 hover:text-[#6D28D9] transition-colors font-semibold">by QL Studio</a>
             </div>
-            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border-2 border-[#1E1B2E]/20 text-xs font-bold text-[#575366]">
-              <span class="w-2 h-2 rounded-full bg-[#10B981] animate-pulse"></span>
-              Made for campus life
-              <span class="font-doodle text-base text-[#6D28D9] ml-0.5">✦</span>
-            </div>
+            
           </div>
         </div>
       </footer>
