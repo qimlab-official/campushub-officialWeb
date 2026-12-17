@@ -76,6 +76,7 @@ class GlobalFooter extends HTMLElement {
               <ul class="space-y-3 text-sm font-medium text-[#575366]">
                 <li><a href="about.html" class="hover:text-[#1E1B2E] transition-colors">About</a></li>
                 <li><a href="index.html#contact" class="hover:text-[#1E1B2E] transition-colors">Contact</a></li>
+                <li><a href="https://support.campushub.my" class="hover:text-[#1E1B2E] transition-colors">Support</a></li>
                 <li><a href="https://policies.campushub.my" class="hover:text-[#1E1B2E] transition-colors">Policies</a></li>
               </ul>
             </div>
