@@ -1,0 +1,2712 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Brand Guidelines — Campus Hub Identity, Usage &amp; Logo Kit</title>
+  <meta
+    content="Official Campus Hub Brand Guidelines. Learn how to use the Campus Hub logo, titles, placement &amp; clear space, color &amp; contrast system, do's &amp; don'ts, and download original logo files."
+    name="description">
+  <meta
+    content="Campus Hub, Brand Guidelines, Logo Download, Brand Identity, Typography, Color Palette, Contrast, ParcelMS, NexoPOS"
+    name="keywords">
+  <meta name="robots" content="index, follow">
+
+  <!-- Social Media Tags -->
+  <meta property="og:title" content="Campus Hub Brand Guidelines">
+  <meta property="og:description"
+    content="Official logo usage, naming &amp; typography rules, clear space, color contrast standards, do's &amp; don'ts, and downloadable original logo assets for Campus Hub.">
+  <meta property="og:image" content="https://campushub.my/assets/img/logo/icon-512.png">
+  <meta property="og:url" content="https://campushub.my/brand-guideline">
+  <meta property="og:type" content="website">
+
+  <!-- Favicons -->
+  <link href="assets/img/logo/icon-512.png" rel="icon">
+  <link href="assets/img/logo/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com" data-cfasync="false"></script>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Google Fonts: Bricolage Grotesque, Plus Jakarta Sans & Caveat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Caveat:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+            display: ['Bricolage Grotesque', 'Plus Jakarta Sans', 'sans-serif'],
+            doodle: ['Caveat', 'cursive'],
+          },
+          colors: {
+            ink: '#1E1B2E',
+            paper: '#FFFDF7',
+            lavender: { soft: '#F3EEFF', mid: '#DDD6FE', deep: '#6D28D9' },
+            mint: { soft: '#E7FBF0', mid: '#A7F3D0', deep: '#059669' },
+            peach: { soft: '#FFF1E2', mid: '#FED7AA', deep: '#EA580C' },
+            butter: { soft: '#FEF9C3', mid: '#FDE047', deep: '#B45309' },
+            sky: { soft: '#E6F4FE', mid: '#BAE6FD', deep: '#0284C7' },
+            blush: { soft: '#FCEBF4', mid: '#FBCFE8', deep: '#DB2777' },
+          }
+        }
+      }
+    }
+  </script>
+
+  <link rel="stylesheet" href="assets/css/main.css">
+  <script src="assets/js/campus-ui.js" data-cfasync="false" defer></script>
+
+  <style>
+    /* Transparency checkerboard for asset & logo previews */
+    .bg-checker {
+      background-color: #FFFFFF;
+      background-image:
+        linear-gradient(45deg, rgba(30, 27, 46, 0.055) 25%, transparent 25%),
+        linear-gradient(-45deg, rgba(30, 27, 46, 0.055) 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, rgba(30, 27, 46, 0.055) 75%),
+        linear-gradient(-45deg, transparent 75%, rgba(30, 27, 46, 0.055) 75%);
+      background-size: 16px 16px;
+      background-position: 0 0, 0 8px, 8px -8px, -8px 0;
+    }
+
+    /* Blueprint clear-space grid */
+    .bg-blueprint {
+      background-color: #FAF8FF;
+      background-image:
+        linear-gradient(to right, rgba(109, 40, 217, 0.08) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(109, 40, 217, 0.08) 1px, transparent 1px);
+      background-size: 18px 18px;
+    }
+
+    /* Busy pattern for Don't contrast demo */
+    .bg-busy-pattern {
+      background:
+        repeating-linear-gradient(
+          -45deg,
+          #4C1D95,
+          #4C1D95 10px,
+          #7C3AED 10px,
+          #7C3AED 20px,
+          #DB2777 20px,
+          #DB2777 30px
+        );
+    }
+
+    /* Section anchor offset for fixed navbar */
+    section[id] {
+      scroll-margin-top: 6.5rem;
+    }
+
+    /* Copy toast */
+    #copy-toast {
+      position: fixed;
+      bottom: 1.5rem;
+      right: 1.5rem;
+      z-index: 80;
+      transform: translateY(120%);
+      opacity: 0;
+      transition: transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.22s ease;
+    }
+    #copy-toast.show {
+      transform: translateY(0);
+      opacity: 1;
+    }
+
+    /* Contrast swatch active ring */
+    .contrast-swatch-btn.is-picked {
+      box-shadow: 0 0 0 2px #FFFFFF, 0 0 0 4px #1E1B2E;
+      transform: scale(1.08);
+    }
+  </style>
+</head>
+
+<body class="bg-notebook text-[#1E1B2E] antialiased relative selection:bg-[#FEF9C3] selection:text-[#1E1B2E]">
+
+  <!-- Soft Pastel Watercolor Ambient Clouds -->
+  <div class="pastel-blob bg-[#E9D5FF] w-[320px] h-[320px] sm:w-[520px] sm:h-[520px] top-[-12%] left-[-8%]"></div>
+  <div class="pastel-blob bg-[#FEF08A] w-[260px] h-[260px] sm:w-[440px] sm:h-[440px] top-[34%] right-[-10%]"></div>
+  <div class="pastel-blob bg-[#BBF7D0] w-[260px] h-[260px] sm:w-[420px] sm:h-[420px] bottom-[8%] left-[6%]"></div>
+
+  <!-- Header & Floating Pastel Navbar -->
+  <header class="site-header" id="navbar">
+    <nav class="max-w-7xl mx-auto" aria-label="Main Navigation">
+      <div class="nav-pill px-3 sm:px-5 py-2.5 flex justify-between items-center gap-2">
+        <!-- Brand -->
+        <a href="index.html" class="flex items-center gap-2.5 group min-w-0 flex-shrink-0">
+          <div
+            class="w-9 h-9 rounded-full bg-[#F3EEFF] border-2 border-[#1E1B2E] flex items-center justify-center overflow-hidden transition-transform duration-300 group-hover:rotate-12 group-hover:scale-105">
+            <img class="w-7 h-7 object-contain" src="assets/img/logo/icon-512.png" alt="Campus Hub Logo" />
+          </div>
+          <div class="flex items-center gap-1.5">
+            <span class="font-display font-extrabold text-lg sm:text-xl text-[#1E1B2E] tracking-tight">Campus Hub</span>
+            <span
+              class="hidden sm:inline-block font-doodle text-sm font-bold text-[#6D28D9] -rotate-6 bg-[#FEF9C3] px-2 py-0.5 rounded-full border border-[#1E1B2E]/20">campus
+              OS</span>
+          </div>
+        </a>
+
+        <!-- Desktop Links -->
+        <div class="hidden md:flex items-center gap-1">
+          <a href="index.html"
+            class="px-4 py-2 rounded-full text-sm font-semibold text-[#575366] hover:text-[#1E1B2E] hover:bg-[#FAF6EC] transition-all">
+            Home
+          </a>
+
+          <!-- Ecosystem Dropdown -->
+          <div class="relative" id="ecosystem-dropdown-wrapper">
+            <button id="ecosystem-btn" type="button"
+              class="flex items-center gap-1.5 px-4 py-2 rounded-full text-sm font-semibold text-[#575366] hover:text-[#1E1B2E] hover:bg-[#FAF6EC] transition-all cursor-pointer"
+              aria-haspopup="true" aria-expanded="false">
+              Ecosystem
+              <i class="fa-solid fa-chevron-down text-[10px] transition-transform duration-200"
+                id="ecosystem-chevron"></i>
+            </button>
+            <div id="ecosystem-dropdown" class="nav-dropdown-wrap">
+              <div class="nav-dropdown-panel">
+                <a href="app.html"
+                  class="flex items-center gap-3 px-3 py-2.5 rounded-2xl hover:bg-[#F3EEFF] transition-colors group">
+                  <div
+                    class="w-9 h-9 rounded-xl bg-white border-2 border-[#1E1B2E] flex items-center justify-center flex-shrink-0 group-hover:scale-105 transition-transform">
+                    <img src="assets/img/logo/icon-512.png" alt="Campus Hub" class="w-6 h-6 object-contain" />
+                  </div>
+                  <div>
+                    <div class="text-sm font-bold text-[#1E1B2E]">Campus Hub App</div>
+                    <div class="text-[11px] text-[#575366]">Core student superapp</div>
+                  </div>
+                </a>
+                <a href="parcelms.html"
+                  class="flex items-center gap-3 px-3 py-2.5 rounded-2xl hover:bg-[#FFF1E2] transition-colors group mt-1">
+                  <div
+                    class="w-9 h-9 rounded-xl bg-white border-2 border-[#1E1B2E] flex items-center justify-center flex-shrink-0 group-hover:scale-105 transition-transform">
+                    <img src="assets/img/logo/postalhub/Icon-512.png" alt="ParcelMS" class="w-6 h-6 object-contain" />
+                  </div>
+                  <div>
+                    <div class="text-sm font-bold text-[#1E1B2E]">ParcelMS</div>
+                    <div class="text-[11px] text-[#575366]">Campus parcel management</div>
+                  </div>
+                </a>
+                <a href="nexo.html"
+                  class="flex items-center gap-3 px-3 py-2.5 rounded-2xl hover:bg-[#E7FBF0] transition-colors group mt-1">
+                  <div
+                    class="w-9 h-9 rounded-xl bg-white border-2 border-[#1E1B2E] flex items-center justify-center flex-shrink-0 group-hover:scale-105 transition-transform">
+                    <img src="assets/img/logo/nexo_pos/icon-512.png" alt="NexoPOS" class="w-6 h-6 object-contain" />
+                  </div>
+                  <div>
+                    <div class="text-sm font-bold text-[#1E1B2E]">NexoPOS</div>
+                    <div class="text-[11px] text-[#575366]">Retail &amp; cafe cloud POS</div>
+                  </div>
+                </a>
+                <a href="one.html"
+                  class="flex items-center gap-3 px-3 py-2.5 rounded-2xl hover:bg-[#FCEBF4] transition-colors group mt-1">
+                  <div
+                    class="w-9 h-9 rounded-xl bg-[#FCEBF4] border-2 border-[#1E1B2E] flex items-center justify-center flex-shrink-0 text-[#DB2777] text-sm group-hover:scale-105 transition-transform">
+                    <i class="fa-solid fa-people-group"></i>
+                  </div>
+                  <div>
+                    <div class="text-sm font-bold text-[#1E1B2E]">One</div>
+                    <div class="text-[11px] text-[#575366]">Student clubs &amp; societies</div>
+                  </div>
+                </a>
+                <a href="https://tracking.campushub.my" target="_blank" rel="noopener"
+                  class="flex items-center gap-3 px-3 py-2.5 rounded-2xl hover:bg-[#E6F4FE] transition-colors group mt-1">
+                  <div
+                    class="w-9 h-9 rounded-xl bg-[#E6F4FE] border-2 border-[#1E1B2E] flex items-center justify-center flex-shrink-0 text-[#0284C7] text-sm group-hover:scale-105 transition-transform">
+                    <i class="fa-solid fa-magnifying-glass-location"></i>
+                  </div>
+                  <div>
+                    <div class="text-sm font-bold text-[#1E1B2E]">Parcel Tracking <i
+                        class="fa-solid fa-arrow-up-right-from-square text-[9px] ml-0.5 opacity-60"></i></div>
+                    <div class="text-[11px] text-[#575366]">tracking.campushub.my</div>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Solutions Dropdown -->
+          <div class="relative" id="solution-dropdown-wrapper">
+            <button id="solution-btn" type="button"
+              class="flex items-center gap-1.5 px-4 py-2 rounded-full text-sm font-semibold text-[#575366] hover:text-[#1E1B2E] hover:bg-[#FAF6EC] transition-all cursor-pointer"
+              aria-haspopup="true" aria-expanded="false">
+              Solutions
+              <i class="fa-solid fa-chevron-down text-[10px] transition-transform duration-200"
+                id="solution-chevron"></i>
+            </button>
+            <div id="solution-dropdown" class="nav-dropdown-wrap">
+              <div class="nav-dropdown-panel">
+                <a href="solutions.html#universities"
+                  class="flex items-center gap-3 px-3 py-2.5 rounded-2xl hover:bg-[#E6F4FE] transition-colors">
+                  <span
+                    class="w-8 h-8 rounded-xl bg-[#E6F4FE] border border-[#1E1B2E]/20 flex items-center justify-center text-[#0284C7] text-xs"><i
+                      class="fa-solid fa-building-columns"></i></span>
+                  <div>
+                    <div class="text-sm font-bold text-[#1E1B2E]">For Universities</div>
+                    <div class="text-[11px] text-[#575366]">Unified digital campus</div>
+                  </div>
+                </a>
+                <a href="solutions.html#retailers"
+                  class="flex items-center gap-3 px-3 py-2.5 rounded-2xl hover:bg-[#E7FBF0] transition-colors mt-1">
+                  <span
+                    class="w-8 h-8 rounded-xl bg-[#E7FBF0] border border-[#1E1B2E]/20 flex items-center justify-center text-[#059669] text-xs"><i
+                      class="fa-solid fa-store"></i></span>
+                  <div>
+                    <div class="text-sm font-bold text-[#1E1B2E]">For Retailers</div>
+                    <div class="text-[11px] text-[#575366]">Cafes, marts &amp; vendors</div>
+                  </div>
+                </a>
+                <a href="solutions.html#societies"
+                  class="flex items-center gap-3 px-3 py-2.5 rounded-2xl hover:bg-[#FCEBF4] transition-colors mt-1">
+                  <span
+                    class="w-8 h-8 rounded-xl bg-[#FCEBF4] border border-[#1E1B2E]/20 flex items-center justify-center text-[#DB2777] text-xs"><i
+                      class="fa-solid fa-users"></i></span>
+                  <div>
+                    <div class="text-sm font-bold text-[#1E1B2E]">For Student Unions</div>
+                    <div class="text-[11px] text-[#575366]">Clubs, societies &amp; events</div>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <a href="about.html"
+            class="px-4 py-2 rounded-full text-sm font-semibold text-[#575366] hover:text-[#1E1B2E] hover:bg-[#FAF6EC] transition-all">
+            About
+          </a>
+        </div>
+
+        <!-- Desktop Actions -->
+        <div class="hidden md:flex items-center gap-2.5 flex-shrink-0">
+          <a href="get-app.html"
+            class="px-4 py-2 rounded-full text-sm font-bold text-[#1E1B2E] hover:bg-[#FEF9C3] border border-transparent hover:border-[#1E1B2E]/20 transition-all">
+            <i class="fa-solid fa-mobile-screen-button mr-1.5 text-[#6D28D9]"></i>Get App
+          </a>
+          <a href="index.html#contact" class="btn-ink px-5 py-2 text-sm">
+            Get Started
+            <i class="fa-solid fa-arrow-right text-xs"></i>
+          </a>
+        </div>
+
+        <!-- Mobile Hamburger -->
+        <button id="mobile-menu-btn" type="button"
+          class="md:hidden w-10 h-10 rounded-full border-2 border-[#1E1B2E] bg-[#FEF9C3] flex items-center justify-center text-[#1E1B2E] hover:bg-[#FDE047] transition-colors cursor-pointer"
+          aria-label="Toggle Menu" aria-expanded="false">
+          <i class="fa-solid fa-bars text-base" id="menu-icon"></i>
+        </button>
+      </div>
+
+      <!-- Mobile Drawer -->
+      <div id="mobile-menu"
+        class="hidden md:hidden mt-3 bg-white border-2 border-[#1E1B2E] rounded-3xl p-4 flex-col space-y-1 shadow-[5px_6px_0_rgba(30,27,46,0.12)] opacity-0 transition-all duration-200">
+        <a href="index.html"
+          class="flex items-center justify-between px-4 py-3 rounded-2xl text-sm font-bold text-[#1E1B2E] hover:bg-[#F3EEFF]">
+          <span>Home</span>
+          <i class="fa-solid fa-house text-xs text-[#6D28D9]"></i>
+        </a>
+        <div>
+          <button id="mob-ecosystem-btn" type="button"
+            class="w-full flex items-center justify-between px-4 py-3 rounded-2xl text-sm font-bold text-[#1E1B2E] hover:bg-[#FAF6EC]"
+            aria-expanded="false">
+            <span>Ecosystem</span>
+            <i class="fa-solid fa-chevron-down text-xs transition-transform duration-200"
+              id="mob-ecosystem-chevron"></i>
+          </button>
+          <div id="mob-ecosystem-submenu" class="hidden flex-col pl-4 pr-2 pb-1 space-y-1">
+            <a href="app.html"
+              class="flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-sm font-semibold text-[#575366] hover:text-[#1E1B2E] hover:bg-[#F3EEFF]">
+              <img src="assets/img/logo/icon-512.png" alt="" class="w-5 h-5" /> Campus Hub App
+            </a>
+            <a href="parcelms.html"
+              class="flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-sm font-semibold text-[#575366] hover:text-[#1E1B2E] hover:bg-[#FFF1E2]">
+              <img src="assets/img/logo/postalhub/Icon-512.png" alt="" class="w-5 h-5" /> ParcelMS
+            </a>
+            <a href="nexo.html"
+              class="flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-sm font-semibold text-[#575366] hover:text-[#1E1B2E] hover:bg-[#E7FBF0]">
+              <img src="assets/img/logo/nexo_pos/icon-512.png" alt="" class="w-5 h-5" /> NexoPOS
+            </a>
+            <a href="one.html"
+              class="flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-sm font-semibold text-[#575366] hover:text-[#1E1B2E] hover:bg-[#FCEBF4]">
+              <i class="fa-solid fa-people-group text-[#DB2777] w-5 text-center"></i> One
+            </a>
+            <a href="https://tracking.campushub.my" target="_blank" rel="noopener"
+              class="flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-sm font-semibold text-[#575366] hover:text-[#1E1B2E] hover:bg-[#E6F4FE]">
+              <i class="fa-solid fa-magnifying-glass-location text-[#0284C7] w-5 text-center"></i> Parcel Tracking
+            </a>
+          </div>
+        </div>
+        <div>
+          <button id="mob-solution-btn" type="button"
+            class="w-full flex items-center justify-between px-4 py-3 rounded-2xl text-sm font-bold text-[#1E1B2E] hover:bg-[#FAF6EC]"
+            aria-expanded="false">
+            <span>Solutions</span>
+            <i class="fa-solid fa-chevron-down text-xs transition-transform duration-200"
+              id="mob-solution-chevron"></i>
+          </button>
+          <div id="mob-solution-submenu" class="hidden flex-col pl-4 pr-2 pb-1 space-y-1">
+            <a href="solutions.html#universities"
+              class="px-3 py-2.5 rounded-xl text-sm font-semibold text-[#575366] hover:text-[#1E1B2E] hover:bg-[#E6F4FE]">For
+              Universities</a>
+            <a href="solutions.html#retailers"
+              class="px-3 py-2.5 rounded-xl text-sm font-semibold text-[#575366] hover:text-[#1E1B2E] hover:bg-[#E7FBF0]">For
+              Retailers</a>
+            <a href="solutions.html#societies"
+              class="px-3 py-2.5 rounded-xl text-sm font-semibold text-[#575366] hover:text-[#1E1B2E] hover:bg-[#FCEBF4]">For
+              Student Unions</a>
+          </div>
+        </div>
+        <a href="about.html"
+          class="flex items-center justify-between px-4 py-3 rounded-2xl text-sm font-bold text-[#1E1B2E] hover:bg-[#FAF6EC]">
+          <span>About</span>
+          <i class="fa-solid fa-heart text-xs text-[#DB2777]"></i>
+        </a>
+        <div class="pt-3 mt-2 border-t-2 border-dashed border-[#1E1B2E]/10 grid grid-cols-2 gap-2">
+          <a href="get-app.html" class="btn-pastel py-2.5 text-sm">Get App</a>
+          <a href="index.html#contact" class="btn-ink py-2.5 text-sm">Get Started</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="pt-28 sm:pt-36 pb-12">
+
+    <!-- ═══════════════════════════════════════════════════════════════════════
+         HERO SECTION
+    ════════════════════════════════════════════════════════════════════════ -->
+    <section class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 pb-12">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        <!-- Left Intro -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="flex flex-wrap items-center gap-2.5">
+            <span
+              class="sticker bg-[#F3EEFF] px-4 py-1.5 text-xs font-extrabold uppercase tracking-wider text-[#6D28D9]">
+              <i class="fa-solid fa-swatchbook"></i> Brand Identity Kit
+            </span>
+            <span
+              class="font-doodle text-lg font-bold text-[#B45309] bg-[#FEF9C3] px-3 py-0.5 rounded-full border border-[#1E1B2E]/20 -rotate-2">
+              Official Guidelines · v1.0
+            </span>
+          </div>
+
+          <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-extrabold text-[#1E1B2E] tracking-tight leading-[1.06]">
+            How to represent <span class="marker-highlight marker-lavender">Campus Hub</span> consistently.
+          </h1>
+
+          <p class="text-[#575366] text-base sm:text-lg leading-relaxed max-w-2xl font-medium">
+            Everything designers, university partners, student societies, and press need to use the Campus Hub logo,
+            wordmark, typography, color contrast system, and original brand files the right way.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-3 pt-1">
+            <a href="#downloads" class="btn-ink px-6 py-3 text-sm sm:text-base">
+              <i class="fa-solid fa-download text-xs"></i>
+              Download Logo Files
+            </a>
+            <a href="#colors" class="btn-pastel px-6 py-3 text-sm sm:text-base">
+              <i class="fa-solid fa-palette text-xs text-[#6D28D9]"></i>
+              Colors &amp; Contrast
+            </a>
+          </div>
+
+          <!-- Quick Meta Strip -->
+          <div class="flex flex-wrap items-center gap-x-6 gap-y-2 pt-2 text-xs font-bold text-[#575366]">
+            <span class="flex items-center gap-2">
+              <span class="w-3 h-3 rounded-full bg-[#5E17EB] border border-[#1E1B2E]"></span>
+              Primary Brand: #5E17EB
+            </span>
+            <span class="flex items-center gap-2">
+              <i class="fa-solid fa-font text-[#6D28D9]"></i>
+              Bricolage Grotesque &amp; Plus Jakarta Sans
+            </span>
+            <span class="flex items-center gap-2">
+              <i class="fa-solid fa-file-image text-[#059669]"></i>
+              PNG · ICO · SVG Kit
+            </span>
+          </div>
+        </div>
+
+        <!-- Right Interactive Surface Previewer -->
+        <div class="lg:col-span-5">
+          <div class="doodle-card doodle-card-lavender p-5 sm:p-6">
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="text-xs font-extrabold uppercase tracking-wider text-[#6D28D9]">
+                <i class="fa-solid fa-wand-magic-sparkles mr-1"></i> Live Surface Preview
+              </span>
+              <span id="hero-surface-label"
+                class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-white border border-[#1E1B2E]/20 text-[#575366]">
+                Warm Paper · #FFFDF7
+              </span>
+            </div>
+
+            <!-- Preview Stage -->
+            <div id="hero-logo-stage"
+              class="rounded-2xl border-2 border-[#1E1B2E] min-h-[210px] flex flex-col items-center justify-center p-6 transition-colors duration-300 relative overflow-hidden"
+              style="background-color: #FFFDF7;">
+              <div class="flex items-center gap-3.5 transition-all duration-300">
+                <!-- Dynamic Vector Mark so monochrome/color switch is razor sharp -->
+                <div id="hero-mark-frame"
+                  class="w-16 h-16 rounded-2xl bg-white border-2 border-[#1E1B2E] flex items-center justify-center shadow-[3px_3px_0_#DDD6FE] transition-all duration-300">
+                  <svg id="hero-mark-svg" viewBox="0 0 512 512" class="w-12 h-12" aria-label="Campus Hub Symbol">
+                    <circle class="ch-c1" cx="188.5" cy="323" r="96.5" fill="#5E17EB" />
+                    <circle class="ch-c2" cx="219.5" cy="171.5" r="45" fill="#6D2DED" />
+                    <circle class="ch-c3" cx="347" cy="162" r="71.5" fill="#8A57F0" />
+                    <circle class="ch-c4" cx="337.5" cy="287.5" r="45" fill="#8A57F0" />
+                  </svg>
+                </div>
+                <div>
+                  <div id="hero-wordmark"
+                    class="font-display font-extrabold text-3xl sm:text-4xl tracking-tight leading-none text-[#1E1B2E] transition-colors duration-300">
+                    Campus Hub
+                  </div>
+                  <div id="hero-subline"
+                    class="text-xs font-semibold mt-1 text-[#575366] transition-colors duration-300">
+                    The Digital Ecosystem for Campus Life
+                  </div>
+                </div>
+              </div>
+              <span id="hero-surface-tip"
+                class="mt-5 text-[11px] font-bold px-3 py-1 rounded-full bg-[#F3EEFF] text-[#6D28D9] border border-[#1E1B2E]/15">
+                Use Full-Color Mark + Deep Ink Wordmark
+              </span>
+            </div>
+
+            <!-- Surface Switcher Pills -->
+            <div class="mt-4 flex flex-wrap items-center justify-between gap-2">
+              <span class="text-xs font-bold text-[#575366]">Test background:</span>
+              <div class="flex items-center gap-2" role="group" aria-label="Choose logo background surface">
+                <button type="button" data-surface="paper"
+                  class="surface-pill w-7 h-7 rounded-full border-2 border-[#1E1B2E] bg-[#FFFDF7] ring-2 ring-offset-2 ring-[#6D28D9] transition-transform hover:scale-110 cursor-pointer"
+                  title="Warm Paper (#FFFDF7)" aria-label="Warm Paper background"></button>
+                <button type="button" data-surface="white"
+                  class="surface-pill w-7 h-7 rounded-full border-2 border-[#1E1B2E] bg-[#FFFFFF] transition-transform hover:scale-110 cursor-pointer"
+                  title="Pure White (#FFFFFF)" aria-label="Pure White background"></button>
+                <button type="button" data-surface="lavender"
+                  class="surface-pill w-7 h-7 rounded-full border-2 border-[#1E1B2E] bg-[#F3EEFF] transition-transform hover:scale-110 cursor-pointer"
+                  title="Soft Lavender (#F3EEFF)" aria-label="Soft Lavender background"></button>
+                <button type="button" data-surface="ink"
+                  class="surface-pill w-7 h-7 rounded-full border-2 border-[#1E1B2E] bg-[#1E1B2E] transition-transform hover:scale-110 cursor-pointer"
+                  title="Deep Ink (#1E1B2E)" aria-label="Deep Ink background"></button>
+                <button type="button" data-surface="violet"
+                  class="surface-pill w-7 h-7 rounded-full border-2 border-[#1E1B2E] bg-[#5E17EB] transition-transform hover:scale-110 cursor-pointer"
+                  title="Electric Violet (#5E17EB)" aria-label="Electric Violet background"></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick-Jump Section Navigation -->
+      <nav aria-label="Brand guideline sections" class="mt-10 overflow-x-auto no-scrollbar pb-1">
+        <div class="inline-flex sm:flex flex-nowrap sm:flex-wrap items-center gap-2 min-w-max sm:min-w-0">
+          <a href="#logo-usage"
+            class="feature-chip px-4 py-2 rounded-full text-xs sm:text-sm font-bold text-[#1E1B2E] inline-flex items-center gap-2">
+            <span class="text-[#6D28D9] font-extrabold">01</span> Logo Usage
+          </a>
+          <a href="#title-typography"
+            class="feature-chip px-4 py-2 rounded-full text-xs sm:text-sm font-bold text-[#1E1B2E] inline-flex items-center gap-2">
+            <span class="text-[#EA580C] font-extrabold">02</span> Title &amp; Typography
+          </a>
+          <a href="#placement"
+            class="feature-chip px-4 py-2 rounded-full text-xs sm:text-sm font-bold text-[#1E1B2E] inline-flex items-center gap-2">
+            <span class="text-[#0284C7] font-extrabold">03</span> Placement &amp; Safe Zone
+          </a>
+          <a href="#colors"
+            class="feature-chip px-4 py-2 rounded-full text-xs sm:text-sm font-bold text-[#1E1B2E] inline-flex items-center gap-2">
+            <span class="text-[#059669] font-extrabold">04</span> Colors, Content &amp; Contrast
+          </a>
+          <a href="#dos-donts"
+            class="feature-chip px-4 py-2 rounded-full text-xs sm:text-sm font-bold text-[#1E1B2E] inline-flex items-center gap-2">
+            <span class="text-[#DB2777] font-extrabold">05</span> Do's &amp; Don'ts
+          </a>
+          <a href="#downloads"
+            class="feature-chip px-4 py-2 rounded-full text-xs sm:text-sm font-bold text-[#1E1B2E] inline-flex items-center gap-2 bg-[#FEF9C3]">
+            <span class="text-[#B45309] font-extrabold">06</span> Original Logo Files
+          </a>
+        </div>
+      </nav>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════
+         SECTION 01 — HOW TO USE THE LOGO
+    ════════════════════════════════════════════════════════════════════════ -->
+    <section id="logo-usage" class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 py-12 reveal">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <span
+            class="sticker bg-[#F3EEFF] px-3.5 py-1 text-xs font-extrabold uppercase tracking-wider text-[#6D28D9] mb-3">
+            01 · Logo System
+          </span>
+          <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-[#1E1B2E] tracking-tight">
+            How to use the <span class="marker-highlight marker-lavender">Campus Hub</span> logo
+          </h2>
+        </div>
+        <p class="text-sm sm:text-base text-[#575366] max-w-xl font-medium">
+          Our mark consists of four interconnected violet circles representing students, retailers, student societies,
+          and universities orbiting one shared campus hub.
+        </p>
+      </div>
+
+      <!-- Anatomy Banner -->
+      <div class="doodle-card p-6 sm:p-8 mb-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-5 flex flex-col items-center">
+            <div
+              class="w-full max-w-[300px] aspect-square rounded-3xl border-2 border-[#1E1B2E] bg-blueprint flex items-center justify-center relative p-6">
+              <img src="assets/img/logo/icon-512.png" alt="Campus Hub Official Symbol Anatomy"
+                class="w-44 h-44 object-contain drop-shadow-sm" />
+              <!-- Node callout labels -->
+              <span
+                class="absolute top-3 left-3 text-[11px] font-extrabold bg-white border border-[#1E1B2E] px-2.5 py-0.5 rounded-full text-[#6D2DED]">
+                #6D2DED · Mid Node
+              </span>
+              <span
+                class="absolute top-3 right-3 text-[11px] font-extrabold bg-white border border-[#1E1B2E] px-2.5 py-0.5 rounded-full text-[#8A57F0]">
+                #8A57F0 · Orbit Nodes
+              </span>
+              <span
+                class="absolute bottom-3 left-3 text-[11px] font-extrabold bg-white border border-[#1E1B2E] px-2.5 py-0.5 rounded-full text-[#5E17EB]">
+                #5E17EB · Core Hub
+              </span>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 space-y-5">
+            <h3 class="font-display text-2xl font-extrabold text-[#1E1B2E]">The 4-Node Symbol Philosophy</h3>
+            <p class="text-sm sm:text-base text-[#575366] leading-relaxed font-medium">
+              Each circle in the Campus Hub symbol holds a fixed size, relative distance, and shade of violet. Together
+              they form a friendly, balanced diagonal cluster that reads clearly from a 16px browser favicon up to a
+              campus banner.
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+              <div class="p-4 rounded-2xl bg-[#F3EEFF] border border-[#1E1B2E]/15">
+                <div class="font-display font-extrabold text-sm text-[#1E1B2E] flex items-center gap-2">
+                  <span class="w-3 h-3 rounded-full bg-[#5E17EB] inline-block"></span> Primary Core Circle
+                </div>
+                <p class="text-xs text-[#575366] mt-1 font-medium">
+                  The largest bottom-left anchor represents the unified Campus Hub platform at the center of daily life.
+                </p>
+              </div>
+              <div class="p-4 rounded-2xl bg-[#FAF6EC] border border-[#1E1B2E]/15">
+                <div class="font-display font-extrabold text-sm text-[#1E1B2E] flex items-center gap-2">
+                  <span class="w-3 h-3 rounded-full bg-[#8A57F0] inline-block"></span> Three Connected Nodes
+                </div>
+                <p class="text-xs text-[#575366] mt-1 font-medium">
+                  Students, campus retailers, and societies/universities connected in harmony without colliding.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4 Official Logo Lockups -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+        <!-- 1. Primary Horizontal Lockup -->
+        <div class="doodle-card doodle-card-lavender p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="font-display font-extrabold text-lg text-[#1E1B2E]">Primary Horizontal Lockup</span>
+              <span
+                class="text-[11px] font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-full bg-white border border-[#1E1B2E]/20 text-[#6D28D9]">Preferred</span>
+            </div>
+            <div
+              class="h-40 rounded-2xl bg-white border-2 border-[#1E1B2E] flex items-center justify-center px-6 mb-4">
+              <div class="flex items-center gap-3.5">
+                <div
+                  class="w-12 h-12 rounded-2xl bg-[#F3EEFF] border-2 border-[#1E1B2E] flex items-center justify-center flex-shrink-0">
+                  <img src="assets/img/logo/icon-512.png" alt="Campus Hub Icon" class="w-9 h-9 object-contain" />
+                </div>
+                <span class="font-display font-extrabold text-2xl sm:text-3xl text-[#1E1B2E] tracking-tight">Campus
+                  Hub</span>
+              </div>
+            </div>
+          </div>
+          <p class="text-xs sm:text-sm text-[#575366] font-medium leading-relaxed">
+            Default choice for website headers, documentation, pitch decks, and partner banners. Keep the icon to the
+            left of the wordmark with balanced vertical centering.
+          </p>
+        </div>
+
+        <!-- 2. Stacked Vertical Lockup -->
+        <div class="doodle-card doodle-card-butter p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="font-display font-extrabold text-lg text-[#1E1B2E]">Stacked / Vertical Lockup</span>
+              <span
+                class="text-[11px] font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-full bg-white border border-[#1E1B2E]/20 text-[#B45309]">Posters
+                &amp; Merch</span>
+            </div>
+            <div
+              class="h-40 rounded-2xl bg-[#FFFDF7] border-2 border-[#1E1B2E] flex flex-col items-center justify-center gap-2.5 px-6 mb-4">
+              <div
+                class="w-14 h-14 rounded-2xl bg-white border-2 border-[#1E1B2E] flex items-center justify-center shadow-[3px_3px_0_#DDD6FE]">
+                <img src="assets/img/logo/icon-512.png" alt="Campus Hub Stacked Mark" class="w-11 h-11 object-contain" />
+              </div>
+              <div class="text-center leading-none">
+                <span class="font-display font-extrabold text-xl text-[#1E1B2E] tracking-tight block">Campus Hub</span>
+                <span class="font-doodle text-sm font-bold text-[#6D28D9]">campus OS</span>
+              </div>
+            </div>
+          </div>
+          <p class="text-xs sm:text-sm text-[#575366] font-medium leading-relaxed">
+            Use when horizontal width is tight or on centered compositions such as mobile splash screens, event
+            standees, tote bags, and stickers.
+          </p>
+        </div>
+
+        <!-- 3. Standalone App Icon & Symbol -->
+        <div class="doodle-card doodle-card-sky p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="font-display font-extrabold text-lg text-[#1E1B2E]">Standalone App Icon</span>
+              <span
+                class="text-[11px] font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-full bg-white border border-[#1E1B2E]/20 text-[#0284C7]">UI
+                &amp; Avatars</span>
+            </div>
+            <div
+              class="h-40 rounded-2xl bg-checker border-2 border-[#1E1B2E] flex items-center justify-center gap-6 px-6 mb-4">
+              <div class="flex flex-col items-center gap-1.5">
+                <img src="assets/img/logo/icon-512.png" alt="Circular App Icon"
+                  class="w-20 h-20 object-contain drop-shadow-sm" />
+                <span class="text-[10px] font-extrabold text-[#575366] bg-white px-2 py-0.5 rounded-full border border-[#1E1B2E]/15">Circular PNG</span>
+              </div>
+              <div class="flex flex-col items-center gap-1.5">
+                <img src="assets/img/logo/icon-512-maskable.png" alt="Maskable Square App Icon"
+                  class="w-20 h-20 object-contain rounded-2xl border border-[#1E1B2E]/20 shadow-sm" />
+                <span class="text-[10px] font-extrabold text-[#575366] bg-white px-2 py-0.5 rounded-full border border-[#1E1B2E]/15">Maskable Square</span>
+              </div>
+            </div>
+          </div>
+          <p class="text-xs sm:text-sm text-[#575366] font-medium leading-relaxed">
+            Use the standalone symbol where the brand name already appears nearby — such as app launchers, social
+            avatars, favicons, and compact toolbars.
+          </p>
+        </div>
+
+        <!-- 4. Monochrome Variants -->
+        <div class="doodle-card p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="font-display font-extrabold text-lg text-[#1E1B2E]">Monochrome Variants</span>
+              <span
+                class="text-[11px] font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-full bg-[#FAF6EC] border border-[#1E1B2E]/20 text-[#1E1B2E]">Print
+                &amp; Dark</span>
+            </div>
+            <div class="grid grid-cols-2 gap-3 h-40 mb-4">
+              <!-- Dark Ink Monochrome on Paper -->
+              <div
+                class="rounded-2xl bg-[#FFFDF7] border-2 border-[#1E1B2E] flex flex-col items-center justify-center gap-2 p-3">
+                <svg viewBox="0 0 512 512" class="w-16 h-16" aria-label="Campus Hub Monochrome Ink">
+                  <circle cx="188.5" cy="323" r="96.5" fill="#1E1B2E" />
+                  <circle cx="219.5" cy="171.5" r="45" fill="#1E1B2E" opacity="0.88" />
+                  <circle cx="347" cy="162" r="71.5" fill="#1E1B2E" opacity="0.68" />
+                  <circle cx="337.5" cy="287.5" r="45" fill="#1E1B2E" opacity="0.68" />
+                </svg>
+                <span class="text-[11px] font-extrabold text-[#1E1B2E]">Ink · #1E1B2E</span>
+              </div>
+              <!-- Pure White Monochrome on Dark Ink -->
+              <div
+                class="rounded-2xl bg-[#1E1B2E] border-2 border-[#1E1B2E] flex flex-col items-center justify-center gap-2 p-3">
+                <svg viewBox="0 0 512 512" class="w-16 h-16" aria-label="Campus Hub Monochrome White">
+                  <circle cx="188.5" cy="323" r="96.5" fill="#FFFFFF" />
+                  <circle cx="219.5" cy="171.5" r="45" fill="#FFFFFF" opacity="0.9" />
+                  <circle cx="347" cy="162" r="71.5" fill="#FFFFFF" opacity="0.72" />
+                  <circle cx="337.5" cy="287.5" r="45" fill="#FFFFFF" opacity="0.72" />
+                </svg>
+                <span class="text-[11px] font-extrabold text-white">White · #FFFFFF</span>
+              </div>
+            </div>
+          </div>
+          <p class="text-xs sm:text-sm text-[#575366] font-medium leading-relaxed">
+            Reserve monochrome Ink for black-and-white receipts, stamps, or engraving, and pure White when placing the
+            transparent mark over dark photography or deep brand backdrops.
+          </p>
+        </div>
+      </div>
+
+      <!-- Ecosystem Sub-Brand Marks -->
+      <div class="doodle-card p-6 sm:p-7">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-5">
+          <div>
+            <h3 class="font-display font-extrabold text-xl text-[#1E1B2E]">Ecosystem Product Marks</h3>
+            <p class="text-xs sm:text-sm text-[#575366] font-medium">
+              Each Campus Hub product carries its own distinct geometric mark and signature hue while sharing the same
+              rounded badge framing.
+            </p>
+          </div>
+          <a href="#downloads" class="text-xs font-extrabold text-[#6D28D9] hover:underline whitespace-nowrap">
+            Download ecosystem logos <i class="fa-solid fa-arrow-down ml-1"></i>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="p-4 rounded-2xl bg-[#F3EEFF] border-2 border-[#1E1B2E] flex items-center gap-3.5">
+            <div class="w-12 h-12 rounded-xl bg-white border-2 border-[#1E1B2E] flex items-center justify-center flex-shrink-0">
+              <img src="assets/img/logo/icon-512.png" alt="Campus Hub" class="w-9 h-9 object-contain" />
+            </div>
+            <div>
+              <div class="font-display font-extrabold text-base text-[#1E1B2E]">Campus Hub</div>
+              <div class="text-[11px] font-bold text-[#6D28D9]">Core Platform · #5E17EB</div>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-[#FFF1E2] border-2 border-[#1E1B2E] flex items-center gap-3.5">
+            <div class="w-12 h-12 rounded-xl bg-white border-2 border-[#1E1B2E] flex items-center justify-center flex-shrink-0">
+              <img src="assets/img/logo/postalhub/Icon-512.png" alt="ParcelMS" class="w-9 h-9 object-contain" />
+            </div>
+            <div>
+              <div class="font-display font-extrabold text-base text-[#1E1B2E]">ParcelMS</div>
+              <div class="text-[11px] font-bold text-[#EA580C]">Parcel Logistics · #EB7017</div>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-[#E7FBF0] border-2 border-[#1E1B2E] flex items-center gap-3.5">
+            <div class="w-12 h-12 rounded-xl bg-white border-2 border-[#1E1B2E] flex items-center justify-center flex-shrink-0">
+              <img src="assets/img/logo/nexo_pos/icon-512.png" alt="NexoPOS" class="w-9 h-9 object-contain" />
+            </div>
+            <div>
+              <div class="font-display font-extrabold text-base text-[#1E1B2E]">NexoPOS</div>
+              <div class="text-[11px] font-bold text-[#059669]">Cloud Retail POS · #00BF63</div>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-[#FCEBF4] border-2 border-[#1E1B2E] flex items-center gap-3.5">
+            <div class="w-12 h-12 rounded-xl bg-white border-2 border-[#1E1B2E] flex items-center justify-center flex-shrink-0 text-[#DB2777] text-lg">
+              <i class="fa-solid fa-people-group"></i>
+            </div>
+            <div>
+              <div class="font-display font-extrabold text-base text-[#1E1B2E]">One</div>
+              <div class="text-[11px] font-bold text-[#DB2777]">Clubs &amp; Societies · #DB2777</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════
+         SECTION 02 — TITLE, NAMING & TYPOGRAPHY
+    ════════════════════════════════════════════════════════════════════════ -->
+    <section id="title-typography" class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 py-12 reveal">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <span
+            class="sticker bg-[#FFF1E2] px-3.5 py-1 text-xs font-extrabold uppercase tracking-wider text-[#EA580C] mb-3">
+            02 · Title &amp; Typography
+          </span>
+          <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-[#1E1B2E] tracking-tight">
+            Naming, <span class="marker-highlight marker-peach">titles</span> &amp; type hierarchy
+          </h2>
+        </div>
+        <p class="text-sm sm:text-base text-[#575366] max-w-xl font-medium">
+          How we write our name, style display titles, and pair expressive geometric headings with clean, readable UI
+          typography.
+        </p>
+      </div>
+
+      <!-- Brand Naming Rules -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 mb-8">
+        <div class="lg:col-span-6 doodle-card p-6 sm:p-7">
+          <h3 class="font-display font-extrabold text-xl text-[#1E1B2E] mb-4 flex items-center gap-2">
+            <i class="fa-solid fa-pen-nib text-[#6D28D9]"></i> Writing the Brand Title
+          </h3>
+          <p class="text-sm text-[#575366] font-medium leading-relaxed mb-5">
+            Always write <strong class="text-[#1E1B2E]">Campus Hub</strong> as two separate words in Title Case with a
+            single space. Only merge them in domains (<code class="bg-[#FAF6EC] px-1.5 py-0.5 rounded font-bold text-[#1E1B2E]">campushub.my</code>)
+            or social handles (<code class="bg-[#FAF6EC] px-1.5 py-0.5 rounded font-bold text-[#1E1B2E]">@campushub</code>).
+          </p>
+
+          <div class="space-y-3">
+            <div class="flex items-center justify-between p-3.5 rounded-2xl bg-[#E7FBF0] border border-[#059669]/30">
+              <div class="flex items-center gap-3">
+                <span class="w-6 h-6 rounded-full bg-[#059669] text-white flex items-center justify-center text-xs"><i class="fa-solid fa-check"></i></span>
+                <span class="font-display font-extrabold text-lg text-[#1E1B2E]">Campus Hub</span>
+              </div>
+              <span class="text-[11px] font-bold text-[#059669]">Two words · Title Case</span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+              <div class="flex items-center gap-2 p-3 rounded-xl bg-[#FCEBF4] border border-[#DB2777]/30">
+                <span class="w-5 h-5 rounded-full bg-[#DB2777] text-white flex items-center justify-center text-[10px] flex-shrink-0"><i class="fa-solid fa-xmark"></i></span>
+                <span class="font-display font-bold text-sm text-[#1E1B2E] line-through decoration-[#DB2777]">CampusHub</span>
+              </div>
+              <div class="flex items-center gap-2 p-3 rounded-xl bg-[#FCEBF4] border border-[#DB2777]/30">
+                <span class="w-5 h-5 rounded-full bg-[#DB2777] text-white flex items-center justify-center text-[10px] flex-shrink-0"><i class="fa-solid fa-xmark"></i></span>
+                <span class="font-display font-bold text-sm text-[#1E1B2E] line-through decoration-[#DB2777]">CAMPUSHUB</span>
+              </div>
+              <div class="flex items-center gap-2 p-3 rounded-xl bg-[#FCEBF4] border border-[#DB2777]/30">
+                <span class="w-5 h-5 rounded-full bg-[#DB2777] text-white flex items-center justify-center text-[10px] flex-shrink-0"><i class="fa-solid fa-xmark"></i></span>
+                <span class="font-display font-bold text-sm text-[#1E1B2E] line-through decoration-[#DB2777]">Campus-Hub</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-5 pt-4 border-t-2 border-dashed border-[#1E1B2E]/10 grid grid-cols-2 gap-3 text-xs">
+            <div>
+              <div class="font-extrabold text-[#1E1B2E] mb-1">Product Titles</div>
+              <ul class="space-y-1 text-[#575366] font-semibold">
+                <li>• Campus Hub App</li>
+                <li>• ParcelMS <span class="text-[#868296]">(one word)</span></li>
+                <li>• NexoPOS <span class="text-[#868296]">(one word)</span></li>
+                <li>• One <span class="text-[#868296]">(by Campus Hub)</span></li>
+              </ul>
+            </div>
+            <div>
+              <div class="font-extrabold text-[#1E1B2E] mb-1">Official Attribution</div>
+              <ul class="space-y-1 text-[#575366] font-semibold">
+                <li>• Tagline: <span class="font-doodle text-sm text-[#6D28D9]">campus OS</span></li>
+                <li>• Entity: Campus Hub Project</li>
+                <li>• Studio: by QL Studio</li>
+                <li>• Web: campushub.my</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Title Styling & Typeface Trio -->
+        <div class="lg:col-span-6 doodle-card doodle-card-peach p-6 sm:p-7 flex flex-col justify-between">
+          <div>
+            <h3 class="font-display font-extrabold text-xl text-[#1E1B2E] mb-4 flex items-center gap-2">
+              <i class="fa-solid fa-font text-[#EA580C]"></i> Our Three Brand Typefaces
+            </h3>
+            <div class="space-y-3.5">
+              <div class="p-4 rounded-2xl bg-white border-2 border-[#1E1B2E]">
+                <div class="flex items-baseline justify-between gap-2">
+                  <span class="font-display font-extrabold text-2xl text-[#1E1B2E] tracking-tight">Bricolage Grotesque</span>
+                  <span class="text-[11px] font-extrabold text-[#6D28D9] bg-[#F3EEFF] px-2.5 py-0.5 rounded-full">Display &amp; Titles</span>
+                </div>
+                <p class="text-xs text-[#575366] mt-1 font-medium">
+                  Weights <strong>600, 700, 800</strong> · Tight tracking (<code class="font-bold">-0.02em</code>). Used for the Campus Hub wordmark, page titles, and card headings.
+                </p>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-white border-2 border-[#1E1B2E]">
+                <div class="flex items-baseline justify-between gap-2">
+                  <span class="font-sans font-bold text-xl text-[#1E1B2E]">Plus Jakarta Sans</span>
+                  <span class="text-[11px] font-extrabold text-[#059669] bg-[#E7FBF0] px-2.5 py-0.5 rounded-full">Body &amp; UI</span>
+                </div>
+                <p class="text-xs text-[#575366] mt-1 font-medium">
+                  Weights <strong>400, 500, 600, 700, 800</strong> · Clear geometric legibility for body paragraphs, navigation, tables, and buttons.
+                </p>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-white border-2 border-[#1E1B2E]">
+                <div class="flex items-baseline justify-between gap-2">
+                  <span class="font-doodle font-bold text-2xl text-[#6D28D9]">Caveat Handwritten</span>
+                  <span class="text-[11px] font-extrabold text-[#B45309] bg-[#FEF9C3] px-2.5 py-0.5 rounded-full">Doodle Accents</span>
+                </div>
+                <p class="text-xs text-[#575366] mt-1 font-medium">
+                  Weights <strong>600, 700</strong> · Used sparingly for short badges (<span class="font-doodle text-sm font-bold text-[#6D28D9]">campus OS</span>) and playful notes. Never use for paragraphs.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Type Scale Specimen -->
+      <div class="doodle-card p-6 sm:p-8">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-6">
+          <div>
+            <h3 class="font-display font-extrabold text-xl text-[#1E1B2E]">Title &amp; Content Type Scale</h3>
+            <p class="text-xs sm:text-sm text-[#575366] font-medium">Maintain strong contrast between bold Bricolage titles and calm Jakarta body copy.</p>
+          </div>
+          <button type="button" id="copy-fonts-btn" class="btn-pastel px-4 py-2 text-xs self-start sm:self-auto">
+            <i class="fa-regular fa-copy"></i> Copy Google Fonts Link
+          </button>
+        </div>
+
+        <div class="divide-y-2 divide-dashed divide-[#1E1B2E]/10">
+          <div class="py-4 grid grid-cols-1 md:grid-cols-12 gap-3 items-baseline">
+            <div class="md:col-span-3 text-xs font-extrabold text-[#6D28D9] uppercase tracking-wider">
+              Hero Title (H1)
+              <div class="text-[11px] font-semibold text-[#868296] normal-case mt-0.5">Bricolage 800 · 48–60px · LH 1.06</div>
+            </div>
+            <div class="md:col-span-9 font-display text-3xl sm:text-4xl font-extrabold text-[#1E1B2E] tracking-tight leading-tight">
+              The Digital Ecosystem for <span class="marker-highlight">Campus Life</span>
+            </div>
+          </div>
+
+          <div class="py-4 grid grid-cols-1 md:grid-cols-12 gap-3 items-baseline">
+            <div class="md:col-span-3 text-xs font-extrabold text-[#EA580C] uppercase tracking-wider">
+              Section Title (H2)
+              <div class="text-[11px] font-semibold text-[#868296] normal-case mt-0.5">Bricolage 800 · 30–36px · LH 1.15</div>
+            </div>
+            <div class="md:col-span-9 font-display text-2xl sm:text-3xl font-extrabold text-[#1E1B2E] tracking-tight">
+              Built for students, retailers &amp; societies
+            </div>
+          </div>
+
+          <div class="py-4 grid grid-cols-1 md:grid-cols-12 gap-3 items-baseline">
+            <div class="md:col-span-3 text-xs font-extrabold text-[#0284C7] uppercase tracking-wider">
+              Card Heading (H3)
+              <div class="text-[11px] font-semibold text-[#868296] normal-case mt-0.5">Bricolage 700–800 · 20–24px · LH 1.25</div>
+            </div>
+            <div class="md:col-span-9 font-display text-xl font-extrabold text-[#1E1B2E]">
+              Instant parcel tracking &amp; CR credit rewards
+            </div>
+          </div>
+
+          <div class="py-4 grid grid-cols-1 md:grid-cols-12 gap-3 items-baseline">
+            <div class="md:col-span-3 text-xs font-extrabold text-[#059669] uppercase tracking-wider">
+              Body Paragraph
+              <div class="text-[11px] font-semibold text-[#868296] normal-case mt-0.5">Plus Jakarta 500 · 15–16px · LH 1.65</div>
+            </div>
+            <div class="md:col-span-9 text-sm sm:text-base text-[#575366] font-medium leading-relaxed">
+              Campus Hub brings ParcelMS, NexoPOS, One, and student superapp tools into one friendly operating system designed for everyday university life.
+            </div>
+          </div>
+
+          <div class="pt-4 grid grid-cols-1 md:grid-cols-12 gap-3 items-baseline">
+            <div class="md:col-span-3 text-xs font-extrabold text-[#B45309] uppercase tracking-wider">
+              Doodle Annotation
+              <div class="text-[11px] font-semibold text-[#868296] normal-case mt-0.5">Caveat 700 · 16–22px · -3° tilt</div>
+            </div>
+            <div class="md:col-span-9 flex flex-wrap items-center gap-3">
+              <span class="font-doodle text-2xl font-bold text-[#6D28D9] -rotate-2 inline-block">campus OS</span>
+              <span class="font-doodle text-xl font-bold text-[#059669] bg-[#E7FBF0] px-3 py-0.5 rounded-full border border-[#1E1B2E]/20">made for campus life ✦</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════
+         SECTION 03 — LOGO PLACEMENT, CLEAR SPACE & SIZING
+    ════════════════════════════════════════════════════════════════════════ -->
+    <section id="placement" class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 py-12 reveal">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <span
+            class="sticker bg-[#E6F4FE] px-3.5 py-1 text-xs font-extrabold uppercase tracking-wider text-[#0284C7] mb-3">
+            03 · Placement &amp; Safe Zone
+          </span>
+          <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-[#1E1B2E] tracking-tight">
+            Logo <span class="marker-highlight marker-mint">placement</span>, clear space &amp; sizing
+          </h2>
+        </div>
+        <p class="text-sm sm:text-base text-[#575366] max-w-xl font-medium">
+          Give the Campus Hub mark room to breathe so it never competes with headlines, borders, or partner badges.
+        </p>
+      </div>
+
+      <!-- Clear Space Blueprints + Minimum Sizes -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 mb-8">
+        <!-- Clear Space Visual Diagram -->
+        <div class="lg:col-span-7 doodle-card p-6 sm:p-7">
+          <div class="flex items-center justify-between gap-2 mb-4">
+            <h3 class="font-display font-extrabold text-xl text-[#1E1B2E]">Clear Space ("Safe Zone") Rule</h3>
+            <span class="text-xs font-extrabold px-3 py-1 rounded-full bg-[#F3EEFF] text-[#6D28D9] border border-[#6D28D9]/30">
+              Min Margin = 1x (25% of Mark Height)
+            </span>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <!-- Symbol Safe Zone -->
+            <div class="rounded-2xl border-2 border-[#1E1B2E] bg-blueprint p-6 flex flex-col items-center justify-center relative min-h-[220px]">
+              <div class="relative p-6 border-2 border-dashed border-[#6D28D9] rounded-2xl bg-[#F3EEFF]/50">
+                <!-- 1x dimension pills -->
+                <span class="absolute -top-3 left-1/2 -translate-x-1/2 bg-[#6D28D9] text-white text-[10px] font-extrabold px-2 py-0.5 rounded-full">1x</span>
+                <span class="absolute -bottom-3 left-1/2 -translate-x-1/2 bg-[#6D28D9] text-white text-[10px] font-extrabold px-2 py-0.5 rounded-full">1x</span>
+                <span class="absolute top-1/2 -left-3 -translate-y-1/2 bg-[#6D28D9] text-white text-[10px] font-extrabold px-1.5 py-0.5 rounded-full">1x</span>
+                <span class="absolute top-1/2 -right-3 -translate-y-1/2 bg-[#6D28D9] text-white text-[10px] font-extrabold px-1.5 py-0.5 rounded-full">1x</span>
+                <div class="w-20 h-20 rounded-2xl bg-white border border-[#6D28D9]/40 flex items-center justify-center">
+                  <img src="assets/img/logo/icon-512.png" alt="Symbol Clear Space" class="w-16 h-16 object-contain" />
+                </div>
+              </div>
+              <span class="mt-4 text-xs font-bold text-[#575366]">Icon Mark Clear Space</span>
+            </div>
+
+            <!-- Lockup Safe Zone -->
+            <div class="rounded-2xl border-2 border-[#1E1B2E] bg-blueprint p-6 flex flex-col items-center justify-center relative min-h-[220px]">
+              <div class="relative px-5 py-6 border-2 border-dashed border-[#6D28D9] rounded-2xl bg-[#F3EEFF]/50">
+                <span class="absolute -top-3 left-1/2 -translate-x-1/2 bg-[#6D28D9] text-white text-[10px] font-extrabold px-2 py-0.5 rounded-full">1x</span>
+                <span class="absolute -bottom-3 left-1/2 -translate-x-1/2 bg-[#6D28D9] text-white text-[10px] font-extrabold px-2 py-0.5 rounded-full">1x</span>
+                <div class="bg-white border border-[#6D28D9]/40 rounded-xl px-3 py-2 flex items-center gap-2.5">
+                  <img src="assets/img/logo/icon-512.png" alt="Lockup Icon" class="w-9 h-9 object-contain" />
+                  <span class="font-display font-extrabold text-lg text-[#1E1B2E] whitespace-nowrap">Campus Hub</span>
+                </div>
+              </div>
+              <span class="mt-4 text-xs font-bold text-[#575366]">Horizontal Lockup Clear Space</span>
+            </div>
+          </div>
+
+          <p class="text-xs sm:text-sm text-[#575366] font-medium mt-4 leading-relaxed">
+            No typography, illustrations, edge crops, or partner marks may enter the dashed <strong class="text-[#1E1B2E]">1x</strong> zone. When pairing with a university or society logo, double the buffer (<strong class="text-[#1E1B2E]">2x</strong>) with a thin vertical divider.
+          </p>
+        </div>
+
+        <!-- Minimum Size & Maskable Safe Zone -->
+        <div class="lg:col-span-5 doodle-card doodle-card-sky p-6 sm:p-7 flex flex-col justify-between gap-5">
+          <div>
+            <h3 class="font-display font-extrabold text-xl text-[#1E1B2E] mb-3">Minimum Sizes</h3>
+            <div class="space-y-3">
+              <div class="p-3.5 rounded-2xl bg-white border-2 border-[#1E1B2E] flex items-center justify-between gap-3">
+                <div class="flex items-center gap-3">
+                  <img src="assets/img/logo/icon-512.png" alt="24px min icon" class="w-6 h-6 object-contain" />
+                  <div>
+                    <div class="text-sm font-extrabold text-[#1E1B2E]">Symbol Only</div>
+                    <div class="text-[11px] text-[#575366] font-semibold">Recommended 36px+ in navbars</div>
+                  </div>
+                </div>
+                <div class="text-right">
+                  <span class="block text-xs font-extrabold text-[#0284C7]">24 px digital</span>
+                  <span class="block text-[11px] font-bold text-[#575366]">10 mm print</span>
+                </div>
+              </div>
+
+              <div class="p-3.5 rounded-2xl bg-white border-2 border-[#1E1B2E] flex items-center justify-between gap-3">
+                <div class="flex items-center gap-2">
+                  <img src="assets/img/logo/icon-512.png" alt="Lockup min" class="w-6 h-6 object-contain" />
+                  <span class="font-display font-extrabold text-sm text-[#1E1B2E]">Campus Hub</span>
+                </div>
+                <div class="text-right">
+                  <span class="block text-xs font-extrabold text-[#0284C7]">120 px wide</span>
+                  <span class="block text-[11px] font-bold text-[#575366]">30 mm print</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Adaptive Maskable Safe Circle -->
+          <div class="p-4 rounded-2xl bg-white border-2 border-[#1E1B2E] flex items-center gap-4">
+            <div class="relative w-20 h-20 flex-shrink-0 rounded-2xl overflow-hidden border border-[#1E1B2E]/20">
+              <img src="assets/img/logo/icon-512-maskable.png" alt="Maskable Safe Circle" class="w-full h-full object-cover" />
+              <div class="absolute inset-2 rounded-full border-2 border-dashed border-[#0284C7] pointer-events-none"></div>
+            </div>
+            <div>
+              <div class="font-display font-extrabold text-sm text-[#1E1B2E]">Adaptive App Mask (80%)</div>
+              <p class="text-xs text-[#575366] font-medium mt-1 leading-relaxed">
+                For Android / PWA icons, always use <code class="font-bold text-[#1E1B2E]">icon-512-maskable.png</code> so squircle or circle OS masks never clip the 4 nodes.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Approved Placement Layouts -->
+      <div class="doodle-card p-6 sm:p-8">
+        <h3 class="font-display font-extrabold text-xl text-[#1E1B2E] mb-1">Recommended Placement Grids</h3>
+        <p class="text-xs sm:text-sm text-[#575366] font-medium mb-6">
+          Where to anchor the Campus Hub logo across websites, presentations, posters, and co-branded university materials.
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <!-- 1. Top-Left Primary -->
+          <div class="space-y-2.5">
+            <div class="aspect-[4/3] rounded-2xl bg-[#FFFDF7] border-2 border-[#1E1B2E] p-3.5 flex flex-col justify-between relative">
+              <div class="flex items-center justify-between">
+                <div class="inline-flex items-center gap-1.5 bg-[#F3EEFF] px-2 py-1 rounded-full border border-[#6D28D9]">
+                  <img src="assets/img/logo/icon-512.png" alt="" class="w-4 h-4" />
+                  <span class="font-display font-extrabold text-[10px] text-[#1E1B2E]">Campus Hub</span>
+                </div>
+                <div class="flex gap-1">
+                  <span class="w-6 h-1.5 rounded-full bg-[#1E1B2E]/15"></span>
+                  <span class="w-6 h-1.5 rounded-full bg-[#1E1B2E]/15"></span>
+                </div>
+              </div>
+              <div class="space-y-1.5 pb-1">
+                <div class="w-3/4 h-2.5 rounded-full bg-[#1E1B2E]/15"></div>
+                <div class="w-1/2 h-2 rounded-full bg-[#1E1B2E]/10"></div>
+              </div>
+            </div>
+            <div>
+              <div class="font-display font-extrabold text-sm text-[#1E1B2E]">1. Top-Left Anchor</div>
+              <p class="text-xs text-[#575366] font-medium">Primary position for web headers, slide decks, and official documents.</p>
+            </div>
+          </div>
+
+          <!-- 2. Centered Hero / Cover -->
+          <div class="space-y-2.5">
+            <div class="aspect-[4/3] rounded-2xl bg-[#F3EEFF] border-2 border-[#1E1B2E] p-3.5 flex flex-col items-center justify-center gap-1.5">
+              <div class="w-10 h-10 rounded-xl bg-white border-2 border-[#1E1B2E] flex items-center justify-center">
+                <img src="assets/img/logo/icon-512.png" alt="" class="w-7 h-7" />
+              </div>
+              <span class="font-display font-extrabold text-xs text-[#1E1B2E]">Campus Hub</span>
+              <div class="w-16 h-1.5 rounded-full bg-[#6D28D9]/25 mt-1"></div>
+            </div>
+            <div>
+              <div class="font-display font-extrabold text-sm text-[#1E1B2E]">2. Centered Focal Point</div>
+              <p class="text-xs text-[#575366] font-medium">Ideal for app splash screens, cover pages, backdrops, and merchandise.</p>
+            </div>
+          </div>
+
+          <!-- 3. Co-Branding Bottom Bar -->
+          <div class="space-y-2.5">
+            <div class="aspect-[4/3] rounded-2xl bg-[#FAF6EC] border-2 border-[#1E1B2E] p-3.5 flex flex-col justify-between">
+              <div class="space-y-1.5 pt-1">
+                <div class="w-2/3 h-2.5 rounded-full bg-[#1E1B2E]/15"></div>
+                <div class="w-5/6 h-2 rounded-full bg-[#1E1B2E]/10"></div>
+                <div class="w-1/2 h-2 rounded-full bg-[#1E1B2E]/10"></div>
+              </div>
+              <div class="flex items-center justify-end gap-2 pt-2 border-t border-dashed border-[#1E1B2E]/15">
+                <span class="text-[9px] font-extrabold text-[#575366] bg-white px-2 py-0.5 rounded-md border border-[#1E1B2E]/20">PARTNER</span>
+                <span class="h-4 w-px bg-[#1E1B2E]/30"></span>
+                <div class="inline-flex items-center gap-1 bg-white px-2 py-0.5 rounded-md border border-[#6D28D9]">
+                  <img src="assets/img/logo/icon-512.png" alt="" class="w-3.5 h-3.5" />
+                  <span class="font-display font-extrabold text-[9px] text-[#1E1B2E]">Campus Hub</span>
+                </div>
+              </div>
+            </div>
+            <div>
+              <div class="font-display font-extrabold text-sm text-[#1E1B2E]">3. Co-Branded Footer</div>
+              <p class="text-xs text-[#575366] font-medium">Match optical height with university or society logos using a clean divider.</p>
+            </div>
+          </div>
+
+          <!-- 4. Circular / Squircle Badge -->
+          <div class="space-y-2.5">
+            <div class="aspect-[4/3] rounded-2xl bg-[#1E1B2E] border-2 border-[#1E1B2E] p-3.5 flex flex-col items-center justify-center gap-2">
+              <div class="w-12 h-12 rounded-full bg-white p-1.5 shadow-[0_0_0_3px_rgba(221,214,254,0.35)] flex items-center justify-center">
+                <img src="assets/img/logo/icon-512.png" alt="" class="w-full h-full object-contain" />
+              </div>
+              <span class="text-[10px] font-bold text-[#DDD6FE]">White Badge on Dark UI</span>
+            </div>
+            <div>
+              <div class="font-display font-extrabold text-sm text-[#1E1B2E]">4. Framed Dark Placement</div>
+              <p class="text-xs text-[#575366] font-medium">On dark themes or photos, use the circular white badge or pure White SVG.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════
+         SECTION 04 — COLORS, CONTENT & CONTRAST
+    ════════════════════════════════════════════════════════════════════════ -->
+    <section id="colors" class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 py-12 reveal">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <span
+            class="sticker bg-[#E7FBF0] px-3.5 py-1 text-xs font-extrabold uppercase tracking-wider text-[#059669] mb-3">
+            04 · Colors, Content &amp; Contrast
+          </span>
+          <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-[#1E1B2E] tracking-tight">
+            Color palette &amp; <span class="marker-highlight">contrast</span> standards
+          </h2>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <button type="button" id="copy-css-vars-btn" class="btn-pastel px-4 py-2 text-xs">
+            <i class="fa-solid fa-code text-[#6D28D9]"></i> Copy CSS Tokens
+          </button>
+          <span class="text-xs font-bold text-[#868296]">Click any swatch to copy HEX</span>
+        </div>
+      </div>
+
+      <!-- Core Logo & Neutral Palette -->
+      <div class="mb-8">
+        <h3 class="font-display font-extrabold text-lg text-[#1E1B2E] mb-4 flex items-center gap-2">
+          <span class="w-2.5 h-2.5 rounded-full bg-[#5E17EB] border border-[#1E1B2E]"></span>
+          Core Brand &amp; Neutral Surfaces
+        </h3>
+        <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-3.5">
+          <!-- Swatch 1 -->
+          <button type="button" data-copy="#5E17EB"
+            class="swatch-copy group text-left doodle-card p-2.5 cursor-pointer">
+            <div class="h-20 rounded-xl bg-[#5E17EB] border border-[#1E1B2E]/20 mb-2.5 flex items-end justify-end p-2">
+              <span class="text-[10px] font-extrabold text-white/90 opacity-0 group-hover:opacity-100 transition-opacity"><i class="fa-regular fa-copy"></i></span>
+            </div>
+            <div class="font-display font-extrabold text-xs text-[#1E1B2E]">Electric Violet</div>
+            <div class="text-[11px] font-bold text-[#6D28D9] font-mono">#5E17EB</div>
+            <div class="text-[10px] text-[#868296] font-semibold mt-0.5">Primary Logo</div>
+          </button>
+
+          <!-- Swatch 2 -->
+          <button type="button" data-copy="#6D2DED"
+            class="swatch-copy group text-left doodle-card p-2.5 cursor-pointer">
+            <div class="h-20 rounded-xl bg-[#6D2DED] border border-[#1E1B2E]/20 mb-2.5 flex items-end justify-end p-2">
+              <span class="text-[10px] font-extrabold text-white/90 opacity-0 group-hover:opacity-100 transition-opacity"><i class="fa-regular fa-copy"></i></span>
+            </div>
+            <div class="font-display font-extrabold text-xs text-[#1E1B2E]">Orbital Violet</div>
+            <div class="text-[11px] font-bold text-[#6D28D9] font-mono">#6D2DED</div>
+            <div class="text-[10px] text-[#868296] font-semibold mt-0.5">Logo Mid Node</div>
+          </button>
+
+          <!-- Swatch 3 -->
+          <button type="button" data-copy="#8A57F0"
+            class="swatch-copy group text-left doodle-card p-2.5 cursor-pointer">
+            <div class="h-20 rounded-xl bg-[#8A57F0] border border-[#1E1B2E]/20 mb-2.5 flex items-end justify-end p-2">
+              <span class="text-[10px] font-extrabold text-white/90 opacity-0 group-hover:opacity-100 transition-opacity"><i class="fa-regular fa-copy"></i></span>
+            </div>
+            <div class="font-display font-extrabold text-xs text-[#1E1B2E]">Lavender Node</div>
+            <div class="text-[11px] font-bold text-[#6D28D9] font-mono">#8A57F0</div>
+            <div class="text-[10px] text-[#868296] font-semibold mt-0.5">Logo Secondary</div>
+          </button>
+
+          <!-- Swatch 4 -->
+          <button type="button" data-copy="#1E1B2E"
+            class="swatch-copy group text-left doodle-card p-2.5 cursor-pointer">
+            <div class="h-20 rounded-xl bg-[#1E1B2E] border border-[#1E1B2E] mb-2.5 flex items-end justify-end p-2">
+              <span class="text-[10px] font-extrabold text-white/90 opacity-0 group-hover:opacity-100 transition-opacity"><i class="fa-regular fa-copy"></i></span>
+            </div>
+            <div class="font-display font-extrabold text-xs text-[#1E1B2E]">Deep Ink</div>
+            <div class="text-[11px] font-bold text-[#575366] font-mono">#1E1B2E</div>
+            <div class="text-[10px] text-[#868296] font-semibold mt-0.5">Headings &amp; Strokes</div>
+          </button>
+
+          <!-- Swatch 5 -->
+          <button type="button" data-copy="#575366"
+            class="swatch-copy group text-left doodle-card p-2.5 cursor-pointer">
+            <div class="h-20 rounded-xl bg-[#575366] border border-[#1E1B2E]/20 mb-2.5 flex items-end justify-end p-2">
+              <span class="text-[10px] font-extrabold text-white/90 opacity-0 group-hover:opacity-100 transition-opacity"><i class="fa-regular fa-copy"></i></span>
+            </div>
+            <div class="font-display font-extrabold text-xs text-[#1E1B2E]">Soft Ink</div>
+            <div class="text-[11px] font-bold text-[#575366] font-mono">#575366</div>
+            <div class="text-[10px] text-[#868296] font-semibold mt-0.5">Body Copy</div>
+          </button>
+
+          <!-- Swatch 6 -->
+          <button type="button" data-copy="#FFFDF7"
+            class="swatch-copy group text-left doodle-card p-2.5 cursor-pointer">
+            <div class="h-20 rounded-xl bg-[#FFFDF7] border-2 border-[#1E1B2E]/25 mb-2.5 flex items-end justify-end p-2">
+              <span class="text-[10px] font-extrabold text-[#1E1B2E] opacity-0 group-hover:opacity-100 transition-opacity"><i class="fa-regular fa-copy"></i></span>
+            </div>
+            <div class="font-display font-extrabold text-xs text-[#1E1B2E]">Warm Paper</div>
+            <div class="text-[11px] font-bold text-[#575366] font-mono">#FFFDF7</div>
+            <div class="text-[10px] text-[#868296] font-semibold mt-0.5">Primary Canvas</div>
+          </button>
+
+          <!-- Swatch 7 -->
+          <button type="button" data-copy="#FAF6EC"
+            class="swatch-copy group text-left doodle-card p-2.5 cursor-pointer">
+            <div class="h-20 rounded-xl bg-[#FAF6EC] border-2 border-[#1E1B2E]/25 mb-2.5 flex items-end justify-end p-2">
+              <span class="text-[10px] font-extrabold text-[#1E1B2E] opacity-0 group-hover:opacity-100 transition-opacity"><i class="fa-regular fa-copy"></i></span>
+            </div>
+            <div class="font-display font-extrabold text-xs text-[#1E1B2E]">Warm Cream</div>
+            <div class="text-[11px] font-bold text-[#575366] font-mono">#FAF6EC</div>
+            <div class="text-[10px] text-[#868296] font-semibold mt-0.5">Footer &amp; Chips</div>
+          </button>
+        </div>
+      </div>
+
+      <!-- Ecosystem Pastel Accent Trios -->
+      <div class="mb-8">
+        <h3 class="font-display font-extrabold text-lg text-[#1E1B2E] mb-4 flex items-center gap-2">
+          <span class="w-2.5 h-2.5 rounded-full bg-[#A7F3D0] border border-[#1E1B2E]"></span>
+          Ecosystem Pastel &amp; Accent Trios
+        </h3>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <!-- Lavender -->
+          <div class="doodle-card p-4">
+            <div class="flex items-center justify-between mb-3">
+              <span class="font-display font-extrabold text-sm text-[#1E1B2E]">Lavender · Campus Hub</span>
+              <span class="text-[10px] font-bold text-[#6D28D9] bg-[#F3EEFF] px-2 py-0.5 rounded-full">Core App</span>
+            </div>
+            <div class="grid grid-cols-3 gap-2">
+              <button type="button" data-copy="#F3EEFF" class="swatch-copy text-left cursor-pointer group">
+                <div class="h-12 rounded-xl bg-[#F3EEFF] border border-[#1E1B2E]/20 group-hover:scale-105 transition-transform"></div>
+                <div class="text-[10px] font-mono font-bold text-[#1E1B2E] mt-1">#F3EEFF</div>
+                <div class="text-[9px] text-[#868296] font-semibold">Soft BG</div>
+              </button>
+              <button type="button" data-copy="#DDD6FE" class="swatch-copy text-left cursor-pointer group">
+                <div class="h-12 rounded-xl bg-[#DDD6FE] border border-[#1E1B2E]/20 group-hover:scale-105 transition-transform"></div>
+                <div class="text-[10px] font-mono font-bold text-[#1E1B2E] mt-1">#DDD6FE</div>
+                <div class="text-[9px] text-[#868296] font-semibold">Mid Shadow</div>
+              </button>
+              <button type="button" data-copy="#6D28D9" class="swatch-copy text-left cursor-pointer group">
+                <div class="h-12 rounded-xl bg-[#6D28D9] border border-[#1E1B2E]/20 group-hover:scale-105 transition-transform"></div>
+                <div class="text-[10px] font-mono font-bold text-[#1E1B2E] mt-1">#6D28D9</div>
+                <div class="text-[9px] text-[#868296] font-semibold">Deep Accent</div>
+              </button>
+            </div>
+          </div>
+
+          <!-- Mint -->
+          <div class="doodle-card p-4">
+            <div class="flex items-center justify-between mb-3">
+              <span class="font-display font-extrabold text-sm text-[#1E1B2E]">Mint · NexoPOS</span>
+              <span class="text-[10px] font-bold text-[#059669] bg-[#E7FBF0] px-2 py-0.5 rounded-full">Retailers</span>
+            </div>
+            <div class="grid grid-cols-3 gap-2">
+              <button type="button" data-copy="#E7FBF0" class="swatch-copy text-left cursor-pointer group">
+                <div class="h-12 rounded-xl bg-[#E7FBF0] border border-[#1E1B2E]/20 group-hover:scale-105 transition-transform"></div>
+                <div class="text-[10px] font-mono font-bold text-[#1E1B2E] mt-1">#E7FBF0</div>
+                <div class="text-[9px] text-[#868296] font-semibold">Soft BG</div>
+              </button>
+              <button type="button" data-copy="#A7F3D0" class="swatch-copy text-left cursor-pointer group">
+                <div class="h-12 rounded-xl bg-[#A7F3D0] border border-[#1E1B2E]/20 group-hover:scale-105 transition-transform"></div>
+                <div class="text-[10px] font-mono font-bold text-[#1E1B2E] mt-1">#A7F3D0</div>
+                <div class="text-[9px] text-[#868296] font-semibold">Mid Shadow</div>
+              </button>
+              <button type="button" data-copy="#059669" class="swatch-copy text-left cursor-pointer group">
+                <div class="h-12 rounded-xl bg-[#059669] border border-[#1E1B2E]/20 group-hover:scale-105 transition-transform"></div>
+                <div class="text-[10px] font-mono font-bold text-[#1E1B2E] mt-1">#059669</div>
+                <div class="text-[9px] text-[#868296] font-semibold">Deep Accent</div>
+              </button>
+            </div>
+          </div>
+
+          <!-- Peach -->
+          <div class="doodle-card p-4">
+            <div class="flex items-center justify-between mb-3">
+              <span class="font-display font-extrabold text-sm text-[#1E1B2E]">Peach · ParcelMS</span>
+              <span class="text-[10px] font-bold text-[#EA580C] bg-[#FFF1E2] px-2 py-0.5 rounded-full">Logistics</span>
+            </div>
+            <div class="grid grid-cols-3 gap-2">
+              <button type="button" data-copy="#FFF1E2" class="swatch-copy text-left cursor-pointer group">
+                <div class="h-12 rounded-xl bg-[#FFF1E2] border border-[#1E1B2E]/20 group-hover:scale-105 transition-transform"></div>
+                <div class="text-[10px] font-mono font-bold text-[#1E1B2E] mt-1">#FFF1E2</div>
+                <div class="text-[9px] text-[#868296] font-semibold">Soft BG</div>
+              </button>
+              <button type="button" data-copy="#FED7AA" class="swatch-copy text-left cursor-pointer group">
+                <div class="h-12 rounded-xl bg-[#FED7AA] border border-[#1E1B2E]/20 group-hover:scale-105 transition-transform"></div>
+                <div class="text-[10px] font-mono font-bold text-[#1E1B2E] mt-1">#FED7AA</div>
+                <div class="text-[9px] text-[#868296] font-semibold">Mid Shadow</div>
+              </button>
+              <button type="button" data-copy="#EA580C" class="swatch-copy text-left cursor-pointer group">
+                <div class="h-12 rounded-xl bg-[#EA580C] border border-[#1E1B2E]/20 group-hover:scale-105 transition-transform"></div>
+                <div class="text-[10px] font-mono font-bold text-[#1E1B2E] mt-1">#EA580C</div>
+                <div class="text-[9px] text-[#868296] font-semibold">Deep Accent</div>
+              </button>
+            </div>
+          </div>
+
+          <!-- Butter -->
+          <div class="doodle-card p-4">
+            <div class="flex items-center justify-between mb-3">
+              <span class="font-display font-extrabold text-sm text-[#1E1B2E]">Butter · Highlights &amp; CR</span>
+              <span class="text-[10px] font-bold text-[#B45309] bg-[#FEF9C3] px-2 py-0.5 rounded-full">Rewards</span>
+            </div>
+            <div class="grid grid-cols-3 gap-2">
+              <button type="button" data-copy="#FEF9C3" class="swatch-copy text-left cursor-pointer group">
+                <div class="h-12 rounded-xl bg-[#FEF9C3] border border-[#1E1B2E]/20 group-hover:scale-105 transition-transform"></div>
+                <div class="text-[10px] font-mono font-bold text-[#1E1B2E] mt-1">#FEF9C3</div>
+                <div class="text-[9px] text-[#868296] font-semibold">Soft BG</div>
+              </button>
+              <button type="button" data-copy="#FDE047" class="swatch-copy text-left cursor-pointer group">
+                <div class="h-12 rounded-xl bg-[#FDE047] border border-[#1E1B2E]/20 group-hover:scale-105 transition-transform"></div>
+                <div class="text-[10px] font-mono font-bold text-[#1E1B2E] mt-1">#FDE047</div>
+                <div class="text-[9px] text-[#868296] font-semibold">Marker Tint</div>
+              </button>
+              <button type="button" data-copy="#B45309" class="swatch-copy text-left cursor-pointer group">
+                <div class="h-12 rounded-xl bg-[#B45309] border border-[#1E1B2E]/20 group-hover:scale-105 transition-transform"></div>
+                <div class="text-[10px] font-mono font-bold text-[#1E1B2E] mt-1">#B45309</div>
+                <div class="text-[9px] text-[#868296] font-semibold">Deep Accent</div>
+              </button>
+            </div>
+          </div>
+
+          <!-- Sky -->
+          <div class="doodle-card p-4">
+            <div class="flex items-center justify-between mb-3">
+              <span class="font-display font-extrabold text-sm text-[#1E1B2E]">Sky · Tracking &amp; Unis</span>
+              <span class="text-[10px] font-bold text-[#0284C7] bg-[#E6F4FE] px-2 py-0.5 rounded-full">Campus</span>
+            </div>
+            <div class="grid grid-cols-3 gap-2">
+              <button type="button" data-copy="#E6F4FE" class="swatch-copy text-left cursor-pointer group">
+                <div class="h-12 rounded-xl bg-[#E6F4FE] border border-[#1E1B2E]/20 group-hover:scale-105 transition-transform"></div>
+                <div class="text-[10px] font-mono font-bold text-[#1E1B2E] mt-1">#E6F4FE</div>
+                <div class="text-[9px] text-[#868296] font-semibold">Soft BG</div>
+              </button>
+              <button type="button" data-copy="#BAE6FD" class="swatch-copy text-left cursor-pointer group">
+                <div class="h-12 rounded-xl bg-[#BAE6FD] border border-[#1E1B2E]/20 group-hover:scale-105 transition-transform"></div>
+                <div class="text-[10px] font-mono font-bold text-[#1E1B2E] mt-1">#BAE6FD</div>
+                <div class="text-[9px] text-[#868296] font-semibold">Mid Shadow</div>
+              </button>
+              <button type="button" data-copy="#0284C7" class="swatch-copy text-left cursor-pointer group">
+                <div class="h-12 rounded-xl bg-[#0284C7] border border-[#1E1B2E]/20 group-hover:scale-105 transition-transform"></div>
+                <div class="text-[10px] font-mono font-bold text-[#1E1B2E] mt-1">#0284C7</div>
+                <div class="text-[9px] text-[#868296] font-semibold">Deep Accent</div>
+              </button>
+            </div>
+          </div>
+
+          <!-- Blush -->
+          <div class="doodle-card p-4">
+            <div class="flex items-center justify-between mb-3">
+              <span class="font-display font-extrabold text-sm text-[#1E1B2E]">Blush · One Societies</span>
+              <span class="text-[10px] font-bold text-[#DB2777] bg-[#FCEBF4] px-2 py-0.5 rounded-full">Community</span>
+            </div>
+            <div class="grid grid-cols-3 gap-2">
+              <button type="button" data-copy="#FCEBF4" class="swatch-copy text-left cursor-pointer group">
+                <div class="h-12 rounded-xl bg-[#FCEBF4] border border-[#1E1B2E]/20 group-hover:scale-105 transition-transform"></div>
+                <div class="text-[10px] font-mono font-bold text-[#1E1B2E] mt-1">#FCEBF4</div>
+                <div class="text-[9px] text-[#868296] font-semibold">Soft BG</div>
+              </button>
+              <button type="button" data-copy="#FBCFE8" class="swatch-copy text-left cursor-pointer group">
+                <div class="h-12 rounded-xl bg-[#FBCFE8] border border-[#1E1B2E]/20 group-hover:scale-105 transition-transform"></div>
+                <div class="text-[10px] font-mono font-bold text-[#1E1B2E] mt-1">#FBCFE8</div>
+                <div class="text-[9px] text-[#868296] font-semibold">Mid Shadow</div>
+              </button>
+              <button type="button" data-copy="#DB2777" class="swatch-copy text-left cursor-pointer group">
+                <div class="h-12 rounded-xl bg-[#DB2777] border border-[#1E1B2E]/20 group-hover:scale-105 transition-transform"></div>
+                <div class="text-[10px] font-mono font-bold text-[#1E1B2E] mt-1">#DB2777</div>
+                <div class="text-[9px] text-[#868296] font-semibold">Deep Accent</div>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Content Balance + Interactive WCAG Contrast Checker -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- Interactive Contrast & Content Checker -->
+        <div class="lg:col-span-7 doodle-card doodle-card-mint p-6 sm:p-7">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+            <div>
+              <h3 class="font-display font-extrabold text-xl text-[#1E1B2E]">Interactive Content &amp; Contrast Checker</h3>
+              <p class="text-xs text-[#575366] font-medium">Test official surface + text pairings against WCAG 2.1 standards.</p>
+            </div>
+            <span id="contrast-ratio-badge"
+              class="font-display font-extrabold text-lg px-3.5 py-1 rounded-full bg-white border-2 border-[#1E1B2E] text-[#1E1B2E]">
+              16.50 : 1
+            </span>
+          </div>
+
+          <!-- Live Content Sample Preview -->
+          <div id="contrast-preview-box"
+            class="rounded-2xl border-2 border-[#1E1B2E] p-5 sm:p-6 transition-colors duration-200 mb-5"
+            style="background-color: #FFFDF7; color: #1E1B2E;">
+            <div class="flex items-center justify-between gap-3 mb-2">
+              <span class="text-xs font-extrabold uppercase tracking-wider opacity-85">Live Readability Preview</span>
+              <span id="contrast-hex-pair" class="text-[11px] font-mono font-bold opacity-80">#1E1B2E on #FFFDF7</span>
+            </div>
+            <div class="font-display font-extrabold text-2xl sm:text-3xl tracking-tight leading-tight">
+              Campus Hub connects your entire campus.
+            </div>
+            <p class="text-sm font-medium mt-2 leading-relaxed opacity-90">
+              Body copy should always stay sharp and effortless to read on warm paper, white cards, and pastel surfaces.
+            </p>
+          </div>
+
+          <!-- WCAG Status Pills -->
+          <div class="grid grid-cols-3 gap-2.5 mb-5">
+            <div class="p-3 rounded-xl bg-white border border-[#1E1B2E]/20 text-center">
+              <div class="text-[10px] font-extrabold uppercase text-[#575366]">Normal Text (4.5+)</div>
+              <div id="wcag-normal-badge" class="mt-1 inline-block text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-[#E7FBF0] text-[#059669]">AAA PASS</div>
+            </div>
+            <div class="p-3 rounded-xl bg-white border border-[#1E1B2E]/20 text-center">
+              <div class="text-[10px] font-extrabold uppercase text-[#575366]">Large / Bold (3.0+)</div>
+              <div id="wcag-large-badge" class="mt-1 inline-block text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-[#E7FBF0] text-[#059669]">AAA PASS</div>
+            </div>
+            <div class="p-3 rounded-xl bg-white border border-[#1E1B2E]/20 text-center">
+              <div class="text-[10px] font-extrabold uppercase text-[#575366]">Guidance</div>
+              <div id="wcag-advice" class="mt-1 text-xs font-extrabold text-[#1E1B2E]">Ideal for body</div>
+            </div>
+          </div>
+
+          <!-- Swatch Selectors -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="bg-white/90 rounded-2xl p-3.5 border border-[#1E1B2E]/15">
+              <div class="text-xs font-extrabold text-[#1E1B2E] mb-2.5">Background Surface</div>
+              <div class="flex flex-wrap gap-2" id="bg-picker-list">
+                <button type="button" data-bg="#FFFDF7" class="contrast-swatch-btn is-picked w-7 h-7 rounded-full border-2 border-[#1E1B2E] bg-[#FFFDF7] cursor-pointer" title="Warm Paper #FFFDF7"></button>
+                <button type="button" data-bg="#FFFFFF" class="contrast-swatch-btn w-7 h-7 rounded-full border-2 border-[#1E1B2E] bg-[#FFFFFF] cursor-pointer" title="White #FFFFFF"></button>
+                <button type="button" data-bg="#F3EEFF" class="contrast-swatch-btn w-7 h-7 rounded-full border-2 border-[#1E1B2E] bg-[#F3EEFF] cursor-pointer" title="Lavender Soft #F3EEFF"></button>
+                <button type="button" data-bg="#E7FBF0" class="contrast-swatch-btn w-7 h-7 rounded-full border-2 border-[#1E1B2E] bg-[#E7FBF0] cursor-pointer" title="Mint Soft #E7FBF0"></button>
+                <button type="button" data-bg="#FFF1E2" class="contrast-swatch-btn w-7 h-7 rounded-full border-2 border-[#1E1B2E] bg-[#FFF1E2] cursor-pointer" title="Peach Soft #FFF1E2"></button>
+                <button type="button" data-bg="#FEF9C3" class="contrast-swatch-btn w-7 h-7 rounded-full border-2 border-[#1E1B2E] bg-[#FEF9C3] cursor-pointer" title="Butter Soft #FEF9C3"></button>
+                <button type="button" data-bg="#1E1B2E" class="contrast-swatch-btn w-7 h-7 rounded-full border-2 border-[#1E1B2E] bg-[#1E1B2E] cursor-pointer" title="Deep Ink #1E1B2E"></button>
+                <button type="button" data-bg="#5E17EB" class="contrast-swatch-btn w-7 h-7 rounded-full border-2 border-[#1E1B2E] bg-[#5E17EB] cursor-pointer" title="Electric Violet #5E17EB"></button>
+              </div>
+            </div>
+
+            <div class="bg-white/90 rounded-2xl p-3.5 border border-[#1E1B2E]/15">
+              <div class="text-xs font-extrabold text-[#1E1B2E] mb-2.5">Foreground Text / Icon</div>
+              <div class="flex flex-wrap gap-2" id="fg-picker-list">
+                <button type="button" data-fg="#1E1B2E" class="contrast-swatch-btn is-picked w-7 h-7 rounded-full border-2 border-[#1E1B2E] bg-[#1E1B2E] cursor-pointer" title="Deep Ink #1E1B2E"></button>
+                <button type="button" data-fg="#575366" class="contrast-swatch-btn w-7 h-7 rounded-full border-2 border-[#1E1B2E] bg-[#575366] cursor-pointer" title="Soft Ink #575366"></button>
+                <button type="button" data-fg="#FFFFFF" class="contrast-swatch-btn w-7 h-7 rounded-full border-2 border-[#1E1B2E] bg-[#FFFFFF] cursor-pointer" title="White #FFFFFF"></button>
+                <button type="button" data-fg="#5E17EB" class="contrast-swatch-btn w-7 h-7 rounded-full border-2 border-[#1E1B2E] bg-[#5E17EB] cursor-pointer" title="Electric Violet #5E17EB"></button>
+                <button type="button" data-fg="#6D28D9" class="contrast-swatch-btn w-7 h-7 rounded-full border-2 border-[#1E1B2E] bg-[#6D28D9] cursor-pointer" title="Lavender Deep #6D28D9"></button>
+                <button type="button" data-fg="#059669" class="contrast-swatch-btn w-7 h-7 rounded-full border-2 border-[#1E1B2E] bg-[#059669] cursor-pointer" title="Mint Deep #059669"></button>
+                <button type="button" data-fg="#EA580C" class="contrast-swatch-btn w-7 h-7 rounded-full border-2 border-[#1E1B2E] bg-[#EA580C] cursor-pointer" title="Peach Deep #EA580C"></button>
+                <button type="button" data-fg="#DDD6FE" class="contrast-swatch-btn w-7 h-7 rounded-full border-2 border-[#1E1B2E] bg-[#DDD6FE] cursor-pointer" title="Lavender Mid #DDD6FE (Pastel)"></button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Color Proportion & Approved Pairings -->
+        <div class="lg:col-span-5 doodle-card p-6 sm:p-7 flex flex-col justify-between gap-6">
+          <div>
+            <h3 class="font-display font-extrabold text-xl text-[#1E1B2E] mb-2">70 · 20 · 10 Surface Balance</h3>
+            <p class="text-xs text-[#575366] font-medium mb-4">
+              Keep layouts airy like a clean notebook. Pastels tint cards and marker highlights — never body text.
+            </p>
+            <div class="h-8 w-full rounded-full overflow-hidden border-2 border-[#1E1B2E] flex font-extrabold text-[11px]">
+              <div class="w-[70%] bg-[#FFFDF7] text-[#1E1B2E] flex items-center justify-center border-r border-[#1E1B2E]/20">70% Paper / White</div>
+              <div class="w-[20%] bg-[#F3EEFF] text-[#6D28D9] flex items-center justify-center border-r border-[#1E1B2E]/20">20%</div>
+              <div class="w-[10%] bg-[#5E17EB] text-white flex items-center justify-center">10%</div>
+            </div>
+            <div class="flex justify-between text-[10px] font-bold text-[#575366] mt-2">
+              <span>Canvas &amp; Cards</span>
+              <span>Pastel Washes &amp; Ink</span>
+              <span>Brand Accents</span>
+            </div>
+          </div>
+
+          <!-- Verified Contrast Matrix -->
+          <div>
+            <h4 class="font-display font-extrabold text-base text-[#1E1B2E] mb-3">Verified Contrast Benchmarks</h4>
+            <div class="space-y-2 text-xs">
+              <div class="flex items-center justify-between p-2.5 rounded-xl bg-[#FFFDF7] border border-[#1E1B2E]/15">
+                <span class="font-bold text-[#1E1B2E]">#1E1B2E on #FFFDF7</span>
+                <span class="font-extrabold text-[#059669] bg-[#E7FBF0] px-2 py-0.5 rounded-full">16.50:1 · AAA</span>
+              </div>
+              <div class="flex items-center justify-between p-2.5 rounded-xl bg-[#FFFDF7] border border-[#1E1B2E]/15">
+                <span class="font-bold text-[#575366]">#575366 on #FFFDF7</span>
+                <span class="font-extrabold text-[#059669] bg-[#E7FBF0] px-2 py-0.5 rounded-full">7.28:1 · AAA</span>
+              </div>
+              <div class="flex items-center justify-between p-2.5 rounded-xl bg-[#5E17EB] text-white border border-[#1E1B2E]/20">
+                <span class="font-bold">#FFFFFF on #5E17EB</span>
+                <span class="font-extrabold text-[#1E1B2E] bg-[#FEF9C3] px-2 py-0.5 rounded-full">7.51:1 · AAA</span>
+              </div>
+              <div class="flex items-center justify-between p-2.5 rounded-xl bg-[#F3EEFF] border border-[#1E1B2E]/15">
+                <span class="font-bold text-[#6D28D9]">#6D28D9 on #F3EEFF</span>
+                <span class="font-extrabold text-[#059669] bg-white px-2 py-0.5 rounded-full">6.25:1 · AA</span>
+              </div>
+              <div class="flex items-center justify-between p-2.5 rounded-xl bg-[#E7FBF0] border border-[#1E1B2E]/15">
+                <span class="font-bold text-[#059669]">#059669 on #E7FBF0</span>
+                <span class="font-extrabold text-[#B45309] bg-[#FEF9C3] px-2 py-0.5 rounded-full">3.49:1 · Icons/Large</span>
+              </div>
+            </div>
+            <p class="text-[11px] text-[#575366] font-medium mt-3 leading-relaxed">
+              <strong class="text-[#1E1B2E]">Rule of thumb:</strong> On Mint, Peach, Sky, or Blush pastel cards, always set paragraph text in <strong class="text-[#1E1B2E]">#1E1B2E</strong> or <strong class="text-[#1E1B2E]">#575366</strong> and reserve accent hues for icons and bold badges.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════
+         SECTION 05 — DO'S AND DON'TS EXAMPLES
+    ════════════════════════════════════════════════════════════════════════ -->
+    <section id="dos-donts" class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 py-12 reveal">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <span
+            class="sticker bg-[#FCEBF4] px-3.5 py-1 text-xs font-extrabold uppercase tracking-wider text-[#DB2777] mb-3">
+            05 · Visual Do's &amp; Don'ts
+          </span>
+          <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-[#1E1B2E] tracking-tight">
+            Logo &amp; brand <span class="marker-highlight marker-blush">Do's and Don'ts</span>
+          </h2>
+        </div>
+        <p class="text-sm sm:text-base text-[#575366] max-w-xl font-medium">
+          Protect the visual integrity of Campus Hub by following these visual rules across digital, print, and social
+          campaigns.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <!-- Pair 1: Aspect Ratio -->
+        <div class="doodle-card p-5 flex flex-col justify-between gap-4">
+          <div class="grid grid-cols-2 gap-3">
+            <div class="rounded-2xl bg-[#E7FBF0]/60 border-2 border-[#059669] p-3 flex flex-col items-center justify-center min-h-[126px] relative">
+              <span class="absolute top-2 left-2 text-[10px] font-extrabold bg-[#059669] text-white px-2 py-0.5 rounded-full"><i class="fa-solid fa-check mr-0.5"></i> DO</span>
+              <img src="assets/img/logo/icon-512.png" alt="Correct 1:1 ratio" class="w-16 h-16 object-contain mt-3" />
+            </div>
+            <div class="rounded-2xl bg-[#FCEBF4]/70 border-2 border-[#DB2777] p-3 flex flex-col items-center justify-center min-h-[126px] relative overflow-hidden">
+              <span class="absolute top-2 left-2 text-[10px] font-extrabold bg-[#DB2777] text-white px-2 py-0.5 rounded-full"><i class="fa-solid fa-xmark mr-0.5"></i> DON'T</span>
+              <img src="assets/img/logo/icon-512.png" alt="Stretched logo example" class="w-16 h-16 object-fill mt-3 scale-x-[1.45] scale-y-[0.62]" />
+            </div>
+          </div>
+          <div>
+            <h3 class="font-display font-extrabold text-base text-[#1E1B2E]">Keep 1:1 Proportions</h3>
+            <p class="text-xs text-[#575366] font-medium mt-1">Always scale uniformly. Never stretch, squish, or distort the four circular nodes into ovals.</p>
+          </div>
+        </div>
+
+        <!-- Pair 2: Official Colors -->
+        <div class="doodle-card p-5 flex flex-col justify-between gap-4">
+          <div class="grid grid-cols-2 gap-3">
+            <div class="rounded-2xl bg-[#E7FBF0]/60 border-2 border-[#059669] p-3 flex flex-col items-center justify-center min-h-[126px] relative">
+              <span class="absolute top-2 left-2 text-[10px] font-extrabold bg-[#059669] text-white px-2 py-0.5 rounded-full"><i class="fa-solid fa-check mr-0.5"></i> DO</span>
+              <img src="assets/img/logo/icon-512.png" alt="Official violet colors" class="w-16 h-16 object-contain mt-3" />
+            </div>
+            <div class="rounded-2xl bg-[#FCEBF4]/70 border-2 border-[#DB2777] p-3 flex flex-col items-center justify-center min-h-[126px] relative">
+              <span class="absolute top-2 left-2 text-[10px] font-extrabold bg-[#DB2777] text-white px-2 py-0.5 rounded-full"><i class="fa-solid fa-xmark mr-0.5"></i> DON'T</span>
+              <svg viewBox="0 0 512 512" class="w-16 h-16 mt-3" aria-label="Incorrect recolored logo">
+                <circle cx="188.5" cy="323" r="96.5" fill="#EF4444" />
+                <circle cx="219.5" cy="171.5" r="45" fill="#FACC15" />
+                <circle cx="347" cy="162" r="71.5" fill="#22C55E" />
+                <circle cx="337.5" cy="287.5" r="45" fill="#06B6D4" />
+              </svg>
+            </div>
+          </div>
+          <div>
+            <h3 class="font-display font-extrabold text-base text-[#1E1B2E]">Use Approved Brand Colors</h3>
+            <p class="text-xs text-[#575366] font-medium mt-1">Only use the official violet palette or monochrome Ink/White. Never recolor nodes with random hues.</p>
+          </div>
+        </div>
+
+        <!-- Pair 3: Orientation -->
+        <div class="doodle-card p-5 flex flex-col justify-between gap-4">
+          <div class="grid grid-cols-2 gap-3">
+            <div class="rounded-2xl bg-[#E7FBF0]/60 border-2 border-[#059669] p-3 flex flex-col items-center justify-center min-h-[126px] relative">
+              <span class="absolute top-2 left-2 text-[10px] font-extrabold bg-[#059669] text-white px-2 py-0.5 rounded-full"><i class="fa-solid fa-check mr-0.5"></i> DO</span>
+              <img src="assets/img/logo/icon-512.png" alt="Upright orientation" class="w-16 h-16 object-contain mt-3" />
+            </div>
+            <div class="rounded-2xl bg-[#FCEBF4]/70 border-2 border-[#DB2777] p-3 flex flex-col items-center justify-center min-h-[126px] relative">
+              <span class="absolute top-2 left-2 text-[10px] font-extrabold bg-[#DB2777] text-white px-2 py-0.5 rounded-full"><i class="fa-solid fa-xmark mr-0.5"></i> DON'T</span>
+              <img src="assets/img/logo/icon-512.png" alt="Rotated upside down logo" class="w-16 h-16 object-contain mt-3 rotate-[135deg]" />
+            </div>
+          </div>
+          <div>
+            <h3 class="font-display font-extrabold text-base text-[#1E1B2E]">Keep Orientation Upright</h3>
+            <p class="text-xs text-[#575366] font-medium mt-1">The largest violet circle always anchors the bottom-left. Never rotate, mirror, or flip the mark.</p>
+          </div>
+        </div>
+
+        <!-- Pair 4: Background Contrast -->
+        <div class="doodle-card p-5 flex flex-col justify-between gap-4">
+          <div class="grid grid-cols-2 gap-3">
+            <div class="rounded-2xl bg-[#1E1B2E] border-2 border-[#059669] p-3 flex flex-col items-center justify-center min-h-[126px] relative">
+              <span class="absolute top-2 left-2 text-[10px] font-extrabold bg-[#059669] text-white px-2 py-0.5 rounded-full"><i class="fa-solid fa-check mr-0.5"></i> DO</span>
+              <img src="assets/img/logo/icon-512.png" alt="High contrast white badge on dark" class="w-14 h-14 object-contain mt-3" />
+            </div>
+            <div class="rounded-2xl bg-busy-pattern border-2 border-[#DB2777] p-3 flex flex-col items-center justify-center min-h-[126px] relative">
+              <span class="absolute top-2 left-2 text-[10px] font-extrabold bg-[#DB2777] text-white px-2 py-0.5 rounded-full"><i class="fa-solid fa-xmark mr-0.5"></i> DON'T</span>
+              <svg viewBox="0 0 512 512" class="w-14 h-14 mt-3" aria-label="Low contrast mark on busy background">
+                <circle cx="188.5" cy="323" r="96.5" fill="#5E17EB" />
+                <circle cx="219.5" cy="171.5" r="45" fill="#6D2DED" />
+                <circle cx="347" cy="162" r="71.5" fill="#8A57F0" />
+                <circle cx="337.5" cy="287.5" r="45" fill="#8A57F0" />
+              </svg>
+            </div>
+          </div>
+          <div>
+            <h3 class="font-display font-extrabold text-base text-[#1E1B2E]">Ensure Strong Contrast</h3>
+            <p class="text-xs text-[#575366] font-medium mt-1">Never place the bare violet mark on busy patterns or clashing purple backgrounds — use the white badge or White SVG.</p>
+          </div>
+        </div>
+
+        <!-- Pair 5: Filters & Glows -->
+        <div class="doodle-card p-5 flex flex-col justify-between gap-4">
+          <div class="grid grid-cols-2 gap-3">
+            <div class="rounded-2xl bg-[#E7FBF0]/60 border-2 border-[#059669] p-3 flex flex-col items-center justify-center min-h-[126px] relative">
+              <span class="absolute top-2 left-2 text-[10px] font-extrabold bg-[#059669] text-white px-2 py-0.5 rounded-full"><i class="fa-solid fa-check mr-0.5"></i> DO</span>
+              <svg viewBox="0 0 512 512" class="w-16 h-16 mt-3" aria-label="Clean flat logo">
+                <circle cx="188.5" cy="323" r="96.5" fill="#5E17EB" />
+                <circle cx="219.5" cy="171.5" r="45" fill="#6D2DED" />
+                <circle cx="347" cy="162" r="71.5" fill="#8A57F0" />
+                <circle cx="337.5" cy="287.5" r="45" fill="#8A57F0" />
+              </svg>
+            </div>
+            <div class="rounded-2xl bg-[#FCEBF4]/70 border-2 border-[#DB2777] p-3 flex flex-col items-center justify-center min-h-[126px] relative">
+              <span class="absolute top-2 left-2 text-[10px] font-extrabold bg-[#DB2777] text-white px-2 py-0.5 rounded-full"><i class="fa-solid fa-xmark mr-0.5"></i> DON'T</span>
+              <svg viewBox="0 0 512 512" class="w-16 h-16 mt-3" style="filter: drop-shadow(0 0 8px #DB2777) blur(0.6px);" aria-label="Over-styled glow logo">
+                <circle cx="188.5" cy="323" r="96.5" fill="#5E17EB" stroke="#FDE047" stroke-width="22" />
+                <circle cx="219.5" cy="171.5" r="45" fill="#6D2DED" stroke="#FDE047" stroke-width="22" />
+                <circle cx="347" cy="162" r="71.5" fill="#8A57F0" stroke="#FDE047" stroke-width="22" />
+                <circle cx="337.5" cy="287.5" r="45" fill="#8A57F0" stroke="#FDE047" stroke-width="22" />
+              </svg>
+            </div>
+          </div>
+          <div>
+            <h3 class="font-display font-extrabold text-base text-[#1E1B2E]">Keep the Mark Crisp &amp; Flat</h3>
+            <p class="text-xs text-[#575366] font-medium mt-1">Never add strokes around individual circles, neon glows, heavy drop shadows, or bevel effects.</p>
+          </div>
+        </div>
+
+        <!-- Pair 6: Wordmark & Crowding -->
+        <div class="doodle-card p-5 flex flex-col justify-between gap-4">
+          <div class="grid grid-cols-2 gap-3">
+            <div class="rounded-2xl bg-[#E7FBF0]/60 border-2 border-[#059669] p-3 flex flex-col items-center justify-center min-h-[126px] relative">
+              <span class="absolute top-2 left-2 text-[10px] font-extrabold bg-[#059669] text-white px-2 py-0.5 rounded-full"><i class="fa-solid fa-check mr-0.5"></i> DO</span>
+              <div class="flex items-center gap-1.5 mt-4">
+                <img src="assets/img/logo/icon-512.png" alt="" class="w-6 h-6" />
+                <span class="font-display font-extrabold text-xs text-[#1E1B2E]">Campus Hub</span>
+              </div>
+            </div>
+            <div class="rounded-2xl bg-[#FCEBF4]/70 border-2 border-[#DB2777] p-3 flex flex-col items-center justify-center min-h-[126px] relative">
+              <span class="absolute top-2 left-2 text-[10px] font-extrabold bg-[#DB2777] text-white px-2 py-0.5 rounded-full"><i class="fa-solid fa-xmark mr-0.5"></i> DON'T</span>
+              <div class="flex items-center gap-0 mt-4">
+                <img src="assets/img/logo/icon-512.png" alt="" class="w-6 h-6 -mr-1.5" />
+                <span class="text-xs italic font-serif text-[#DB2777]">CampusHub!</span>
+              </div>
+            </div>
+          </div>
+          <div>
+            <h3 class="font-display font-extrabold text-base text-[#1E1B2E]">Respect Wordmark &amp; Space</h3>
+            <p class="text-xs text-[#575366] font-medium mt-1">Never swap the wordmark font, remove the space in "Campus Hub", or crowd text against the icon.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════
+         SECTION 06 — DOWNLOAD ORIGINAL LOGO FILES
+    ════════════════════════════════════════════════════════════════════════ -->
+    <section id="downloads" class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 py-12 reveal">
+      <div class="doodle-card doodle-card-butter p-6 sm:p-8 mb-8">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+          <div class="space-y-2 max-w-2xl">
+            <span
+              class="sticker bg-white px-3.5 py-1 text-xs font-extrabold uppercase tracking-wider text-[#B45309]">
+              06 · Official Media &amp; Asset Kit
+            </span>
+            <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-[#1E1B2E] tracking-tight">
+              Download original <span class="marker-highlight marker-lavender">logo files</span>
+            </h2>
+            <p class="text-sm sm:text-base text-[#575366] font-medium">
+              Grab the exact original PNG and ICO files used across Campus Hub platforms, plus scalable vector SVGs for
+              print banners, slides, and dark interfaces.
+            </p>
+          </div>
+          <div class="flex flex-wrap items-center gap-3 flex-shrink-0">
+            <button type="button" id="download-all-zip-btn" class="btn-ink px-6 py-3.5 text-sm sm:text-base">
+              <i class="fa-solid fa-file-zipper"></i>
+              Download Complete Kit (.zip)
+            </button>
+          </div>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="mt-6 pt-5 border-t-2 border-dashed border-[#1E1B2E]/15 flex flex-wrap items-center gap-2" role="tablist" aria-label="Filter downloadable assets">
+          <button type="button" data-asset-filter="all" class="asset-filter-btn role-tab is-selected bg-[#FEF9C3] px-4 py-2 rounded-full text-xs sm:text-sm font-extrabold">
+            All Files (12)
+          </button>
+          <button type="button" data-asset-filter="original" class="asset-filter-btn role-tab px-4 py-2 rounded-full text-xs sm:text-sm font-extrabold">
+            Campus Hub Original PNG/ICO (6)
+          </button>
+          <button type="button" data-asset-filter="vector" class="asset-filter-btn role-tab px-4 py-2 rounded-full text-xs sm:text-sm font-extrabold">
+            Vector SVG &amp; Lockups (4)
+          </button>
+          <button type="button" data-asset-filter="ecosystem" class="asset-filter-btn role-tab px-4 py-2 rounded-full text-xs sm:text-sm font-extrabold">
+            Ecosystem Products (2)
+          </button>
+        </div>
+      </div>
+
+      <!-- Downloadable Assets Grid -->
+      <div id="assets-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+
+        <!-- 1. icon-512.png -->
+        <article data-category="original" class="asset-card doodle-card p-5 flex flex-col justify-between">
+          <div>
+            <div class="h-40 rounded-2xl bg-checker border-2 border-[#1E1B2E] flex items-center justify-center p-4 mb-4 relative">
+              <span class="absolute top-2.5 left-2.5 text-[10px] font-extrabold bg-[#F3EEFF] text-[#6D28D9] border border-[#1E1B2E]/20 px-2.5 py-0.5 rounded-full">Original PNG</span>
+              <span class="absolute top-2.5 right-2.5 text-[10px] font-mono font-bold bg-white text-[#575366] border border-[#1E1B2E]/15 px-2 py-0.5 rounded-full">512×512</span>
+              <img src="assets/img/logo/icon-512.png" alt="Campus Hub Primary Icon 512px" class="w-24 h-24 object-contain" />
+            </div>
+            <h3 class="font-display font-extrabold text-base text-[#1E1B2E]">Campus Hub Primary Icon</h3>
+            <p class="text-xs text-[#575366] font-medium mt-1">
+              High-res circular white badge with transparent corners. Best for websites, decks, and social avatars.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-dashed border-[#1E1B2E]/15 flex items-center justify-between gap-2">
+            <span class="text-[11px] font-mono font-bold text-[#868296]">icon-512.png · 37 KB</span>
+            <a href="assets/img/logo/icon-512.png" download="campushub-icon-512.png"
+              class="btn-ink px-4 py-2 text-xs">
+              <i class="fa-solid fa-download"></i> PNG
+            </a>
+          </div>
+        </article>
+
+        <!-- 2. icon-512-maskable.png -->
+        <article data-category="original" class="asset-card doodle-card p-5 flex flex-col justify-between">
+          <div>
+            <div class="h-40 rounded-2xl bg-checker border-2 border-[#1E1B2E] flex items-center justify-center p-4 mb-4 relative">
+              <span class="absolute top-2.5 left-2.5 text-[10px] font-extrabold bg-[#F3EEFF] text-[#6D28D9] border border-[#1E1B2E]/20 px-2.5 py-0.5 rounded-full">Original PNG</span>
+              <span class="absolute top-2.5 right-2.5 text-[10px] font-mono font-bold bg-white text-[#575366] border border-[#1E1B2E]/15 px-2 py-0.5 rounded-full">512×512</span>
+              <img src="assets/img/logo/icon-512-maskable.png" alt="Campus Hub Maskable Icon 512px" class="w-24 h-24 object-contain rounded-2xl border border-[#1E1B2E]/15 shadow-sm" />
+            </div>
+            <h3 class="font-display font-extrabold text-base text-[#1E1B2E]">Campus Hub Maskable Square</h3>
+            <p class="text-xs text-[#575366] font-medium mt-1">
+              Full-bleed square white canvas built for Android adaptive icons, PWAs, and square directory tiles.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-dashed border-[#1E1B2E]/15 flex items-center justify-between gap-2">
+            <span class="text-[11px] font-mono font-bold text-[#868296]">icon-512-maskable.png · 28 KB</span>
+            <a href="assets/img/logo/icon-512-maskable.png" download="campushub-icon-512-maskable.png"
+              class="btn-ink px-4 py-2 text-xs">
+              <i class="fa-solid fa-download"></i> PNG
+            </a>
+          </div>
+        </article>
+
+        <!-- 3. icon-192.png -->
+        <article data-category="original" class="asset-card doodle-card p-5 flex flex-col justify-between">
+          <div>
+            <div class="h-40 rounded-2xl bg-checker border-2 border-[#1E1B2E] flex items-center justify-center p-4 mb-4 relative">
+              <span class="absolute top-2.5 left-2.5 text-[10px] font-extrabold bg-[#F3EEFF] text-[#6D28D9] border border-[#1E1B2E]/20 px-2.5 py-0.5 rounded-full">Original PNG</span>
+              <span class="absolute top-2.5 right-2.5 text-[10px] font-mono font-bold bg-white text-[#575366] border border-[#1E1B2E]/15 px-2 py-0.5 rounded-full">192×192</span>
+              <img src="assets/img/logo/icon-192.png" alt="Campus Hub Icon 192px" class="w-20 h-20 object-contain" />
+            </div>
+            <h3 class="font-display font-extrabold text-base text-[#1E1B2E]">Campus Hub Web Icon (192px)</h3>
+            <p class="text-xs text-[#575366] font-medium mt-1">
+              Lightweight circular PNG optimized for web manifests, email signatures, and compact UI badges.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-dashed border-[#1E1B2E]/15 flex items-center justify-between gap-2">
+            <span class="text-[11px] font-mono font-bold text-[#868296]">icon-192.png · 11 KB</span>
+            <a href="assets/img/logo/icon-192.png" download="campushub-icon-192.png"
+              class="btn-ink px-4 py-2 text-xs">
+              <i class="fa-solid fa-download"></i> PNG
+            </a>
+          </div>
+        </article>
+
+        <!-- 4. icon-192-maskable.png -->
+        <article data-category="original" class="asset-card doodle-card p-5 flex flex-col justify-between">
+          <div>
+            <div class="h-40 rounded-2xl bg-checker border-2 border-[#1E1B2E] flex items-center justify-center p-4 mb-4 relative">
+              <span class="absolute top-2.5 left-2.5 text-[10px] font-extrabold bg-[#F3EEFF] text-[#6D28D9] border border-[#1E1B2E]/20 px-2.5 py-0.5 rounded-full">Original PNG</span>
+              <span class="absolute top-2.5 right-2.5 text-[10px] font-mono font-bold bg-white text-[#575366] border border-[#1E1B2E]/15 px-2 py-0.5 rounded-full">192×192</span>
+              <img src="assets/img/logo/icon-192-maskable.png" alt="Campus Hub Maskable 192px" class="w-20 h-20 object-contain rounded-2xl border border-[#1E1B2E]/15 shadow-sm" />
+            </div>
+            <h3 class="font-display font-extrabold text-base text-[#1E1B2E]">Campus Hub Maskable (192px)</h3>
+            <p class="text-xs text-[#575366] font-medium mt-1">
+              Compact square maskable icon for PWA manifests and embedded partner widgets.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-dashed border-[#1E1B2E]/15 flex items-center justify-between gap-2">
+            <span class="text-[11px] font-mono font-bold text-[#868296]">icon-192-maskable.png · 8 KB</span>
+            <a href="assets/img/logo/icon-192-maskable.png" download="campushub-icon-192-maskable.png"
+              class="btn-ink px-4 py-2 text-xs">
+              <i class="fa-solid fa-download"></i> PNG
+            </a>
+          </div>
+        </article>
+
+        <!-- 5. apple-touch-icon.png -->
+        <article data-category="original" class="asset-card doodle-card p-5 flex flex-col justify-between">
+          <div>
+            <div class="h-40 rounded-2xl bg-checker border-2 border-[#1E1B2E] flex items-center justify-center p-4 mb-4 relative">
+              <span class="absolute top-2.5 left-2.5 text-[10px] font-extrabold bg-[#E6F4FE] text-[#0284C7] border border-[#1E1B2E]/20 px-2.5 py-0.5 rounded-full">iOS / Apple</span>
+              <span class="absolute top-2.5 right-2.5 text-[10px] font-mono font-bold bg-white text-[#575366] border border-[#1E1B2E]/15 px-2 py-0.5 rounded-full">180×180</span>
+              <img src="assets/img/logo/apple-touch-icon.png" alt="Apple Touch Icon 180px" class="w-20 h-20 object-contain rounded-[18px] border border-[#1E1B2E]/15 shadow-sm" />
+            </div>
+            <h3 class="font-display font-extrabold text-base text-[#1E1B2E]">Apple Touch Icon</h3>
+            <p class="text-xs text-[#575366] font-medium mt-1">
+              Official 180×180 icon tailored for iOS home screen bookmarks and Safari pinned tabs.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-dashed border-[#1E1B2E]/15 flex items-center justify-between gap-2">
+            <span class="text-[11px] font-mono font-bold text-[#868296]">apple-touch-icon.png · 7 KB</span>
+            <a href="assets/img/logo/apple-touch-icon.png" download="campushub-apple-touch-icon.png"
+              class="btn-ink px-4 py-2 text-xs">
+              <i class="fa-solid fa-download"></i> PNG
+            </a>
+          </div>
+        </article>
+
+        <!-- 6. favicon.ico -->
+        <article data-category="original" class="asset-card doodle-card p-5 flex flex-col justify-between">
+          <div>
+            <div class="h-40 rounded-2xl bg-checker border-2 border-[#1E1B2E] flex items-center justify-center p-4 mb-4 relative">
+              <span class="absolute top-2.5 left-2.5 text-[10px] font-extrabold bg-[#FEF9C3] text-[#B45309] border border-[#1E1B2E]/20 px-2.5 py-0.5 rounded-full">Original ICO</span>
+              <span class="absolute top-2.5 right-2.5 text-[10px] font-mono font-bold bg-white text-[#575366] border border-[#1E1B2E]/15 px-2 py-0.5 rounded-full">Multi-size</span>
+              <div class="flex flex-col items-center gap-2">
+                <div class="bg-white border-2 border-[#1E1B2E] rounded-xl px-3.5 py-2 flex items-center gap-2 shadow-sm">
+                  <img src="assets/img/logo/favicon.ico" alt="Browser Favicon" class="w-5 h-5 object-contain" />
+                  <span class="text-xs font-bold text-[#1E1B2E]">campushub.my</span>
+                </div>
+                <span class="text-[10px] font-bold text-[#575366]">Browser Tab Preview</span>
+              </div>
+            </div>
+            <h3 class="font-display font-extrabold text-base text-[#1E1B2E]">Browser Favicon (.ico)</h3>
+            <p class="text-xs text-[#575366] font-medium mt-1">
+              Classic multi-resolution favicon file for web portals, internal dashboards, and campus subdomains.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-dashed border-[#1E1B2E]/15 flex items-center justify-between gap-2">
+            <span class="text-[11px] font-mono font-bold text-[#868296]">favicon.ico · 5 KB</span>
+            <a href="assets/img/logo/favicon.ico" download="campushub-favicon.ico"
+              class="btn-ink px-4 py-2 text-xs">
+              <i class="fa-solid fa-download"></i> ICO
+            </a>
+          </div>
+        </article>
+
+        <!-- 7. SVG Full Color Transparent -->
+        <article data-category="vector" class="asset-card doodle-card doodle-card-lavender p-5 flex flex-col justify-between">
+          <div>
+            <div class="h-40 rounded-2xl bg-checker border-2 border-[#1E1B2E] flex items-center justify-center p-4 mb-4 relative">
+              <span class="absolute top-2.5 left-2.5 text-[10px] font-extrabold bg-[#6D28D9] text-white px-2.5 py-0.5 rounded-full">Vector SVG</span>
+              <span class="absolute top-2.5 right-2.5 text-[10px] font-mono font-bold bg-white text-[#575366] border border-[#1E1B2E]/15 px-2 py-0.5 rounded-full">Transparent</span>
+              <svg viewBox="0 0 512 512" class="w-24 h-24" aria-label="Full color transparent SVG">
+                <circle cx="188.5" cy="323" r="96.5" fill="#5E17EB" />
+                <circle cx="219.5" cy="171.5" r="45" fill="#6D2DED" />
+                <circle cx="347" cy="162" r="71.5" fill="#8A57F0" />
+                <circle cx="337.5" cy="287.5" r="45" fill="#8A57F0" />
+              </svg>
+            </div>
+            <h3 class="font-display font-extrabold text-base text-[#1E1B2E]">Symbol Mark — Full Color</h3>
+            <p class="text-xs text-[#575366] font-medium mt-1">
+              Infinitely scalable transparent vector mark built from the exact 4-node Campus Hub geometry.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-dashed border-[#1E1B2E]/15 flex items-center justify-between gap-2">
+            <span class="text-[11px] font-mono font-bold text-[#868296]">campushub-mark-color.svg</span>
+            <button type="button" data-svg-download="mark-color" class="btn-ink px-4 py-2 text-xs">
+              <i class="fa-solid fa-download"></i> SVG
+            </button>
+          </div>
+        </article>
+
+        <!-- 8. SVG Monochrome Ink -->
+        <article data-category="vector" class="asset-card doodle-card p-5 flex flex-col justify-between">
+          <div>
+            <div class="h-40 rounded-2xl bg-[#FFFDF7] border-2 border-[#1E1B2E] flex items-center justify-center p-4 mb-4 relative">
+              <span class="absolute top-2.5 left-2.5 text-[10px] font-extrabold bg-[#1E1B2E] text-white px-2.5 py-0.5 rounded-full">Vector SVG</span>
+              <span class="absolute top-2.5 right-2.5 text-[10px] font-mono font-bold bg-white text-[#575366] border border-[#1E1B2E]/15 px-2 py-0.5 rounded-full">Mono Ink</span>
+              <svg viewBox="0 0 512 512" class="w-24 h-24" aria-label="Monochrome Ink SVG">
+                <circle cx="188.5" cy="323" r="96.5" fill="#1E1B2E" />
+                <circle cx="219.5" cy="171.5" r="45" fill="#1E1B2E" opacity="0.88" />
+                <circle cx="347" cy="162" r="71.5" fill="#1E1B2E" opacity="0.68" />
+                <circle cx="337.5" cy="287.5" r="45" fill="#1E1B2E" opacity="0.68" />
+              </svg>
+            </div>
+            <h3 class="font-display font-extrabold text-base text-[#1E1B2E]">Symbol Mark — Monochrome Ink</h3>
+            <p class="text-xs text-[#575366] font-medium mt-1">
+              Single-ink vector for thermal receipts, monochrome documents, laser engraving, and light prints.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-dashed border-[#1E1B2E]/15 flex items-center justify-between gap-2">
+            <span class="text-[11px] font-mono font-bold text-[#868296]">campushub-mark-ink.svg</span>
+            <button type="button" data-svg-download="mark-ink" class="btn-ink px-4 py-2 text-xs">
+              <i class="fa-solid fa-download"></i> SVG
+            </button>
+          </div>
+        </article>
+
+        <!-- 9. SVG Monochrome White -->
+        <article data-category="vector" class="asset-card doodle-card p-5 flex flex-col justify-between">
+          <div>
+            <div class="h-40 rounded-2xl bg-[#1E1B2E] border-2 border-[#1E1B2E] flex items-center justify-center p-4 mb-4 relative">
+              <span class="absolute top-2.5 left-2.5 text-[10px] font-extrabold bg-white text-[#1E1B2E] px-2.5 py-0.5 rounded-full">Vector SVG</span>
+              <span class="absolute top-2.5 right-2.5 text-[10px] font-mono font-bold bg-white/15 text-white px-2 py-0.5 rounded-full">Mono White</span>
+              <svg viewBox="0 0 512 512" class="w-24 h-24" aria-label="Monochrome White SVG">
+                <circle cx="188.5" cy="323" r="96.5" fill="#FFFFFF" />
+                <circle cx="219.5" cy="171.5" r="45" fill="#FFFFFF" opacity="0.9" />
+                <circle cx="347" cy="162" r="71.5" fill="#FFFFFF" opacity="0.72" />
+                <circle cx="337.5" cy="287.5" r="45" fill="#FFFFFF" opacity="0.72" />
+              </svg>
+            </div>
+            <h3 class="font-display font-extrabold text-base text-[#1E1B2E]">Symbol Mark — Monochrome White</h3>
+            <p class="text-xs text-[#575366] font-medium mt-1">
+              Pure white vector mark for dark mode interfaces, electric violet posters, and dark photography.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-dashed border-[#1E1B2E]/15 flex items-center justify-between gap-2">
+            <span class="text-[11px] font-mono font-bold text-[#868296]">campushub-mark-white.svg</span>
+            <button type="button" data-svg-download="mark-white" class="btn-ink px-4 py-2 text-xs">
+              <i class="fa-solid fa-download"></i> SVG
+            </button>
+          </div>
+        </article>
+
+        <!-- 10. SVG Horizontal Lockup -->
+        <article data-category="vector" class="asset-card doodle-card doodle-card-lavender p-5 flex flex-col justify-between">
+          <div>
+            <div class="h-40 rounded-2xl bg-white border-2 border-[#1E1B2E] flex items-center justify-center p-4 mb-4 relative">
+              <span class="absolute top-2.5 left-2.5 text-[10px] font-extrabold bg-[#6D28D9] text-white px-2.5 py-0.5 rounded-full">Vector SVG</span>
+              <span class="absolute top-2.5 right-2.5 text-[10px] font-mono font-bold bg-[#F3EEFF] text-[#6D28D9] px-2 py-0.5 rounded-full">Lockup</span>
+              <div class="flex items-center gap-2.5">
+                <svg viewBox="0 0 512 512" class="w-11 h-11 flex-shrink-0" aria-hidden="true">
+                  <circle cx="188.5" cy="323" r="96.5" fill="#5E17EB" />
+                  <circle cx="219.5" cy="171.5" r="45" fill="#6D2DED" />
+                  <circle cx="347" cy="162" r="71.5" fill="#8A57F0" />
+                  <circle cx="337.5" cy="287.5" r="45" fill="#8A57F0" />
+                </svg>
+                <span class="font-display font-extrabold text-2xl text-[#1E1B2E] tracking-tight">Campus Hub</span>
+              </div>
+            </div>
+            <h3 class="font-display font-extrabold text-base text-[#1E1B2E]">Horizontal Wordmark Lockup</h3>
+            <p class="text-xs text-[#575366] font-medium mt-1">
+              Primary horizontal lockup pairing the full-color 4-node mark with the Campus Hub title.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-dashed border-[#1E1B2E]/15 flex items-center justify-between gap-2">
+            <span class="text-[11px] font-mono font-bold text-[#868296]">campushub-lockup.svg</span>
+            <button type="button" data-svg-download="lockup-horizontal" class="btn-ink px-4 py-2 text-xs">
+              <i class="fa-solid fa-download"></i> SVG
+            </button>
+          </div>
+        </article>
+
+        <!-- 11. ParcelMS Original Logo -->
+        <article data-category="ecosystem" class="asset-card doodle-card doodle-card-peach p-5 flex flex-col justify-between">
+          <div>
+            <div class="h-40 rounded-2xl bg-checker border-2 border-[#1E1B2E] flex items-center justify-center p-4 mb-4 relative">
+              <span class="absolute top-2.5 left-2.5 text-[10px] font-extrabold bg-[#FFF1E2] text-[#EA580C] border border-[#1E1B2E]/20 px-2.5 py-0.5 rounded-full">Ecosystem PNG</span>
+              <span class="absolute top-2.5 right-2.5 text-[10px] font-mono font-bold bg-white text-[#575366] border border-[#1E1B2E]/15 px-2 py-0.5 rounded-full">512×512</span>
+              <img src="assets/img/logo/postalhub/Icon-512.png" alt="ParcelMS Official Logo 512px" class="w-24 h-24 object-contain" />
+            </div>
+            <h3 class="font-display font-extrabold text-base text-[#1E1B2E]">ParcelMS Official Logo</h3>
+            <p class="text-xs text-[#575366] font-medium mt-1">
+              Original circular PNG logo for Campus Hub's parcel management &amp; student pickup system.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-dashed border-[#1E1B2E]/15 flex items-center justify-between gap-2">
+            <span class="text-[11px] font-mono font-bold text-[#868296]">parcelms-icon-512.png · 27 KB</span>
+            <a href="assets/img/logo/postalhub/Icon-512.png" download="parcelms-icon-512.png"
+              class="btn-ink px-4 py-2 text-xs">
+              <i class="fa-solid fa-download"></i> PNG
+            </a>
+          </div>
+        </article>
+
+        <!-- 12. NexoPOS Original Logo -->
+        <article data-category="ecosystem" class="asset-card doodle-card doodle-card-mint p-5 flex flex-col justify-between">
+          <div>
+            <div class="h-40 rounded-2xl bg-checker border-2 border-[#1E1B2E] flex items-center justify-center p-4 mb-4 relative">
+              <span class="absolute top-2.5 left-2.5 text-[10px] font-extrabold bg-[#E7FBF0] text-[#059669] border border-[#1E1B2E]/20 px-2.5 py-0.5 rounded-full">Ecosystem PNG</span>
+              <span class="absolute top-2.5 right-2.5 text-[10px] font-mono font-bold bg-white text-[#575366] border border-[#1E1B2E]/15 px-2 py-0.5 rounded-full">512×512</span>
+              <img src="assets/img/logo/nexo_pos/icon-512.png" alt="NexoPOS Official Logo 512px" class="w-24 h-24 object-contain" />
+            </div>
+            <h3 class="font-display font-extrabold text-base text-[#1E1B2E]">NexoPOS Official Logo</h3>
+            <p class="text-xs text-[#575366] font-medium mt-1">
+              Original circular PNG logo for Campus Hub's retail, cafe, and campus vendor cloud POS.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-dashed border-[#1E1B2E]/15 flex items-center justify-between gap-2">
+            <span class="text-[11px] font-mono font-bold text-[#868296]">nexopos-icon-512.png · 34 KB</span>
+            <a href="assets/img/logo/nexo_pos/icon-512.png" download="nexopos-icon-512.png"
+              class="btn-ink px-4 py-2 text-xs">
+              <i class="fa-solid fa-download"></i> PNG
+            </a>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Media / Partner Usage Note -->
+      <div class="mt-8 p-6 rounded-3xl bg-[#FAF6EC] border-2 border-dashed border-[#1E1B2E]/25 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div class="flex items-start gap-3.5">
+          <div class="w-10 h-10 rounded-2xl bg-[#FEF9C3] border-2 border-[#1E1B2E] flex items-center justify-center text-[#B45309] flex-shrink-0">
+            <i class="fa-solid fa-circle-info"></i>
+          </div>
+          <div>
+            <h4 class="font-display font-extrabold text-base text-[#1E1B2E]">Need custom print formats or co-branding review?</h4>
+            <p class="text-xs sm:text-sm text-[#575366] font-medium mt-0.5">
+              Campus Hub marks are trademarks of the Campus Hub Project (by QL Studio). Reach out for large-format CMYK print files or partnership approvals.
+            </p>
+          </div>
+        </div>
+        <a href="index.html#contact" class="btn-pastel px-5 py-2.5 text-xs sm:text-sm whitespace-nowrap self-start sm:self-center">
+          Contact Brand Team <i class="fa-solid fa-arrow-right text-[10px]"></i>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Copy / Action Toast -->
+  <div id="copy-toast" role="status" aria-live="polite"
+    class="bg-[#1E1B2E] text-white border-2 border-[#1E1B2E] rounded-full px-4 py-2.5 shadow-[4px_4px_0_#DDD6FE] flex items-center gap-2 text-xs sm:text-sm font-bold">
+    <i class="fa-solid fa-circle-check text-[#A7F3D0]"></i>
+    <span id="copy-toast-text">Copied to clipboard!</span>
+  </div>
+
+  <!-- Global Footer -->
+  <footer class="site-footer">
+    <svg class="absolute top-3 right-10 w-24 h-24 opacity-70 pointer-events-none hidden sm:block" viewBox="0 0 100 100"
+      fill="none">
+      <path d="M50 8 L57 38 L88 45 L57 52 L50 82 L43 52 L12 45 L43 38 Z" stroke="#1E1B2E" stroke-width="2"
+        fill="#FEF9C3" />
+    </svg>
+
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-10 mb-12">
+        <div class="col-span-2 md:col-span-1">
+          <a href="index.html" class="inline-flex items-center gap-2.5 mb-5 group">
+            <div
+              class="w-10 h-10 rounded-2xl bg-white border-2 border-[#1E1B2E] flex items-center justify-center shadow-[3px_3px_0_#DDD6FE] group-hover:rotate-6 transition-transform">
+              <img class="w-7 h-7 object-contain" src="assets/img/logo/icon-512.png" alt="Campus Hub Logo" />
+            </div>
+            <span class="font-display font-extrabold text-xl text-[#1E1B2E] tracking-tight">Campus Hub</span>
+          </a>
+          <p class="text-[#575366] text-sm mb-6 leading-relaxed">
+            The unified operating system for modern campuses. Connecting students, retailers, societies, and spaces into
+            one joyful digital ecosystem.
+          </p>
+          <div class="flex items-center gap-3">
+            <a href="https://twitter.com" target="_blank" rel="noopener"
+              class="w-10 h-10 rounded-full bg-white border-2 border-[#1E1B2E] flex items-center justify-center text-[#1E1B2E] hover:bg-[#E6F4FE] hover:-translate-y-1 transition-all shadow-[2px_2px_0_rgba(30,27,46,0.14)]"
+              aria-label="Twitter">
+              <i class="fa-brands fa-twitter text-sm"></i>
+            </a>
+            <a href="https://facebook.com" target="_blank" rel="noopener"
+              class="w-10 h-10 rounded-full bg-white border-2 border-[#1E1B2E] flex items-center justify-center text-[#1E1B2E] hover:bg-[#F3EEFF] hover:-translate-y-1 transition-all shadow-[2px_2px_0_rgba(30,27,46,0.14)]"
+              aria-label="Facebook">
+              <i class="fa-brands fa-facebook text-sm"></i>
+            </a>
+            <a href="https://instagram.com" target="_blank" rel="noopener"
+              class="w-10 h-10 rounded-full bg-white border-2 border-[#1E1B2E] flex items-center justify-center text-[#1E1B2E] hover:bg-[#FCEBF4] hover:-translate-y-1 transition-all shadow-[2px_2px_0_rgba(30,27,46,0.14)]"
+              aria-label="Instagram">
+              <i class="fa-brands fa-instagram text-sm"></i>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="font-display font-extrabold text-[#1E1B2E] mb-4 flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-[#C4B5FD] border border-[#1E1B2E]"></span>
+            Ecosystem
+          </h4>
+          <ul class="space-y-3 text-sm font-medium text-[#575366]">
+            <li><a href="app.html" class="hover:text-[#6D28D9] transition-colors">Campus Hub App</a></li>
+            <li><a href="parcelms.html" class="hover:text-[#EA580C] transition-colors">ParcelMS</a></li>
+            <li><a href="nexo.html" class="hover:text-[#059669] transition-colors">NexoPOS</a></li>
+            <li><a href="one.html" class="hover:text-[#DB2777] transition-colors">One</a></li>
+            <li><a href="https://tracking.campushub.my" target="_blank" rel="noopener"
+                class="hover:text-[#0284C7] transition-colors">Parcel Tracking <i
+                  class="fa-solid fa-arrow-up-right-from-square text-[10px] ml-1 opacity-60"></i></a></li>
+            <li><a href="https://docs.campushub.my" class="hover:text-[#1E1B2E] transition-colors">Developer API <i
+                  class="fa-solid fa-arrow-up-right-from-square text-[10px] ml-1 opacity-60"></i></a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-display font-extrabold text-[#1E1B2E] mb-4 flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-[#A7F3D0] border border-[#1E1B2E]"></span>
+            Solutions
+          </h4>
+          <ul class="space-y-3 text-sm font-medium text-[#575366]">
+            <li><a href="solutions.html#universities" class="hover:text-[#0284C7] transition-colors">For
+                Universities</a></li>
+            <li><a href="solutions.html#retailers" class="hover:text-[#059669] transition-colors">For Retailers</a></li>
+            <li><a href="solutions.html#societies" class="hover:text-[#DB2777] transition-colors">For Student Unions</a>
+            </li>
+            <li><a href="get-app.html" class="hover:text-[#6D28D9] transition-colors">Download Student App</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-display font-extrabold text-[#1E1B2E] mb-4 flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-[#FED7AA] border border-[#1E1B2E]"></span>
+            More
+          </h4>
+          <ul class="space-y-3 text-sm font-medium text-[#575366]">
+            <li><a href="about.html" class="hover:text-[#1E1B2E] transition-colors">About</a></li>
+            <li><a href="brand-guideline.html" class="text-[#6D28D9] font-bold transition-colors">Brand Guidelines</a></li>
+            <li><a href="index.html#contact" class="hover:text-[#1E1B2E] transition-colors">Contact</a></li>
+            <li><a href="https://support.campushub.my" class="hover:text-[#1E1B2E] transition-colors">Support</a></li>
+            <li><a href="https://policies.campushub.my" class="hover:text-[#1E1B2E] transition-colors">Policies</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div
+        class="border-t-2 border-dashed border-[#1E1B2E]/15 pt-7 flex flex-col sm:flex-row justify-between items-center gap-4">
+        <div class="flex flex-col text-center sm:text-left">
+          <p class="text-[#575366] text-sm font-medium">© <span data-current-year>2026</span> Campus Hub Project. All
+            rights reserved.</p>
+          <a href="https://studio.qimlab.com.my"
+            class="text-[#868296] text-xs mt-1 hover:text-[#6D28D9] transition-colors font-semibold">by QL Studio</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Brand Guideline Interactive Script -->
+  <script>
+    (function () {
+      'use strict';
+
+      // ─── Toast Helper ──────────────────────────────────────────────────────
+      const toast = document.getElementById('copy-toast');
+      const toastText = document.getElementById('copy-toast-text');
+      let toastTimer = null;
+
+      function showToast(msg) {
+        if (!toast || !toastText) return;
+        toastText.textContent = msg;
+        toast.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toast.classList.remove('show'), 2200);
+      }
+
+      async function copyText(text, label, event) {
+        try {
+          await navigator.clipboard.writeText(text);
+        } catch (_) {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          ta.remove();
+        }
+        showToast(label || `Copied ${text}`);
+        if (event && typeof window.spawnDoodleBurst === 'function') {
+          window.spawnDoodleBurst(event.clientX, event.clientY, ['✦', '★', '●']);
+        }
+      }
+
+      // ─── 1. Hero Interactive Logo Surface Previewer ───────────────────────
+      const surfaces = {
+        paper: {
+          bg: '#FFFDF7',
+          label: 'Warm Paper · #FFFDF7',
+          wordmark: '#1E1B2E',
+          subline: '#575366',
+          frameBg: '#FFFFFF',
+          frameBorder: '#1E1B2E',
+          frameShadow: '3px 3px 0 #DDD6FE',
+          colors: ['#5E17EB', '#6D2DED', '#8A57F0', '#8A57F0'],
+          opacities: [1, 1, 1, 1],
+          tip: 'Use Full-Color Mark + Deep Ink Wordmark',
+          tipBg: '#F3EEFF',
+          tipColor: '#6D28D9'
+        },
+        white: {
+          bg: '#FFFFFF',
+          label: 'Pure White · #FFFFFF',
+          wordmark: '#1E1B2E',
+          subline: '#575366',
+          frameBg: '#F3EEFF',
+          frameBorder: '#1E1B2E',
+          frameShadow: '3px 3px 0 #DDD6FE',
+          colors: ['#5E17EB', '#6D2DED', '#8A57F0', '#8A57F0'],
+          opacities: [1, 1, 1, 1],
+          tip: 'Full-Color Mark · 16.78:1 Wordmark Contrast',
+          tipBg: '#E7FBF0',
+          tipColor: '#059669'
+        },
+        lavender: {
+          bg: '#F3EEFF',
+          label: 'Soft Lavender · #F3EEFF',
+          wordmark: '#1E1B2E',
+          subline: '#575366',
+          frameBg: '#FFFFFF',
+          frameBorder: '#1E1B2E',
+          frameShadow: '3px 3px 0 #C4B5FD',
+          colors: ['#5E17EB', '#6D2DED', '#8A57F0', '#8A57F0'],
+          opacities: [1, 1, 1, 1],
+          tip: 'Place Full-Color Mark in White Badge on Pastel',
+          tipBg: '#FFFFFF',
+          tipColor: '#6D28D9'
+        },
+        ink: {
+          bg: '#1E1B2E',
+          label: 'Deep Ink · #1E1B2E',
+          wordmark: '#FFFFFF',
+          subline: '#DDD6FE',
+          frameBg: '#FFFFFF',
+          frameBorder: '#FFFFFF',
+          frameShadow: '3px 3px 0 #6D28D9',
+          colors: ['#5E17EB', '#6D2DED', '#8A57F0', '#8A57F0'],
+          opacities: [1, 1, 1, 1],
+          tip: 'Use White Badge or Pure White Monochrome SVG',
+          tipBg: 'rgba(255,255,255,0.14)',
+          tipColor: '#FFFFFF'
+        },
+        violet: {
+          bg: '#5E17EB',
+          label: 'Electric Violet · #5E17EB',
+          wordmark: '#FFFFFF',
+          subline: '#F3EEFF',
+          frameBg: 'rgba(255,255,255,0.16)',
+          frameBorder: '#FFFFFF',
+          frameShadow: '3px 3px 0 rgba(30,27,46,0.28)',
+          colors: ['#FFFFFF', '#FFFFFF', '#FFFFFF', '#FFFFFF'],
+          opacities: [1, 0.9, 0.75, 0.75],
+          tip: 'Switch to Pure White Monochrome on Brand Violet',
+          tipBg: 'rgba(30,27,46,0.28)',
+          tipColor: '#FFFFFF'
+        }
+      };
+
+      const stage = document.getElementById('hero-logo-stage');
+      const surfaceLabel = document.getElementById('hero-surface-label');
+      const heroWordmark = document.getElementById('hero-wordmark');
+      const heroSubline = document.getElementById('hero-subline');
+      const heroFrame = document.getElementById('hero-mark-frame');
+      const heroTip = document.getElementById('hero-surface-tip');
+      const heroCircles = ['#hero-mark-svg .ch-c1', '#hero-mark-svg .ch-c2', '#hero-mark-svg .ch-c3', '#hero-mark-svg .ch-c4']
+        .map((sel) => document.querySelector(sel));
+
+      document.querySelectorAll('.surface-pill').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const cfg = surfaces[btn.dataset.surface];
+          if (!cfg) return;
+          document.querySelectorAll('.surface-pill').forEach((b) => b.classList.remove('ring-2', 'ring-offset-2', 'ring-[#6D28D9]'));
+          btn.classList.add('ring-2', 'ring-offset-2', 'ring-[#6D28D9]');
+
+          stage.style.backgroundColor = cfg.bg;
+          surfaceLabel.textContent = cfg.label;
+          heroWordmark.style.color = cfg.wordmark;
+          heroSubline.style.color = cfg.subline;
+          heroFrame.style.backgroundColor = cfg.frameBg;
+          heroFrame.style.borderColor = cfg.frameBorder;
+          heroFrame.style.boxShadow = cfg.frameShadow;
+          heroTip.textContent = cfg.tip;
+          heroTip.style.backgroundColor = cfg.tipBg;
+          heroTip.style.color = cfg.tipColor;
+          heroCircles.forEach((c, idx) => {
+            if (!c) return;
+            c.setAttribute('fill', cfg.colors[idx]);
+            c.setAttribute('opacity', String(cfg.opacities[idx]));
+          });
+        });
+      });
+
+      // ─── 2. Click-to-Copy Swatches & Snippets ─────────────────────────────
+      document.querySelectorAll('.swatch-copy').forEach((btn) => {
+        btn.addEventListener('click', (e) => {
+          const hex = btn.dataset.copy;
+          if (hex) copyText(hex, `Copied ${hex}`, e);
+        });
+      });
+
+      const copyFontsBtn = document.getElementById('copy-fonts-btn');
+      if (copyFontsBtn) {
+        copyFontsBtn.addEventListener('click', (e) => {
+          const snippet = '<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Caveat:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">';
+          copyText(snippet, 'Copied Google Fonts HTML link!', e);
+        });
+      }
+
+      const copyCssBtn = document.getElementById('copy-css-vars-btn');
+      if (copyCssBtn) {
+        copyCssBtn.addEventListener('click', (e) => {
+          const css = `:root {\n  --ch-violet: #5E17EB;\n  --ch-violet-mid: #6D2DED;\n  --ch-violet-soft: #8A57F0;\n  --paper: #FFFDF7;\n  --paper-warm: #FAF6EC;\n  --ink: #1E1B2E;\n  --ink-soft: #575366;\n  --lavender-bg: #F3EEFF;\n  --lavender-accent: #6D28D9;\n  --mint-bg: #E7FBF0;\n  --mint-accent: #059669;\n  --peach-bg: #FFF1E2;\n  --peach-accent: #EA580C;\n  --butter-bg: #FEF9C3;\n  --butter-accent: #B45309;\n  --sky-bg: #E6F4FE;\n  --sky-accent: #0284C7;\n  --blush-bg: #FCEBF4;\n  --blush-accent: #DB2777;\n}`;
+          copyText(css, 'Copied Campus Hub CSS tokens!', e);
+        });
+      }
+
+      // ─── 3. Interactive WCAG 2.1 Contrast Checker ─────────────────────────
+      let activeBg = '#FFFDF7';
+      let activeFg = '#1E1B2E';
+
+      function relativeLuminance(hex) {
+        const clean = hex.replace('#', '');
+        const rgb = [0, 2, 4].map((i) => parseInt(clean.slice(i, i + 2), 16) / 255);
+        const lin = rgb.map((c) => (c <= 0.03928 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4)));
+        return 0.2126 * lin[0] + 0.7152 * lin[1] + 0.0722 * lin[2];
+      }
+
+      function contrastRatio(c1, c2) {
+        const l1 = relativeLuminance(c1);
+        const l2 = relativeLuminance(c2);
+        return (Math.max(l1, l2) + 0.05) / (Math.min(l1, l2) + 0.05);
+      }
+
+      function setBadge(el, pass, text) {
+        if (!el) return;
+        el.textContent = text;
+        if (pass === 'aaa') {
+          el.className = 'mt-1 inline-block text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-[#E7FBF0] text-[#059669]';
+        } else if (pass === 'aa') {
+          el.className = 'mt-1 inline-block text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-[#FEF9C3] text-[#B45309]';
+        } else {
+          el.className = 'mt-1 inline-block text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-[#FCEBF4] text-[#DB2777]';
+        }
+      }
+
+      function updateContrastUI() {
+        const ratio = contrastRatio(activeFg, activeBg);
+        const box = document.getElementById('contrast-preview-box');
+        const ratioBadge = document.getElementById('contrast-ratio-badge');
+        const hexPair = document.getElementById('contrast-hex-pair');
+        const normalBadge = document.getElementById('wcag-normal-badge');
+        const largeBadge = document.getElementById('wcag-large-badge');
+        const advice = document.getElementById('wcag-advice');
+
+        if (box) {
+          box.style.backgroundColor = activeBg;
+          box.style.color = activeFg;
+        }
+        if (ratioBadge) ratioBadge.textContent = `${ratio.toFixed(2)} : 1`;
+        if (hexPair) hexPair.textContent = `${activeFg} on ${activeBg}`;
+
+        if (ratio >= 7) {
+          setBadge(normalBadge, 'aaa', 'AAA PASS');
+          setBadge(largeBadge, 'aaa', 'AAA PASS');
+          if (advice) advice.textContent = 'Ideal for all text';
+        } else if (ratio >= 4.5) {
+          setBadge(normalBadge, 'aa', 'AA PASS');
+          setBadge(largeBadge, 'aaa', 'AAA PASS');
+          if (advice) advice.textContent = 'Great for UI & copy';
+        } else if (ratio >= 3.0) {
+          setBadge(normalBadge, 'fail', 'FAIL');
+          setBadge(largeBadge, 'aa', 'AA LARGE');
+          if (advice) advice.textContent = 'Icons & large titles only';
+        } else {
+          setBadge(normalBadge, 'fail', 'FAIL');
+          setBadge(largeBadge, 'fail', 'FAIL');
+          if (advice) advice.textContent = 'Avoid — too low contrast';
+        }
+      }
+
+      document.querySelectorAll('#bg-picker-list button').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('#bg-picker-list button').forEach((b) => b.classList.remove('is-picked'));
+          btn.classList.add('is-picked');
+          activeBg = btn.dataset.bg;
+          updateContrastUI();
+        });
+      });
+
+      document.querySelectorAll('#fg-picker-list button').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('#fg-picker-list button').forEach((b) => b.classList.remove('is-picked'));
+          btn.classList.add('is-picked');
+          activeFg = btn.dataset.fg;
+          updateContrastUI();
+        });
+      });
+
+      updateContrastUI();
+
+      // ─── 4. Asset Category Filtering ──────────────────────────────────────
+      const filterBtns = document.querySelectorAll('.asset-filter-btn');
+      const assetCards = document.querySelectorAll('.asset-card');
+
+      filterBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const cat = btn.dataset.assetFilter;
+          filterBtns.forEach((b) => b.classList.remove('is-selected', 'bg-[#FEF9C3]'));
+          btn.classList.add('is-selected', 'bg-[#FEF9C3]');
+
+          assetCards.forEach((card) => {
+            const show = cat === 'all' || card.dataset.category === cat;
+            card.classList.toggle('hidden', !show);
+          });
+        });
+      });
+
+      // ─── 5. Exact Vector SVG Templates & Downloads ────────────────────────
+      const svgAssets = {
+        'mark-color': {
+          filename: 'campushub-mark-color.svg',
+          content: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <title>Campus Hub Logo — Full Color</title>
+  <circle cx="188.5" cy="323" r="96.5" fill="#5E17EB"/>
+  <circle cx="219.5" cy="171.5" r="45" fill="#6D2DED"/>
+  <circle cx="347" cy="162" r="71.5" fill="#8A57F0"/>
+  <circle cx="337.5" cy="287.5" r="45" fill="#8A57F0"/>
+</svg>`
+        },
+        'mark-ink': {
+          filename: 'campushub-mark-ink.svg',
+          content: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <title>Campus Hub Logo — Monochrome Ink</title>
+  <circle cx="188.5" cy="323" r="96.5" fill="#1E1B2E"/>
+  <circle cx="219.5" cy="171.5" r="45" fill="#1E1B2E" fill-opacity="0.88"/>
+  <circle cx="347" cy="162" r="71.5" fill="#1E1B2E" fill-opacity="0.68"/>
+  <circle cx="337.5" cy="287.5" r="45" fill="#1E1B2E" fill-opacity="0.68"/>
+</svg>`
+        },
+        'mark-white': {
+          filename: 'campushub-mark-white.svg',
+          content: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <title>Campus Hub Logo — Monochrome White</title>
+  <circle cx="188.5" cy="323" r="96.5" fill="#FFFFFF"/>
+  <circle cx="219.5" cy="171.5" r="45" fill="#FFFFFF" fill-opacity="0.9"/>
+  <circle cx="347" cy="162" r="71.5" fill="#FFFFFF" fill-opacity="0.72"/>
+  <circle cx="337.5" cy="287.5" r="45" fill="#FFFFFF" fill-opacity="0.72"/>
+</svg>`
+        },
+        'lockup-horizontal': {
+          filename: 'campushub-lockup-horizontal.svg',
+          content: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 160" width="640" height="160" fill="none">
+  <title>Campus Hub Horizontal Lockup</title>
+  <g transform="translate(16, 16) scale(0.25)">
+    <circle cx="188.5" cy="323" r="96.5" fill="#5E17EB"/>
+    <circle cx="219.5" cy="171.5" r="45" fill="#6D2DED"/>
+    <circle cx="347" cy="162" r="71.5" fill="#8A57F0"/>
+    <circle cx="337.5" cy="287.5" r="45" fill="#8A57F0"/>
+  </g>
+  <text x="166" y="102" fill="#1E1B2E" font-family="'Bricolage Grotesque', 'Plus Jakarta Sans', system-ui, sans-serif" font-size="72" font-weight="800" letter-spacing="-1.5">Campus Hub</text>
+</svg>`
+        }
+      };
+
+      function triggerBlobDownload(blob, filename) {
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = filename;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 1500);
+      }
+
+      document.querySelectorAll('[data-svg-download]').forEach((btn) => {
+        btn.addEventListener('click', (e) => {
+          const item = svgAssets[btn.dataset.svgDownload];
+          if (!item) return;
+          const blob = new Blob([item.content], { type: 'image/svg+xml;charset=utf-8' });
+          triggerBlobDownload(blob, item.filename);
+          showToast(`Downloading ${item.filename}`);
+          if (typeof window.spawnDoodleBurst === 'function') {
+            window.spawnDoodleBurst(e.clientX, e.clientY, ['✦', '★', '●']);
+          }
+        });
+      });
+
+      // ─── 6. Zero-Dependency Store-Mode ZIP Packager for Complete Kit ──────
+      function crc32(bytes) {
+        let crc = 0xFFFFFFFF;
+        for (let i = 0; i < bytes.length; i++) {
+          crc ^= bytes[i];
+          for (let j = 0; j < 8; j++) {
+            crc = (crc >>> 1) ^ (0xEDB88320 & -(crc & 1));
+          }
+        }
+        return (crc ^ 0xFFFFFFFF) >>> 0;
+      }
+
+      function buildZip(entries) {
+        const enc = new TextEncoder();
+        const localParts = [];
+        const centralParts = [];
+        let offset = 0;
+
+        entries.forEach(({ name, data }) => {
+          const nameBytes = enc.encode(name);
+          const crc = crc32(data);
+          const size = data.length;
+
+          const lh = new ArrayBuffer(30 + nameBytes.length);
+          const lv = new DataView(lh);
+          lv.setUint32(0, 0x04034b50, true);
+          lv.setUint16(4, 20, true);
+          lv.setUint16(6, 0, true);
+          lv.setUint16(8, 0, true);
+          lv.setUint16(10, 0, true);
+          lv.setUint16(12, 0, true);
+          lv.setUint32(14, crc, true);
+          lv.setUint32(18, size, true);
+          lv.setUint32(22, size, true);
+          lv.setUint16(26, nameBytes.length, true);
+          lv.setUint16(28, 0, true);
+          new Uint8Array(lh, 30).set(nameBytes);
+
+          localParts.push(new Uint8Array(lh), data);
+
+          const ch = new ArrayBuffer(46 + nameBytes.length);
+          const cv = new DataView(ch);
+          cv.setUint32(0, 0x02014b50, true);
+          cv.setUint16(4, 20, true);
+          cv.setUint16(6, 20, true);
+          cv.setUint16(8, 0, true);
+          cv.setUint16(10, 0, true);
+          cv.setUint16(12, 0, true);
+          cv.setUint16(14, 0, true);
+          cv.setUint32(16, crc, true);
+          cv.setUint32(20, size, true);
+          cv.setUint32(24, size, true);
+          cv.setUint16(28, nameBytes.length, true);
+          cv.setUint16(30, 0, true);
+          cv.setUint16(32, 0, true);
+          cv.setUint16(34, 0, true);
+          cv.setUint16(36, 0, true);
+          cv.setUint32(38, 0, true);
+          cv.setUint32(42, offset, true);
+          new Uint8Array(ch, 46).set(nameBytes);
+
+          centralParts.push(new Uint8Array(ch));
+          offset += 30 + nameBytes.length + size;
+        });
+
+        const centralSize = centralParts.reduce((sum, p) => sum + p.length, 0);
+        const eocd = new ArrayBuffer(22);
+        const ev = new DataView(eocd);
+        ev.setUint32(0, 0x06054b50, true);
+        ev.setUint16(4, 0, true);
+        ev.setUint16(6, 0, true);
+        ev.setUint16(8, entries.length, true);
+        ev.setUint16(10, entries.length, true);
+        ev.setUint32(12, centralSize, true);
+        ev.setUint32(16, offset, true);
+        ev.setUint16(20, 0, true);
+
+        return new Blob([...localParts, ...centralParts, new Uint8Array(eocd)], { type: 'application/zip' });
+      }
+
+      const zipBtn = document.getElementById('download-all-zip-btn');
+      if (zipBtn) {
+        zipBtn.addEventListener('click', async (e) => {
+          const originalHtml = zipBtn.innerHTML;
+          zipBtn.disabled = true;
+          zipBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Packaging Kit...';
+
+          const originalFiles = [
+            { path: 'assets/img/logo/icon-512.png', zipPath: 'original/campushub-icon-512.png' },
+            { path: 'assets/img/logo/icon-512-maskable.png', zipPath: 'original/campushub-icon-512-maskable.png' },
+            { path: 'assets/img/logo/icon-192.png', zipPath: 'original/campushub-icon-192.png' },
+            { path: 'assets/img/logo/icon-192-maskable.png', zipPath: 'original/campushub-icon-192-maskable.png' },
+            { path: 'assets/img/logo/apple-touch-icon.png', zipPath: 'original/campushub-apple-touch-icon.png' },
+            { path: 'assets/img/logo/favicon.ico', zipPath: 'original/campushub-favicon.ico' },
+            { path: 'assets/img/logo/postalhub/Icon-512.png', zipPath: 'ecosystem/parcelms-icon-512.png' },
+            { path: 'assets/img/logo/nexo_pos/icon-512.png', zipPath: 'ecosystem/nexopos-icon-512.png' }
+          ];
+
+          const enc = new TextEncoder();
+          const entries = [];
+
+          // Add vector SVGs & brand summary
+          Object.values(svgAssets).forEach((item) => {
+            entries.push({ name: `vector/${item.filename}`, data: enc.encode(item.content) });
+          });
+
+          const readmeText = [
+            'CAMPUS HUB — OFFICIAL BRAND ASSET KIT',
+            '=====================================',
+            'Brand Name: Campus Hub (two words, Title Case)',
+            'Tagline: campus OS / The Digital Ecosystem for Campus Life',
+            '',
+            'PRIMARY LOGO COLORS',
+            '- Electric Violet (Core): #5E17EB',
+            '- Orbital Violet (Mid):   #6D2DED',
+            '- Lavender Node (Soft):   #8A57F0',
+            '',
+            'NEUTRALS & SURFACES',
+            '- Deep Ink:               #1E1B2E',
+            '- Soft Ink:               #575366',
+            '- Warm Paper:             #FFFDF7',
+            '- Warm Cream:             #FAF6EC',
+            '',
+            'TYPOGRAPHY',
+            '- Display / Titles: Bricolage Grotesque (700, 800)',
+            '- Body / UI:        Plus Jakarta Sans (400-700)',
+            '- Doodle Accents:   Caveat (600, 700)',
+            '',
+            'Full guidelines: https://campushub.my/brand-guideline'
+          ].join('\n');
+          entries.push({ name: 'BRAND-QUICK-REFERENCE.txt', data: enc.encode(readmeText) });
+
+          let fetchedCount = 0;
+          for (const file of originalFiles) {
+            try {
+              const res = await fetch(file.path);
+              if (res.ok) {
+                const buf = await res.arrayBuffer();
+                entries.push({ name: file.zipPath, data: new Uint8Array(buf) });
+                fetchedCount++;
+              }
+            } catch (_) {
+              // Ignore fetch failure when opened directly via file://
+            }
+          }
+
+          const zipBlob = buildZip(entries);
+          triggerBlobDownload(zipBlob, 'campushub-brand-kit.zip');
+
+          if (fetchedCount === originalFiles.length) {
+            showToast('Downloaded campushub-brand-kit.zip (13 files)!');
+          } else {
+            showToast('Downloaded SVGs + guide! Use individual buttons for PNGs on local file://.');
+          }
+
+          if (typeof window.spawnDoodleBurst === 'function') {
+            window.spawnDoodleBurst(e.clientX, e.clientY);
+          }
+
+          zipBtn.innerHTML = originalHtml;
+          zipBtn.disabled = false;
+        });
+      }
+    })();
+  </script>
+</body>
+
+</html>
